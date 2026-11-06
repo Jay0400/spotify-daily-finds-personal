@@ -52,7 +52,7 @@ Package versions are pinned in `requirements.txt` and `requirements-dev.txt`. Ch
 3. Make the change. Update the docs in the same branch.
 4. Run the checks below.
 5. Push and open a pull request against `main` (`gh pr create --fill`). Fill in the PR template: summary, what changed, how tested, config changes, rollback plan.
-6. A code owner (see `.github/CODEOWNERS`) reviews. The checks `check (3.10)`, `check (3.12)` and `secrets` must pass. The PR is squash-merged.
+6. A code owner (see `.github/CODEOWNERS`) reviews. The checks `check (3.11)`, `check (3.12)` and `secrets` must pass. The PR is squash-merged.
 
 Do not include `configs/settings.yaml`, `configs/genres.yaml` or anything under `state/` in a pull request.
 

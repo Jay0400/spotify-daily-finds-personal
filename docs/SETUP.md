@@ -60,7 +60,7 @@ python -c "import secrets; print('finds-' + secrets.token_hex(8))"
 
 ## 3. Install
 
-You need Python 3.10 or later (GitHub Actions runs the jobs on 3.12) and git.
+You need Python 3.11 or later (GitHub Actions runs the jobs on 3.12) and git.
 
 Get the code. If you plan to use GitHub Actions, create your own repo first ([step 6.1](#61-create-your-own-repo)) and clone that instead.
 

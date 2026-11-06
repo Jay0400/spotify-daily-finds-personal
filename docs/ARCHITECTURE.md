@@ -65,7 +65,7 @@ Settings are read once, at import, through `config.settings()` (cached). Each mo
 |---|---|---|
 | Daily finds workflow | `.github/workflows/daily-finds.yml` | Cron, secrets, API cache, commit state, failure alert. |
 | Nightly sort workflow | `.github/workflows/nightly-sort.yml` | Same shape, for the nightly sort. |
-| CI workflow | `.github/workflows/ci.yml` | `ruff check`, `ruff format --check`, `pytest`, `--help` smoke test on Python 3.10 and 3.12; gitleaks secret scan. |
+| CI workflow | `.github/workflows/ci.yml` | `ruff check`, `ruff format --check`, `pytest`, `--help` smoke test on Python 3.11 and 3.12; gitleaks secret scan. |
 | Local checks | `scripts/check.sh`, `.pre-commit-config.yaml` | The same checks before you push; hooks on every commit. |
 
 ### External services
@@ -328,7 +328,7 @@ Both workflows use the concurrency group `spotify-state`, so they never run at t
 
 ```mermaid
 flowchart LR
-  P["push (not state/** only)<br/>or pull request"] --> CH["check (3.10), check (3.12)<br/>install, ruff check, ruff format --check,<br/>pytest, --help of all 3 commands"]
+  P["push (not state/** only)<br/>or pull request"] --> CH["check (3.11), check (3.12)<br/>install, ruff check, ruff format --check,<br/>pytest, --help of all 3 commands"]
   P --> SE["secrets<br/>gitleaks on full history"]
 ```
 

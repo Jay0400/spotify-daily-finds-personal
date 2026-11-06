@@ -305,7 +305,7 @@ The workflows do not pass `GEMINI_API_KEY` or `ANTHROPIC_API_KEY`. To use them i
 |---|---|---|---|
 | Trigger | `cron: "30 2 * * *"` (UTC), manual | `cron: "0 18 * * *"` (UTC), manual | push (ignoring `state/**`), pull request |
 | `timeout-minutes` | 45 | 20 | 10 (`check`) |
-| Python | 3.12 | 3.12 | 3.10 and 3.12 |
+| Python | 3.12 | 3.12 | 3.11 and 3.12 |
 | Install | `pip install -r requirements.txt && pip install --no-deps -e .` | same | `requirements-dev.txt` + `--no-deps -e .` |
 | Cache | `state/cache.json`, key `finds-cache-<run_id>` | key `sort-cache-<run_id>`, restores `sort-cache-` or `finds-cache-` | pip cache |
 | Commits | `state/finds_history.json`, `state/logs/*.json` | `state/sort_state.json` | none |

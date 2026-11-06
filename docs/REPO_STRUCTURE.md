@@ -8,7 +8,7 @@ What lives where, where new code goes, how config works, and how changes get mer
 .
 ├── .github/
 │   ├── workflows/
-│   │   ├── ci.yml                   # on push/PR: job "check" (3.10, 3.12): ruff, pytest, --help; job "secrets": gitleaks
+│   │   ├── ci.yml                   # on push/PR: job "check" (3.11, 3.12): ruff, pytest, --help; job "secrets": gitleaks
 │   │   ├── daily-finds.yml          # cron 02:30 UTC + manual; runs daily-finds; commits state/
 │   │   └── nightly-sort.yml         # cron 18:00 UTC + manual; runs nightly-sort; commits state/
 │   ├── CODEOWNERS                   # who must review each path
@@ -130,7 +130,7 @@ Rules: dicts merge key by key; lists and other values replace. There is no schem
 | Rule | Detail |
 |---|---|
 | Code owner review | `.github/CODEOWNERS` assigns every path to `@Jay0400`. One approving review from a code owner is required. |
-| Required checks | `check (3.10)`, `check (3.12)` and `secrets` from `ci.yml` must pass. |
+| Required checks | `check (3.11)`, `check (3.12)` and `secrets` from `ci.yml` must pass. |
 | Dry-run evidence | Any change to a job module, a shared module it uses, `configs/base.yaml` or a job workflow needs the summary lines of a `daily-finds --dry-run` and/or `nightly-sort --dry-run` against your own account, pasted in the PR (no personal data). Makeover changes need `spotify-makeover --execute --dry-run`. |
 | PR template | Fill in every section: summary, what changed, how tested, config changes, rollback plan. |
 | Docs | A change that adds or renames a key, flag, path, secret or command updates the docs in the same PR. |

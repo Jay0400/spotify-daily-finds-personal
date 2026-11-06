@@ -4,7 +4,7 @@
 
 A daily Spotify playlist of fresh, under-the-radar songs you don't have yet, plus a nightly job that files new songs into your genre playlists.
 
-![license: MIT](https://img.shields.io/badge/license-MIT-blue) ![python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue) ![version 0.2.0](https://img.shields.io/badge/version-0.2.0-lightgrey)
+![license: MIT](https://img.shields.io/badge/license-MIT-blue) ![python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue) ![version 0.2.0](https://img.shields.io/badge/version-0.2.0-lightgrey)
 
 ## What it does
 
@@ -76,7 +76,7 @@ This is the short version. Full walkthrough: [docs/SETUP.md](docs/SETUP.md).
 
 | Item | Notes |
 |---|---|
-| Python | 3.10 or later. CI tests 3.10 and 3.12; the scheduled jobs run on 3.12. |
+| Python | 3.11 or later. CI tests 3.11 and 3.12; the scheduled jobs run on 3.12. |
 | git | Any recent version. On Windows, Git for Windows also gives you Git Bash for the `scripts/*.sh` files. |
 | Spotify developer app | Your own, from <https://developer.spotify.com/dashboard>. Redirect URI: `http://127.0.0.1:8888/callback`. |
 | Last.fm API key | Free: <https://www.last.fm/api/account/create>. Strongly recommended. |
@@ -203,7 +203,7 @@ sort:
 ```text
 .
 ├── .github/
-│   ├── workflows/ci.yml             # lint + tests (3.10, 3.12) + secret scan
+│   ├── workflows/ci.yml             # lint + tests (3.11, 3.12) + secret scan
 │   ├── workflows/daily-finds.yml    # cloud schedule for daily-finds
 │   ├── workflows/nightly-sort.yml   # cloud schedule for nightly-sort
 │   └── CODEOWNERS, pull_request_template.md

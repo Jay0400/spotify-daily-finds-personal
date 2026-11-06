@@ -28,7 +28,7 @@ Constraints: one person maintains it; each user runs a single deployment (their 
    - Genre playlists and routes move to `configs/genres.yaml` (JSON still accepted).
    - Secrets stay in `.env` and GitHub secrets only.
 3. **All runtime files under `state/`**, git-ignored except the two history files the bots commit.
-4. **Tests and checks:** offline unit tests in `tests/unit/` (pytest, fakes for Spotify and HTTP); `ci.yml` with ruff, pytest on Python 3.10 and 3.12, a `--help` smoke test and gitleaks; pre-commit hooks; `scripts/setup.sh` and `scripts/check.sh`; exact pins in `requirements*.txt`.
+4. **Tests and checks:** offline unit tests in `tests/unit/` (pytest, fakes for Spotify and HTTP); `ci.yml` with ruff, pytest on Python 3.11 and 3.12, a `--help` smoke test and gitleaks; pre-commit hooks; `scripts/setup.sh` and `scripts/check.sh`; exact pins in `requirements*.txt`.
 5. **Workflows push to `${{ github.ref_name }}`** instead of `main`.
 
 ## Options considered
