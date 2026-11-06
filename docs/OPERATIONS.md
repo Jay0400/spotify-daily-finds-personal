@@ -111,7 +111,7 @@ The workflow's failure alert fires only on a non-zero exit (or a failed setup st
 | `invalid_client` | Wrong `SPOTIPY_CLIENT_ID` / `SPOTIPY_CLIENT_SECRET` secret | `gh secret set` both again |
 | `HTTP 403` on playlist calls | Account not allowed for the Spotify app (development mode) or scope missing | Add your account under User Management in the Spotify dashboard; refresh the token |
 | `git pull --rebase` or push fails in "Save history" | Conflicting change on `main` that `-X theirs` could not resolve, or a network error | Rerun the job, or commit the state file by hand |
-| Job cancelled after 45 min | Too many calls (cold cache, large budgets) | Lower `fresh_check_artists` / `deep_cut_artists`; rerun |
+| Job cancelled after 45 min | Too many calls (cold cache, large budgets). Before v0.1.0 this also happened when spotipy slept through a long Spotify Retry-After; `sp_cached()` now stops instead | Lower `fresh_check_artists` / `deep_cut_artists`; rerun |
 
 ### R3. Ranker errors
 
