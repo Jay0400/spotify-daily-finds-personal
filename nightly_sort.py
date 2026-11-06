@@ -10,8 +10,9 @@ How a genre is chosen, first match wins:
   1. track_routes / artist_routes in makeover_config.json (your rules from the makeover)
   2. artists learned on earlier nights (sort_state.json)
   3. the genre playlist that already holds the most songs by the same artist(s)
-  4. an AI call (Groq/Gemini/Ollama, same "ranker" setting as daily finds) with your genre
-     rules, release year and Last.fm tags; if it isn't confident the song stays unsorted
+  4. an AI call (Groq/Gemini/Ollama, same "ranker" setting as daily finds) with the playlist
+     descriptions, your "genre_rules" (makeover_config.json), release year and Last.fm tags;
+     if it isn't confident the song stays unsorted
 Songs already in any genre playlist are skipped, so nothing is ever added twice.
 
 Usage:
@@ -40,23 +41,6 @@ STATE_PATH = sm.HERE / "sort_state.json"
 INBOX_NAME = "⋆ inbox ✉"
 INBOX_DESC = "drop songs here ⋆ they get sorted into the right playlist every night"
 
-# your genre rules, in words (the AI reads these; keep them in sync with makeover_config.json)
-GENRE_RULES = """\
-- "⋆｡˚ indie" is ALL Indian/Pakistani independent (non-film) music in any language: indie-pop,
-  acoustic, folk-pop, indie-electronic (e.g. Lifafa, OAFF), new Hindi/Punjabi/Urdu singles by
-  independent artists. Only desi RAP goes elsewhere (desi hip hop). Non-desi indie never goes here.
-- "˚ʚ bedroom pop ɞ˚" is soft, hazy English bedroom pop / alt-pop / indie-pop (non-desi).
-- "‧₊˚ electronic" is NON-desi Fred again..-style electronic, house, garage, dance.
-- "☾ throwbacks ⋆" is English songs from roughly 2000-2016 the listener grew up with. This rule
-  wins over genre: a 2000-2016 English chart hit (EDM-pop like David Guetta, pop-rap like Flo
-  Rida, R&B like Ne-Yo, pop-rock) goes HERE, not to electronic / hip hop / r&b.
-- "✧˖° new pop" is current English pop (roughly 2017 onwards).
-- "⋆˚✧ rock & metal" is rock, metal, punk, alt-rock.
-- "✦ hip hop" is non-desi hip hop / rap / trap.
-- "☾⋆ desi hip hop" is Indian/Pakistani hip hop / rap (DHH).
-- "♡ r&b / acoustic" is R&B, soul and acoustic singer-songwriter (non-desi).
-- "⋆˚ hindi" is Bollywood / film soundtracks and older Hindi songs only. A Hindi title alone
-  does NOT mean this playlist: a non-film song by an independent artist is "⋆｡˚ indie"."""
 
 SORT_SCHEMA_HINT = ('{"songs": [{"id": <number>, "playlist": "<exact playlist name or unsure>", '
                     '"confidence": <0-1>, "why": "<max 8 words>"}]}')
@@ -179,8 +163,10 @@ def ai_sort(songs: list[dict], mcfg: dict, artist_counts: dict[str, Counter], cf
                 pass
         lines.append(f"{i}. {', '.join(arts[:3])} - {o.get('name')} | "
                      f"released {sm.item_year(o) or '?'} | tags {', '.join(tags) or '-'}")
+    rules = mcfg["cfg"]["genre_rules"]      # "genre_rules" in makeover_config.json
     prompt = (f"Genre playlists (with artists already in them):\n{genres}\n\n"
-              f"Rules:\n{GENRE_RULES}\n\n<songs>\n" + "\n".join(lines) + "\n</songs>\n\n"
+              + (f"Rules:\n{rules}\n\n" if rules else "")
+              + "<songs>\n" + "\n".join(lines) + "\n</songs>\n\n"
               f"Put each song in exactly one playlist, using the exact playlist name. "
               f"If none fits or you are not sure, use \"unsure\".\n"
               f"Answer with JSON only: {SORT_SCHEMA_HINT}")

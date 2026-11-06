@@ -264,7 +264,7 @@ The nightly sort workflow (`nightly-sort.yml`) has the same shape, with these di
 | GitHub Actions as the scheduler | Runs when the laptop is off. Free for this usage. | Spotify login must be stored as a secret and refreshed by hand if it breaks. Cron may start late. Ollama is not reachable. |
 | Shared module | `daily_finds.py` reuses auth, logging and Spotify helpers from `spotify_makeover.py`; `nightly_sort.py` reuses both. | All scripts need `Pillow` and `ddgs` installed even though only the makeover uses them. |
 | One concurrency group and rebase-before-push | Both workflows use group `spotify-state` and run `git pull --rebase -X theirs origin main` before pushing. | Runs queue instead of overlapping. On a conflict, the bot's own commit wins. |
-| Nightly sort tries cheap rules before AI | Most songs are placed by routes or by artist; AI only sees the rest. | `GENRE_RULES` in the code must be kept in sync with master names by hand. |
+| Nightly sort tries cheap rules before AI | Most songs are placed by routes or by artist; AI only sees the rest. | `genre_rules` in `makeover_config.json` names masters in plain text and must be kept in sync with them by hand. |
 | Unfollow instead of delete | Spotify has no delete. Owned playlists can be recovered for 90 days. | Followed playlists are not in the recovery page; you must follow them again yourself. |
 
 ## Failure modes

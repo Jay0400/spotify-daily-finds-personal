@@ -162,7 +162,7 @@ Symptom: `git pull` conflicts on `finds_history.json` or `finds_log/*.json`.
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| `genre playlists not found (renamed?): ...` | A master was renamed in Spotify | Rename it back, or update `makeover_config.json` and `GENRE_RULES` |
+| `genre playlists not found (renamed?): ...` | A master was renamed in Spotify | Rename it back, or update `masters` and `genre_rules` in `makeover_config.json` |
 | `first run: only songs you like from now on will be sorted` | No `last_liked_at` yet | Expected. Use `--backfill-days N` for older likes. |
 | Many `unsure` songs | No free ranker key, `ranker` is `claude`/`none`, or confidence below `sort_min_confidence` | Set `GROQ_API_KEY`; lower `sort_min_confidence`; add `artist_routes` |
 | `AI sorting uses the free rankers (groq/gemini/ollama); skipping` | `ranker: "claude"` | Claude is not used for sorting; set a free ranker |

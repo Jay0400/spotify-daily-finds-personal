@@ -71,7 +71,7 @@ Settings are in `finds_config.json` unless noted. After any change, run `python 
 | Fix where an artist goes | Add the artist to `artist_routes` in `makeover_config.json`. Routes beat learned artists. |
 | Forget a learned artist | Delete it from `learned_artists` in `sort_state.json`, commit, push. |
 | Make the AI stricter | Raise `sort_min_confidence` in `finds_config.json` (default 0.6). |
-| Rename or add a master | Update `makeover_config.json` and `GENRE_RULES` in `nightly_sort.py`, and rename the playlist in Spotify. |
+| Rename or add a master | Update `masters` and `genre_rules` in `makeover_config.json`, and rename the playlist in Spotify. |
 | Pause it | `gh workflow disable nightly-sort.yml --repo Jay0400/spotify-daily-finds` |
 
 ## Data and state

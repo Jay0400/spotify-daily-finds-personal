@@ -78,7 +78,6 @@ Claude ranker: `anthropic.Anthropic().beta.messages.create` with `model` from co
 | `GENERIC_TAGS`, `SOUTH_ASIAN_TAGS` | top of file | Tags ignored for discovery; tags that switch to the South Asian cap |
 | `JUNK`, `FILM` regexes | top of file | Edit and film-song detection |
 | `INBOX_NAME = "⋆ inbox ✉"` | `nightly_sort.py` | Inbox playlist name (created private if missing) |
-| `GENRE_RULES` | `nightly_sort.py` | Plain-text genre rules for the AI sort. Names the 10 masters; keep in sync with `makeover_config.json`. |
 | AI sort call | `nightly_sort.ai_sort` | `temperature 0.1`, `max_tokens 3000`, 300 s timeout; free rankers only |
 | 60 runs | `nightly_sort.main` | Runs kept in `sort_state.json` |
 
@@ -193,7 +192,8 @@ A playlist counts as a Blend if its name or description contains "blend" (any ca
 | `masters` | list of objects | yes | | Non-empty. | Exit: `expected a non-empty 'masters' list`. |
 | `masters[].name` | string | yes | | Unique. Matched by exact name against playlists you own. | Exit on duplicate. A renamed master creates a new playlist. |
 | `masters[].description` | string | yes | | Set on every run. | Exit if missing. |
-| `masters[].pinterest_search_query` | string | yes | | Image search query. `site:` and quotes are stripped in fallback queries. | Exit if missing. A poor query gives poor or no covers. |
+| `masters[].pinterest_search_query` | string | no | | Image search query. `site:` and quotes are stripped in fallback queries. | Missing: that master gets no cover. A poor query gives poor or no covers. |
+| `genre_rules` | list of strings | no | `[]` | One plain-language rule per line for the nightly sort's AI, for example `- "indie" is non-film independent music`. Joined with newlines. | Empty: the AI uses only playlist descriptions and example artists. Names that don't match a master confuse the AI. |
 | `masters[].source_playlist_ids` | list of strings | no | `[]` | Each id may appear in only one master. | Exit: `playlist <id> is a source of both ...`. |
 | `sort_playlist_ids` | list of strings | no | `[]` | Mixed playlists. Songs are placed only by routes. | Unrouted songs stay unsorted and the playlist is not cleaned up. |
 | `unfollow_playlist_ids` | list of strings | no | `[]` | Followed playlists to unfollow without merging. Owned ids are skipped. | |

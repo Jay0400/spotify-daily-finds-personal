@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Nightly sort genre rules moved from code to `genre_rules` in `makeover_config.json`.
+- `pinterest_search_query` is optional; masters without one get no cover.
+
 ### Added
 
 - Project documentation: `README.md` rewrite and `docs/` (overview, architecture, configuration, deployment, operations, security, guidelines, contributing, ADRs, gaps).

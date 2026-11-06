@@ -22,7 +22,7 @@ Copy-Item .env.example .env      # fill it in; delete lines you leave empty
 | Work on a branch: `git switch -c feature/<short-name>` or `fix/<short-name>`. | Keeps `main` runnable. |
 | Open a PR: `gh pr create --fill`. | One place to review the diff. |
 | Do not edit `finds_history.json`, `finds_log/` or `sort_state.json` in feature branches. | The bot owns them. |
-| When you change master names in `makeover_config.json`, update `GENRE_RULES` in `nightly_sort.py` in the same PR. | The AI sort prompt names masters in plain text. |
+| When you change master names in `makeover_config.json`, update `genre_rules` in the same file. | The AI sort prompt names masters in plain text. |
 
 ## Before you open a PR
 

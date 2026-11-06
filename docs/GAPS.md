@@ -27,7 +27,6 @@ Found while writing the docs on 2026-11-06 by reading the code. Items are facts 
 | G24 | Ops | No schedule for rotating API keys or the Spotify secret. | **Question:** who rotates and when? |
 | G25 | Makeover default | Code default makes owned old playlists private; removal needs `--archive-old`. The owner prefers removal (all 18 entries in `cleanup_log.json` are unfollows). | **Question:** make `--archive-old` the default? |
 | G26 | Nightly sort | Liked songs left `unsure` are never retried: `last_liked_at` moves past them. | Keep unsure liked songs in `sort_state.json` and retry, or add them to the inbox. |
-| G28 | Nightly sort | `GENRE_RULES` hard-codes master names and genre meanings in Python; it can drift from `makeover_config.json`. | Move the rules into `makeover_config.json` (for example a `rules` field per master). |
 | G29 | Nightly sort | Masters are matched by name among all library playlists, without an owner check. | Filter by owner, as `get_inbox()` does. |
 | G31 | Performance | Daily finds now reads all of Liked Songs and every followed playlist each run. Large libraries add many API calls. | Watch run time against the 45-minute timeout. |
 
@@ -40,6 +39,7 @@ Found while writing the docs on 2026-11-06 by reading the code. Items are facts 
 | G14 | Notification now says "released in the last `fresh_days` days". |
 | G27 | Nightly sort exits 0 once its changes are written; an AI error is a warning. |
 | G30 | `sort_min_confidence` (0.6) is now in `DEFAULTS`. |
+| G28 | Genre rules moved from `nightly_sort.py` into `genre_rules` in `makeover_config.json`. |
 | G8 | Windows task disabled after the first good cloud run; the cloud job is the only scheduler. |
 | G9 | All changes committed and pushed; tagged `v0.1.0`. |
 

@@ -326,8 +326,10 @@ def load_config(path: Path) -> dict:
                    "source_playlist_ids": [...]}],   # songs default into this master
       "sort_playlist_ids": [...],   # mixed playlists: songs routed only by the rules below
       "artist_routes": {"Artist Name": "master name"},          # beats playlist default
-      "track_routes":  {"spotify:track:...": "master name"}     # beats everything
+      "track_routes":  {"spotify:track:...": "master name"},    # beats everything
+      "genre_rules": ["- \"master\" is ...", ...]   # optional: extra hints for nightly_sort's AI
     }
+    "pinterest_search_query" is optional: masters without one get no cover.
     """
     if not path.exists():
         sys.exit(f"Config not found: {path}")
@@ -337,7 +339,7 @@ def load_config(path: Path) -> dict:
         sys.exit(f"{path}: expected a non-empty 'masters' list")
     names, default_of = set(), {}
     for i, m in enumerate(masters):
-        for key in ("name", "description", "pinterest_search_query"):
+        for key in ("name", "description"):
             if key not in m:
                 sys.exit(f"{path}: master #{i + 1} is missing '{key}'")
         if m["name"] in names:
@@ -359,6 +361,8 @@ def load_config(path: Path) -> dict:
         "track_routes": {k: v for k, v in data.get("track_routes", {}).items()
                          if not k.startswith("_")},
     }
+    rules = data.get("genre_rules", [])
+    cfg["genre_rules"] = "\n".join(rules) if isinstance(rules, list) else str(rules)
     for kind in ("artist_routes", "track_routes"):
         for key, target in cfg[kind].items():
             if target not in names:
@@ -704,6 +708,9 @@ def build_covers(masters: list[dict], ids: dict[str, str]) -> dict:
             continue
         slug = slugify(name)
         log(f"\n> {name}  [{slug}]")
+        if not m.get("pinterest_search_query"):
+            log("no pinterest_search_query, skipping cover", 1)
+            continue
         log(f"query: {m['pinterest_search_query']}", 1)
         try:
             results = search_images(m["pinterest_search_query"])

@@ -281,5 +281,17 @@
     "spotify:track:2JzZzZUQj3Qff7wapcbKjc": "☾ throwbacks ⋆",
     "spotify:track:1qrpoAMXodY6895hGKoUpA": "☾ throwbacks ⋆",
     "spotify:track:2OzhQlSqBEmt7hmkYxfT6m": "✧˖° new pop"
-  }
+  },
+  "genre_rules": [
+    "- \"⋆｡˚ indie\" is ALL Indian/Pakistani independent (non-film) music in any language: indie-pop, acoustic, folk-pop, indie-electronic (e.g. Lifafa, OAFF), new Hindi/Punjabi/Urdu singles by independent artists. Only desi RAP goes elsewhere (desi hip hop). Non-desi indie never goes here.",
+    "- \"˚ʚ bedroom pop ɞ˚\" is soft, hazy English bedroom pop / alt-pop / indie-pop (non-desi).",
+    "- \"‧₊˚ electronic\" is NON-desi Fred again..-style electronic, house, garage, dance.",
+    "- \"☾ throwbacks ⋆\" is English songs from roughly 2000-2016 the listener grew up with. This rule wins over genre: a 2000-2016 English chart hit (EDM-pop like David Guetta, pop-rap like Flo Rida, R&B like Ne-Yo, pop-rock) goes HERE, not to electronic / hip hop / r&b.",
+    "- \"✧˖° new pop\" is current English pop (roughly 2017 onwards).",
+    "- \"⋆˚✧ rock & metal\" is rock, metal, punk, alt-rock.",
+    "- \"✦ hip hop\" is non-desi hip hop / rap / trap.",
+    "- \"☾⋆ desi hip hop\" is Indian/Pakistani hip hop / rap (DHH).",
+    "- \"♡ r&b / acoustic\" is R&B, soul and acoustic singer-songwriter (non-desi).",
+    "- \"⋆˚ hindi\" is Bollywood / film soundtracks and older Hindi songs only. A Hindi title alone does NOT mean this playlist: a non-film song by an independent artist is \"⋆｡˚ indie\"."
+  ]
 }
