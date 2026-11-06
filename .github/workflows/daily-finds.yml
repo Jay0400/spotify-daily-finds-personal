@@ -3,7 +3,12 @@ name: daily finds
 on:
   schedule:
     - cron: "30 2 * * *"      # 02:30 UTC = 08:00 IST (GitHub may start it a little late)
-  workflow_dispatch: {}       # "Run workflow" button for a manual refresh
+  workflow_dispatch:          # "Run workflow" button for a manual refresh
+    inputs:
+      dry_run:
+        description: "Dry run (show picks, don't change Spotify)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write             # to save finds_history.json back to the repo
@@ -44,7 +49,8 @@ jobs:
           SPOTIPY_REDIRECT_URI: ${{ secrets.SPOTIPY_REDIRECT_URI }}
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python -u daily_finds.py
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python -u daily_finds.py $DRY
 
       - name: Save history (so songs aren't repeated and it learns from your saves)
         if: always()
