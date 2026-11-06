@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dailyfinds"
+version = "0.2.0"
+description = "Spotify daily discovery playlist, nightly genre sort and library makeover"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "spotipy>=2.26,<3",
+    "requests>=2.32,<3",
+    "Pillow>=11",
+    "ddgs>=9",
+    "PyYAML>=6,<7",
+    "anthropic>=2.5",
+]
+
+[project.scripts]
+daily-finds = "dailyfinds.daily_finds:main"
+nightly-sort = "dailyfinds.nightly_sort:main"
+spotify-makeover = "dailyfinds.makeover:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["dailyfinds"]

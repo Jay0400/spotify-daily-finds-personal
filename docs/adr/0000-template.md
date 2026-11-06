@@ -29,4 +29,4 @@ What we will do, in one or two short paragraphs or a list.
 
 ## References
 
-- Code, docs, issues, links.
+- Code (`src/dailyfinds/...`), config (`configs/...`), docs, issues, links.

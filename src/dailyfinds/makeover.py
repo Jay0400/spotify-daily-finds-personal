@@ -1,14 +1,13 @@
-#!/usr/bin/env python3
 """
-spotify_makeover.py: declutter a Spotify library into a few curated master playlists.
+spotify-makeover: declutter a Spotify library into a few curated master playlists.
 
 Phases:
-  --audit                     read-only; writes my_library_audit.json
+  --audit                     read-only; writes state/backups/my_library_audit.json
   --execute [--archive-old]   merge -> profile cleanup -> pinterest covers
      --skip-covers            merge + cleanup only
      --covers-only            redo covers for existing masters
-  --upload-covers             upload whatever is in ./covers_preview right now
-  --config PATH               config file (default: makeover_config.json)
+  --upload-covers             upload whatever is in state/covers right now
+  --config PATH               genre config (default: configs/genres.yaml)
 
 Nothing is ever deleted. Owned playlists are made private, or unfollowed with
 --archive-old (recoverable at spotify.com/account/recover-playlists).
@@ -18,9 +17,7 @@ from __future__ import annotations
 
 import argparse
 import base64
-import io
 import json
-import os
 import re
 import sys
 import time
@@ -31,9 +28,24 @@ from pathlib import Path
 
 import requests
 import spotipy
-from PIL import Image, ImageOps
-from spotipy.cache_handler import CacheFileHandler
-from spotipy.oauth2 import SpotifyOAuth
+
+from .config import ROOT, load_genres, path, settings
+from .log import finish, header, log, record_error
+from .spotify import (
+    fetch_all_playlists,
+    fetch_playlist_items,
+    get_spotify,
+    is_local,
+    is_protected,
+    item_artists,
+    item_count,
+    item_label,
+    item_uri,
+    item_year,
+    looks_like_blend,
+    to_cover_jpeg,
+)
+from .util import chunks
 
 try:
     from ddgs import DDGS
@@ -43,189 +55,22 @@ except ImportError:  # older package name
     except ImportError:
         DDGS = None
 
-HERE = Path(__file__).resolve().parent
-ENV_PATH = HERE / ".env"
-TOKEN_CACHE = HERE / ".spotify_token_cache"
-AUDIT_PATH = HERE / "my_library_audit.json"
-TRACKS_PATH = HERE / "my_library_tracks.json"
-SORT_PREVIEW_PATH = HERE / "sort_preview.json"
-DEFAULT_CONFIG = HERE / "makeover_config.json"
-CLEANUP_LOG = HERE / "cleanup_log.json"
-COVERS_DIR = HERE / "covers_preview"
+S = settings()
+BACKUPS = path("backups")
+AUDIT_PATH = BACKUPS / "my_library_audit.json"
+TRACKS_PATH = BACKUPS / "my_library_tracks.json"
+SORT_PREVIEW_PATH = BACKUPS / "sort_preview.json"
+CLEANUP_LOG = BACKUPS / "cleanup_log.json"
+COVERS_DIR = path("covers")
 CANDIDATES_DIR = COVERS_DIR / "candidates"
 MANIFEST_PATH = COVERS_DIR / "_manifest.json"
+CANDIDATES_PER_MASTER = S["covers"]["candidates_per_master"]
+BROWSER_UA = S["http"]["browser_user_agent"]
+IMAGE_SEARCH_GAP_S = S["rate_limits"]["image_search_gap_s"]
 
-SCOPES = (
-    "playlist-read-private playlist-read-collaborative "
-    "playlist-modify-public playlist-modify-private ugc-image-upload"
-)
-COVER_SIZE = 600
-COVER_B64_LIMIT = 256 * 1024  # Spotify rejects base64 payloads >= 256 KB
-CANDIDATES_PER_MASTER = 3
-BROWSER_UA = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-)
+
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".bmp", ".tif", ".tiff"}
 
-
-# --------------------------------------------------------------------------- #
-# logging / errors
-# --------------------------------------------------------------------------- #
-
-ERRORS: list[str] = []
-
-
-def log(msg: str = "", indent: int = 0) -> None:
-    print("  " * indent + msg, flush=True)
-
-
-def header(msg: str) -> None:
-    print(f"\n=== {msg} ===", flush=True)
-
-
-def record_error(context: str, exc: BaseException, indent: int = 1) -> None:
-    """Log an error loudly and remember it for the final summary."""
-    if isinstance(exc, spotipy.SpotifyException):
-        detail = f"HTTP {exc.http_status} {exc.code}: {exc.msg}"
-        if getattr(exc, "reason", None):
-            detail += f" (reason: {exc.reason})"
-    else:
-        detail = f"{type(exc).__name__}: {exc}"
-    log(f"!! ERROR {context}: {detail}", indent)
-    ERRORS.append(f"{context}: {detail}")
-
-
-def finish(step: str) -> int:
-    header(f"{step} finished")
-    if ERRORS:
-        log(f"{len(ERRORS)} error(s):")
-        for e in ERRORS:
-            log(f"- {e}", 1)
-        return 1
-    log("no errors.")
-    return 0
-
-
-# --------------------------------------------------------------------------- #
-# env + auth
-# --------------------------------------------------------------------------- #
-
-def load_env(path: Path = ENV_PATH) -> None:
-    """Minimal .env parser: KEY=VALUE lines, # comments, optional quotes, optional 'export'."""
-    if not path.exists():
-        return
-    for raw in path.read_text(encoding="utf-8-sig").splitlines():
-        line = raw.strip()
-        if not line or line.startswith("#") or "=" not in line:
-            continue
-        if line.startswith("export "):
-            line = line[len("export "):].strip()
-        key, _, value = line.partition("=")
-        key, value = key.strip(), value.strip()
-        if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
-            value = value[1:-1]
-        elif value.startswith("#"):
-            value = ""                       # "KEY=   # comment" means no value
-        elif " #" in value:
-            value = value.split(" #", 1)[0].rstrip()
-        os.environ.setdefault(key, value)
-
-
-def get_spotify() -> spotipy.Spotify:
-    load_env()
-    missing = [k for k in ("SPOTIPY_CLIENT_ID", "SPOTIPY_CLIENT_SECRET", "SPOTIPY_REDIRECT_URI")
-               if not os.environ.get(k)]
-    if missing:
-        sys.exit(f"Missing {', '.join(missing)}: put them in {ENV_PATH} (see .env.example).")
-    auth = SpotifyOAuth(
-        scope=SCOPES,
-        cache_handler=CacheFileHandler(cache_path=str(TOKEN_CACHE)),
-        open_browser=True,
-    )
-    if not auth.validate_token(auth.cache_handler.get_cached_token()):
-        log("No cached token: opening your browser for Spotify login...")
-        log(f"(waiting for the redirect on {os.environ['SPOTIPY_REDIRECT_URI']})")
-    return spotipy.Spotify(auth_manager=auth, requests_timeout=30, retries=5)
-
-
-# --------------------------------------------------------------------------- #
-# spotify helpers
-# --------------------------------------------------------------------------- #
-
-def item_count(pl: dict) -> int | None:
-    """Track total from a playlist object ('tracks' in the old API, 'items' in the newer one)."""
-    for key in ("tracks", "items"):
-        block = pl.get(key)
-        if isinstance(block, dict) and "total" in block:
-            return block["total"]
-    return None
-
-
-def fetch_all_playlists(sp: spotipy.Spotify) -> list[dict]:
-    playlists, offset = [], 0
-    while True:
-        page = sp.current_user_playlists(limit=50, offset=offset)
-        batch = [p for p in page.get("items", []) if p]  # API sometimes returns null entries
-        playlists.extend(batch)
-        log(f"fetched {len(playlists)} / {page.get('total', '?')} playlists", 1)
-        if not page.get("next"):
-            break
-        offset += 50
-    return playlists
-
-
-def fetch_playlist_items(sp: spotipy.Spotify, playlist_id: str) -> list[dict]:
-    """All playlist entries' track/episode objects (None entries dropped)."""
-    out, offset = [], 0
-    while True:
-        page = sp.playlist_items(playlist_id, limit=100, offset=offset,
-                                 additional_types=("track", "episode"))
-        for entry in page.get("items", []):
-            if not entry:
-                continue
-            obj = entry.get("item") or entry.get("track")  # 'item' in the newer API
-            if obj:
-                out.append(obj)
-        if not page.get("next"):
-            break
-        offset += 100
-    return out
-
-
-def item_uri(obj: dict) -> str | None:
-    return obj.get("uri")
-
-
-def is_local(obj: dict) -> bool:
-    return bool(obj.get("is_local")) or (obj.get("uri") or "").startswith("spotify:local:")
-
-
-def item_artists(obj: dict) -> list[str]:
-    if obj.get("artists"):
-        return [a.get("name") for a in obj["artists"] if a and a.get("name")]
-    show = obj.get("show") or {}
-    return [show["name"]] if show.get("name") else []
-
-
-def item_year(obj: dict) -> int | None:
-    date = (obj.get("album") or {}).get("release_date") or obj.get("release_date") or ""
-    return int(date[:4]) if date[:4].isdigit() else None
-
-
-def item_label(obj: dict) -> str:
-    artists = ", ".join(item_artists(obj)) or "?"
-    return f"{artists} - {obj.get('name') or '?'}"
-
-
-def chunks(seq: list, n: int):
-    for i in range(0, len(seq), n):
-        yield seq[i:i + n]
-
-
-# --------------------------------------------------------------------------- #
-# phase 1: audit
-# --------------------------------------------------------------------------- #
 
 def run_audit(sp: spotipy.Spotify) -> int:
     header("authenticating")
@@ -272,13 +117,23 @@ def run_audit(sp: spotipy.Spotify) -> int:
             )
             track_dump[pl["id"]] = {
                 "name": entry["name"],
-                "tracks": [{"uri": o.get("uri"), "name": o.get("name"),
-                            "artists": item_artists(o), "year": item_year(o),
-                            "local": is_local(o)} for o in items],
+                "tracks": [
+                    {
+                        "uri": o.get("uri"),
+                        "name": o.get("name"),
+                        "artists": item_artists(o),
+                        "year": item_year(o),
+                        "local": is_local(o),
+                    }
+                    for o in items
+                ],
             }
-            log(f"[{i}/{len(playlists)}] {entry['name']!r}: {entry['track_count']} tracks "
+            log(
+                f"[{i}/{len(playlists)}] {entry['name']!r}: {entry['track_count']} tracks "
                 f"({entry['unique_tracks']} unique, {entry['local_files']} local)"
-                f"{'' if owned else '  [followed]'}", 1)
+                f"{'' if owned else '  [followed]'}",
+                1,
+            )
         except Exception as exc:  # keep auditing the rest, but loudly
             entry["error"] = str(exc)
             record_error(f"reading tracks of {pl.get('name')!r} ({pl['id']})", exc)
@@ -295,16 +150,12 @@ def run_audit(sp: spotipy.Spotify) -> int:
     }
     AUDIT_PATH.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
     TRACKS_PATH.write_text(json.dumps(track_dump, indent=1, ensure_ascii=False), encoding="utf-8")
-    log(f"\nwrote {AUDIT_PATH.name}: {out['playlist_count']} playlists "
-        f"({out['owned_count']} owned, {out['followed_count']} followed)")
+    log(
+        f"\nwrote {AUDIT_PATH.name}: {out['playlist_count']} playlists "
+        f"({out['owned_count']} owned, {out['followed_count']} followed)"
+    )
     log(f"wrote {TRACKS_PATH.name}: full track lists for song-level sorting")
     return finish("audit")
-
-
-def looks_like_blend(pl: dict) -> bool:
-    """Heuristic: Spotify Blends say 'blend' in the name/description (e.g. 'A blend of ...')."""
-    text = f"{pl.get('name') or ''} {pl.get('description') or ''}".lower()
-    return "blend" in text
 
 
 def _spread(items: list, n: int) -> list:
@@ -315,74 +166,10 @@ def _spread(items: list, n: int) -> list:
     return [items[int(i * step)] for i in range(n)]
 
 
-# --------------------------------------------------------------------------- #
-# phase 2: config
-# --------------------------------------------------------------------------- #
-
-def load_config(path: Path) -> dict:
-    """
-    {
-      "masters": [{"name", "description", "pinterest_search_query",
-                   "source_playlist_ids": [...]}],   # songs default into this master
-      "sort_playlist_ids": [...],   # mixed playlists: songs routed only by the rules below
-      "artist_routes": {"Artist Name": "master name"},          # beats playlist default
-      "track_routes":  {"spotify:track:...": "master name"},    # beats everything
-      "genre_rules": ["- \"master\" is ...", ...]   # optional: extra hints for nightly_sort's AI
-    }
-    "pinterest_search_query" is optional: masters without one get no cover.
-    """
-    if not path.exists():
-        sys.exit(f"Config not found: {path}")
-    data = json.loads(path.read_text(encoding="utf-8"))
-    masters = data.get("masters")
-    if not isinstance(masters, list) or not masters:
-        sys.exit(f"{path}: expected a non-empty 'masters' list")
-    names, default_of = set(), {}
-    for i, m in enumerate(masters):
-        for key in ("name", "description"):
-            if key not in m:
-                sys.exit(f"{path}: master #{i + 1} is missing '{key}'")
-        if m["name"] in names:
-            sys.exit(f"{path}: duplicate master name {m['name']!r}")
-        names.add(m["name"])
-        m.setdefault("source_playlist_ids", [])
-        for src in m["source_playlist_ids"]:
-            if src in default_of:
-                sys.exit(f"{path}: playlist {src} is a source of both "
-                         f"{default_of[src]!r} and {m['name']!r}")
-            default_of[src] = m["name"]
-    cfg = {
-        "masters": masters,
-        "sort_playlist_ids": list(data.get("sort_playlist_ids", [])),
-        # followed playlists to drop without merging (e.g. ones the API won't let us read)
-        "unfollow_playlist_ids": list(data.get("unfollow_playlist_ids", [])),
-        "artist_routes": {k: v for k, v in data.get("artist_routes", {}).items()
-                          if not k.startswith("_")},
-        "track_routes": {k: v for k, v in data.get("track_routes", {}).items()
-                         if not k.startswith("_")},
-    }
-    rules = data.get("genre_rules", [])
-    cfg["genre_rules"] = "\n".join(rules) if isinstance(rules, list) else str(rules)
-    for kind in ("artist_routes", "track_routes"):
-        for key, target in cfg[kind].items():
-            if target not in names:
-                sys.exit(f"{path}: {kind}[{key!r}] points to unknown master {target!r}")
-    return cfg
-
-
-def is_protected(pl: dict | None) -> bool:
-    """Blends and collaborative playlists are never merged, hidden or unfollowed."""
-    return bool(pl) and (bool(pl.get("collaborative")) or looks_like_blend(pl))
-
-
 def slugify(name: str) -> str:
     slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
     return slug or "master"
 
-
-# --------------------------------------------------------------------------- #
-# phase 2 step 1: merge & dedupe
-# --------------------------------------------------------------------------- #
 
 def route_tracks(sp, cfg: dict, lib_by_id: dict, master_ids: set[str]) -> dict:
     """Read every source playlist and decide which master each song goes to.
@@ -397,12 +184,12 @@ def route_tracks(sp, cfg: dict, lib_by_id: dict, master_ids: set[str]) -> dict:
     artist_routes = {k.casefold(): v for k, v in cfg["artist_routes"].items()}
     track_routes = cfg["track_routes"]
 
-    assigned: dict[str, str] = {}               # uri -> master
-    song_keys: dict[str, str] = {}              # "artist|title" -> uri kept
-    dest = {m["name"]: [] for m in masters}     # master -> [uri] (ordered, unique)
+    assigned: dict[str, str] = {}  # uri -> master
+    song_keys: dict[str, str] = {}  # "artist|title" -> uri kept
+    dest = {m["name"]: [] for m in masters}  # master -> [uri] (ordered, unique)
     labels: dict[str, str] = {}
     unsorted: dict[str, dict] = {}
-    contrib: dict[str, set[str]] = {}           # source id -> masters it fed
+    contrib: dict[str, set[str]] = {}  # source id -> masters it fed
     read_failed, skipped = set(), set()
     local_skipped = 0
 
@@ -433,12 +220,18 @@ def route_tracks(sp, cfg: dict, lib_by_id: dict, master_ids: set[str]) -> dict:
             if not uri:
                 continue
             labels[uri] = item_label(o)
-            target = track_routes.get(uri) or next(
-                (artist_routes[a.casefold()] for a in item_artists(o)
-                 if a.casefold() in artist_routes), None) or default_of.get(src)
+            target = (
+                track_routes.get(uri)
+                or next(
+                    (artist_routes[a.casefold()] for a in item_artists(o) if a.casefold() in artist_routes),
+                    None,
+                )
+                or default_of.get(src)
+            )
             if not target:
-                info = unsorted.setdefault(uri, {"uri": uri, "track": labels[uri],
-                                                 "year": item_year(o), "from": []})
+                info = unsorted.setdefault(
+                    uri, {"uri": uri, "track": labels[uri], "year": item_year(o), "from": []}
+                )
                 info["from"].append(src)
                 counts["(unsorted)"] += 1
                 continue
@@ -457,7 +250,7 @@ def route_tracks(sp, cfg: dict, lib_by_id: dict, master_ids: set[str]) -> dict:
         log(f"{label}: {len(items)} entries -> {summary or 'empty'}", 1)
 
     for uri in [u for u in unsorted if u in assigned]:
-        del unsorted[uri]   # routed from another playlist after all
+        del unsorted[uri]  # routed from another playlist after all
     unsorted_srcs = {s for info in unsorted.values() for s in info["from"]}
 
     log("")
@@ -466,26 +259,36 @@ def route_tracks(sp, cfg: dict, lib_by_id: dict, master_ids: set[str]) -> dict:
     log(f"local files skipped (API can't add them): {local_skipped}", 1)
     if unsorted:
         log(f"!! {len(unsorted)} song(s) matched no rule; their playlists will stay as-is", 1)
-    return {"dest": dest, "labels": labels, "contrib": contrib, "sources": sources,
-            "read_failed": read_failed, "skipped": skipped, "unsorted": unsorted,
-            "unsorted_srcs": unsorted_srcs, "local_skipped": local_skipped}
+    return {
+        "dest": dest,
+        "labels": labels,
+        "contrib": contrib,
+        "sources": sources,
+        "read_failed": read_failed,
+        "skipped": skipped,
+        "unsorted": unsorted,
+        "unsorted_srcs": unsorted_srcs,
+        "local_skipped": local_skipped,
+    }
 
 
 def write_sort_preview(routing: dict) -> None:
     labels = routing["labels"]
     preview = {
-        "masters": {name: {"count": len(uris), "tracks": [labels.get(u, u) for u in uris]}
-                    for name, uris in routing["dest"].items()},
+        "masters": {
+            name: {"count": len(uris), "tracks": [labels.get(u, u) for u in uris]}
+            for name, uris in routing["dest"].items()
+        },
         "unsorted": list(routing["unsorted"].values()),
         "local_files_skipped": routing["local_skipped"],
     }
-    SORT_PREVIEW_PATH.write_text(json.dumps(preview, indent=1, ensure_ascii=False),
-                                 encoding="utf-8")
+    SORT_PREVIEW_PATH.write_text(json.dumps(preview, indent=1, ensure_ascii=False), encoding="utf-8")
     log(f"\nwrote {SORT_PREVIEW_PATH.name} (dry run: nothing was changed on Spotify)")
 
 
-def merge_masters(sp, masters: list[dict], routing: dict,
-                  existing_by_name: dict[str, dict]) -> dict[str, dict]:
+def merge_masters(
+    sp, masters: list[dict], routing: dict, existing_by_name: dict[str, dict]
+) -> dict[str, dict]:
     """Create/reuse masters and add their routed songs. Returns {name: {"id", "ok"}}."""
     header("step 1b/3: filling master playlists")
     results = {}
@@ -503,8 +306,7 @@ def merge_masters(sp, masters: list[dict], routing: dict,
                 present = {item_uri(o) for o in fetch_playlist_items(sp, pid) if item_uri(o)}
                 log(f"already contains {len(present)} tracks", 1)
             else:
-                created = sp.current_user_playlist_create(name, public=True,
-                                                          description=m["description"])
+                created = sp.current_user_playlist_create(name, public=True, description=m["description"])
                 pid = created["id"]
                 present = set()
                 log(f"created playlist {pid}", 1)
@@ -521,12 +323,15 @@ def merge_masters(sp, masters: list[dict], routing: dict,
     return results
 
 
-# --------------------------------------------------------------------------- #
-# phase 2 step 2: profile cleanup
-# --------------------------------------------------------------------------- #
-
-def cleanup_old(sp, my_id: str, routing: dict, merge_results: dict[str, dict],
-                lib_by_id: dict, archive_old: bool, unfollow_ids: list[str]) -> None:
+def cleanup_old(
+    sp,
+    my_id: str,
+    routing: dict,
+    merge_results: dict[str, dict],
+    lib_by_id: dict,
+    archive_old: bool,
+    unfollow_ids: list[str],
+) -> None:
     """Hide a source playlist only if every song it fed landed safely in a master."""
     header("step 2/3: profile cleanup" + (" (--archive-old)" if archive_old else ""))
     master_ids = {r["id"] for r in merge_results.values() if r["id"]}
@@ -551,8 +356,11 @@ def cleanup_old(sp, my_id: str, routing: dict, merge_results: dict[str, dict],
     for pid in unfollow_ids:
         pl = lib_by_id.get(pid)
         if pl and (pl.get("owner") or {}).get("id") == my_id:
-            log(f"{pl.get('name')!r}: in unfollow_playlist_ids but you own it; skipping "
-                f"(list it as a source instead)", 1)
+            log(
+                f"{pl.get('name')!r}: in unfollow_playlist_ids but you own it; skipping "
+                f"(list it as a source instead)",
+                1,
+            )
             continue
         if pid not in master_ids:
             targets.setdefault(pid, "(unfollowed, not merged)")
@@ -579,10 +387,17 @@ def cleanup_old(sp, my_id: str, routing: dict, merge_results: dict[str, dict],
                 sp.current_user_unfollow_playlist(src)
                 action = "unfollowed (owned, recoverable)" if owned else "unfollowed"
             log(f"{name!r}: {action}", 1)
-            actions.append({"id": src, "name": name, "owned_by_me": owned,
-                            "collaborative": pl.get("collaborative"),
-                            "action": action, "merged_into": master,
-                            "at": datetime.now(timezone.utc).isoformat(timespec="seconds")})
+            actions.append(
+                {
+                    "id": src,
+                    "name": name,
+                    "owned_by_me": owned,
+                    "collaborative": pl.get("collaborative"),
+                    "action": action,
+                    "merged_into": master,
+                    "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                }
+            )
         except Exception as exc:
             record_error(f"cleanup of {name!r} ({src})", exc)
 
@@ -590,17 +405,15 @@ def cleanup_old(sp, my_id: str, routing: dict, merge_results: dict[str, dict],
         prior = []
         if CLEANUP_LOG.exists():
             prior = json.loads(CLEANUP_LOG.read_text(encoding="utf-8"))
-        CLEANUP_LOG.write_text(json.dumps(prior + actions, indent=2, ensure_ascii=False),
-                               encoding="utf-8")
+        CLEANUP_LOG.write_text(json.dumps(prior + actions, indent=2, ensure_ascii=False), encoding="utf-8")
         log(f"logged {len(actions)} change(s) to {CLEANUP_LOG.name}", 1)
     if any(a["owned_by_me"] and a["action"].startswith("unfollowed") for a in actions):
-        log("owned playlists you unfollowed can be restored for 90 days at "
-            "https://www.spotify.com/account/recover-playlists/", 1)
+        log(
+            "owned playlists you unfollowed can be restored for 90 days at "
+            + S["endpoints"]["spotify_recover"],
+            1,
+        )
 
-
-# --------------------------------------------------------------------------- #
-# phase 2 step 3: pinterest covers
-# --------------------------------------------------------------------------- #
 
 PINIMG_SIZE_RE = re.compile(r"(i\.pinimg\.com/)(?:\d+x\d*|originals)(/)")
 
@@ -609,8 +422,7 @@ def pinimg_variants(url: str) -> list[str]:
     """For pinimg URLs: originals first, then 736x, then what we got."""
     if "pinimg.com" not in url or not PINIMG_SIZE_RE.search(url):
         return [url]
-    variants = [PINIMG_SIZE_RE.sub(r"\1originals\2", url),
-                PINIMG_SIZE_RE.sub(r"\g<1>736x\2", url), url]
+    variants = [PINIMG_SIZE_RE.sub(r"\1originals\2", url), PINIMG_SIZE_RE.sub(r"\g<1>736x\2", url), url]
     return list(dict.fromkeys(variants))
 
 
@@ -653,47 +465,21 @@ def search_images(query: str, want: int = 2 * CANDIDATES_PER_MASTER) -> list[dic
         log(f"'{q}': {len(results)} results, {len(pins)} pinterest so far", 2)
         if len(pins) >= want:
             break
-        time.sleep(1.5)
+        time.sleep(IMAGE_SEARCH_GAP_S)
     return pins if len(pins) >= CANDIDATES_PER_MASTER else pins + others
 
 
 def download(url: str) -> bytes:
-    resp = requests.get(url, headers={"User-Agent": BROWSER_UA,
-                                      "Referer": "https://www.pinterest.com/"},
-                        timeout=20)
+    resp = requests.get(
+        url,
+        headers={"User-Agent": BROWSER_UA, "Referer": "https://www.pinterest.com/"},
+        timeout=S["http"]["timeout_s"],
+    )
     resp.raise_for_status()
     ctype = resp.headers.get("Content-Type", "")
     if ctype and not ctype.startswith("image/"):
         raise ValueError(f"not an image (Content-Type {ctype})")
     return resp.content
-
-
-def to_cover_jpeg(raw: bytes) -> bytes:
-    """EXIF-transpose, center-crop square, 600x600 RGB baseline JPEG, base64 < 256 KB."""
-    img = Image.open(io.BytesIO(raw))
-    img.seek(0)
-    img = ImageOps.exif_transpose(img)
-    if img.mode in ("RGBA", "LA", "P"):
-        img = img.convert("RGBA")
-        bg = Image.new("RGB", img.size, (0, 0, 0))
-        bg.paste(img, mask=img.getchannel("A"))
-        img = bg
-    else:
-        img = img.convert("RGB")
-    if min(img.size) < 300:
-        raise ValueError(f"image too small ({img.size[0]}x{img.size[1]})")
-
-    size = COVER_SIZE
-    while size >= 300:
-        square = ImageOps.fit(img, (size, size), Image.LANCZOS, centering=(0.5, 0.5))
-        for quality in range(95, 29, -5):
-            buf = io.BytesIO()
-            square.save(buf, "JPEG", quality=quality, optimize=True, progressive=False)
-            data = buf.getvalue()
-            if len(base64.b64encode(data)) < COVER_B64_LIMIT:
-                return data
-        size -= 60
-    raise ValueError("could not compress below 256 KB base64")
 
 
 def build_covers(masters: list[dict], ids: dict[str, str]) -> dict:
@@ -748,14 +534,14 @@ def build_covers(masters: list[dict], ids: dict[str, str]) -> dict:
             old.unlink()
         (COVERS_DIR / f"{slug}.jpg").write_bytes(saved[0].read_bytes())
         manifest[slug] = {"playlist_id": pid, "name": name, "sources": sources}
-        time.sleep(1.5)  # be gentle with DDG
+        time.sleep(IMAGE_SEARCH_GAP_S)  # be gentle with DDG
 
     existing = {}
     if MANIFEST_PATH.exists():
         existing = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     existing.update(manifest)
     MANIFEST_PATH.write_text(json.dumps(existing, indent=2, ensure_ascii=False), encoding="utf-8")
-    log(f"\nwrote {len(manifest)} cover(s) + {MANIFEST_PATH.relative_to(HERE)}")
+    log(f"\nwrote {len(manifest)} cover(s) + {MANIFEST_PATH.relative_to(ROOT)}")
     return manifest
 
 
@@ -768,10 +554,13 @@ def upload_covers(sp, slugs: list[str] | None = None) -> None:
     for slug, info in manifest.items():
         if slugs is not None and slug not in slugs:
             continue
-        files = sorted((p for p in COVERS_DIR.glob(f"{slug}.*") if p.suffix.lower() in IMAGE_EXTS),
-                       key=lambda p: p.stat().st_mtime, reverse=True)
+        files = sorted(
+            (p for p in COVERS_DIR.glob(f"{slug}.*") if p.suffix.lower() in IMAGE_EXTS),
+            key=lambda p: p.stat().st_mtime,
+            reverse=True,
+        )
         if not files:
-            record_error(f"[{info['name']}] upload", FileNotFoundError(f"no covers_preview/{slug}.*"))
+            record_error(f"[{info['name']}] upload", FileNotFoundError(f"no {COVERS_DIR}/{slug}.*"))
             continue
         if len(files) > 1:
             log(f"{slug}: several files, using newest ({files[0].name})", 1)
@@ -779,8 +568,7 @@ def upload_covers(sp, slugs: list[str] | None = None) -> None:
             jpeg = to_cover_jpeg(files[0].read_bytes())  # re-crop/compress swapped files too
             payload = base64.b64encode(jpeg).decode("ascii")
             sp.playlist_upload_cover_image(info["playlist_id"], payload)
-            log(f"{info['name']}: uploaded {files[0].name} "
-                f"({len(payload) // 1024} KB base64)", 1)
+            log(f"{info['name']}: uploaded {files[0].name} ({len(payload) // 1024} KB base64)", 1)
         except Exception as exc:
             record_error(f"[{info['name']}] cover upload", exc)
     log("Spotify can take a minute to show new covers.", 1)
@@ -791,28 +579,23 @@ def pause_then_upload(sp, slugs: list[str]) -> None:
         log("no covers were built, nothing to upload")
         return
     try:
-        input("\nCheck ./covers_preview/ — Press Enter to upload to Spotify, "
-              "or swap any image file first...")
+        input(f"\nCheck {COVERS_DIR} — Press Enter to upload to Spotify, or swap any image file first...")
     except EOFError:
         log("\n(no interactive terminal) covers are ready but NOT uploaded.")
-        log("Review ./covers_preview/, then run:  python spotify_makeover.py --upload-covers")
+        log(f"Review {COVERS_DIR}, then run:  spotify-makeover --upload-covers")
         return
     upload_covers(sp, slugs)
 
 
-# --------------------------------------------------------------------------- #
-# phase 2 driver
-# --------------------------------------------------------------------------- #
-
-def run_execute(sp, config_path: Path, archive_old: bool, skip_covers: bool,
-                covers_only: bool, dry_run: bool) -> int:
-    cfg = load_config(config_path)
+def run_execute(
+    sp, config_path: Path, archive_old: bool, skip_covers: bool, covers_only: bool, dry_run: bool
+) -> int:
+    cfg = load_genres(config_path)
     masters = cfg["masters"]
     header("authenticating")
     me = sp.me()
     my_id = me["id"]
-    log(f"logged in as {me.get('display_name') or my_id}; {len(masters)} masters "
-        f"from {config_path.name}", 1)
+    log(f"logged in as {me.get('display_name') or my_id}; {len(masters)} masters from {config_path.name}", 1)
     log("fetching library...", 1)
     library = fetch_all_playlists(sp)
     lib_by_id = {pl["id"]: pl for pl in library}
@@ -820,8 +603,7 @@ def run_execute(sp, config_path: Path, archive_old: bool, skip_covers: bool,
     for pl in library:
         if (pl.get("owner") or {}).get("id") == my_id:
             existing_by_name.setdefault(pl.get("name"), pl)
-    master_ids = {existing_by_name[m["name"]]["id"] for m in masters
-                  if m["name"] in existing_by_name}
+    master_ids = {existing_by_name[m["name"]]["id"] for m in masters if m["name"] in existing_by_name}
 
     if covers_only:
         ids = {}
@@ -836,8 +618,7 @@ def run_execute(sp, config_path: Path, archive_old: bool, skip_covers: bool,
             write_sort_preview(routing)
             return finish("dry run")
         results = merge_masters(sp, masters, routing, existing_by_name)
-        cleanup_old(sp, my_id, routing, results, lib_by_id, archive_old,
-                    cfg["unfollow_playlist_ids"])
+        cleanup_old(sp, my_id, routing, results, lib_by_id, archive_old, cfg["unfollow_playlist_ids"])
         ids = {n: r["id"] for n, r in results.items() if r["id"]}
 
     if skip_covers:
@@ -849,26 +630,38 @@ def run_execute(sp, config_path: Path, archive_old: bool, skip_covers: bool,
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__,
-                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        prog="spotify-makeover", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     mode = ap.add_mutually_exclusive_group(required=True)
-    mode.add_argument("--audit", action="store_true", help="phase 1: write my_library_audit.json")
+    mode.add_argument(
+        "--audit", action="store_true", help="phase 1: write state/backups/my_library_audit.json"
+    )
     mode.add_argument("--execute", action="store_true", help="phase 2: merge, cleanup, covers")
-    mode.add_argument("--upload-covers", action="store_true",
-                      help="upload the current covers_preview/<slug>.* files")
-    ap.add_argument("--archive-old", action="store_true",
-                    help="unfollow old owned playlists instead of making them private")
+    mode.add_argument(
+        "--upload-covers", action="store_true", help="upload the current state/covers/<slug>.* files"
+    )
+    ap.add_argument(
+        "--archive-old",
+        action="store_true",
+        help="unfollow old owned playlists instead of making them private",
+    )
     ap.add_argument("--skip-covers", action="store_true", help="merge + cleanup only")
     ap.add_argument("--covers-only", action="store_true", help="redo covers for existing masters")
-    ap.add_argument("--dry-run", action="store_true",
-                    help="with --execute: sort songs and write sort_preview.json, change nothing")
-    ap.add_argument("--config", type=Path, default=DEFAULT_CONFIG, help="config path")
+    ap.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="with --execute: sort songs and write state/backups/sort_preview.json, change nothing",
+    )
+    ap.add_argument("--config", type=Path, default=path("genres"), help="config path")
     args = ap.parse_args()
+    # everything the makeover writes goes under state/; create it on a fresh copy
+    BACKUPS.mkdir(parents=True, exist_ok=True)
+    COVERS_DIR.mkdir(parents=True, exist_ok=True)
 
     if args.skip_covers and args.covers_only:
         ap.error("--skip-covers and --covers-only are mutually exclusive")
-    if (args.archive_old or args.skip_covers or args.covers_only or args.dry_run) \
-            and not args.execute:
+    if (args.archive_old or args.skip_covers or args.covers_only or args.dry_run) and not args.execute:
         ap.error("--archive-old/--skip-covers/--covers-only/--dry-run only apply to --execute")
 
     try:
@@ -876,8 +669,9 @@ def main() -> int:
         if args.audit:
             return run_audit(sp)
         if args.execute:
-            return run_execute(sp, args.config, args.archive_old, args.skip_covers,
-                               args.covers_only, args.dry_run)
+            return run_execute(
+                sp, args.config, args.archive_old, args.skip_covers, args.covers_only, args.dry_run
+            )
         upload_covers(sp)
         return finish("upload")
     except KeyboardInterrupt:

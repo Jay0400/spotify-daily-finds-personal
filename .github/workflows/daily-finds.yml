@@ -11,9 +11,9 @@ on:
         default: false
 
 permissions:
-  contents: write             # to save finds_history.json back to the repo
+  contents: write             # to save state/finds_history.json back to the repo
 
-concurrency: spotify-state     # never overlaps with the nightly sort
+concurrency: spotify-state    # never overlaps with the nightly sort
 
 jobs:
   run:
@@ -27,12 +27,13 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt
+      - name: Install
+        run: pip install -r requirements.txt && pip install --no-deps -e .
 
-      - name: Restore Last.fm cache
+      - name: Restore API cache
         uses: actions/cache@v4
         with:
-          path: .finds_cache.json
+          path: state/cache.json
           key: finds-cache-${{ github.run_id }}
           restore-keys: finds-cache-
 
@@ -44,6 +45,7 @@ jobs:
       - name: Build today's playlist
         env:
           PYTHONIOENCODING: utf-8
+          PYTHONUNBUFFERED: "1"
           SPOTIPY_CLIENT_ID: ${{ secrets.SPOTIPY_CLIENT_ID }}
           SPOTIPY_CLIENT_SECRET: ${{ secrets.SPOTIPY_CLIENT_SECRET }}
           SPOTIPY_REDIRECT_URI: ${{ secrets.SPOTIPY_REDIRECT_URI }}
@@ -51,18 +53,20 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
-        run: python -u daily_finds.py $DRY
+        run: daily-finds $DRY
 
       - name: Save history (so songs aren't repeated and it learns from your saves)
         if: always()
+        env:
+          BRANCH: ${{ github.ref_name }}
         run: |
           rm -f .spotify_token_cache
           git config user.name "daily-finds-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f finds_history.json finds_log/*.json 2>/dev/null || true
+          git add -f state/finds_history.json state/logs/*.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "daily finds $(date -u +%F)"
-          git pull --rebase -X theirs origin main && git push
+          git pull --rebase -X theirs origin "$BRANCH" && git push origin "HEAD:$BRANCH"
 
       - name: Tell your phone if the run failed
         if: failure()
@@ -71,4 +75,5 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           [ -n "$NTFY_TOPIC" ] || exit 0
-          curl -s -H "Title: daily finds failed" -H "Tags: warning" -H "Click: $RUN_URL"             -d "Today's playlist was not updated. Tap to see what went wrong." "https://ntfy.sh/$NTFY_TOPIC"
+          curl -s -H "Title: daily finds failed" -H "Tags: warning" -H "Click: $RUN_URL" \
+            -d "Today's playlist was not updated. Tap to see what went wrong." "https://ntfy.sh/$NTFY_TOPIC"

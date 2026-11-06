@@ -1,15 +1,31 @@
+# secrets: never commit
 .env
+.env.*
+!.env.example
 .spotify_token_cache
-covers_preview/*
-!covers_preview/daily-finds.jpg
-.venv/
-__pycache__/
-.finds_cache.json
-finds_history.json
-finds_log/
 
-# personal library backups from the makeover (stay on this laptop)
-my_library_audit.json
-my_library_tracks.json
-sort_preview.json
-cleanup_log.json
+# archive of non-essential files (see _archive/ARCHIVE_INDEX.md; delete when you're sure)
+_archive/
+
+# runtime state: only the two history files are committed (by the bot)
+state/*
+!state/finds_history.json
+!state/sort_state.json
+
+# python / tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+*.log
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,35 @@
+# Example genre config. Copy to configs/genres.yaml and edit.
+# Run `spotify-makeover --audit` first to see your playlist ids (state/backups/my_library_audit.json).
+#   masters             your genre playlists; source_playlist_ids = old playlists whose songs default here
+#   sort_playlist_ids   mixed playlists whose songs are routed only by the rules below
+#   artist_routes       artist -> master (beats the playlist default); keys starting with _ are ignored
+#   track_routes        spotify:track:... -> master (beats everything)
+#   genre_rules         plain-language hints for the nightly sort's AI
+#   pinterest_search_query (optional) image search for the cover; omit for no cover
+
+masters:
+- name: indie
+  description: indie, alt and singer-songwriter
+  pinterest_search_query: site:pinterest.com dreamy bedroom window light film photo
+  source_playlist_ids: []
+- name: hip hop
+  description: rap, trap and hip hop
+  pinterest_search_query: site:pinterest.com street at night film photo
+  source_playlist_ids: []
+- name: electronic
+  description: house, garage, dance and electronic
+  pinterest_search_query: site:pinterest.com warehouse rave lights film photo
+  source_playlist_ids: []
+- name: throwbacks
+  description: the songs you grew up with
+  source_playlist_ids: []
+sort_playlist_ids: []
+unfollow_playlist_ids: []
+artist_routes:
+  _example Artist Name: indie
+track_routes:
+  _example spotify:track:4uLU6hMCjMI75M1A2tKUQC: throwbacks
+genre_rules:
+- '- "indie" is independent music, not major-label pop.'
+- '- "throwbacks" is anything released before 2016. This rule wins over genre: an old hip hop song goes to throwbacks.'
+- '- "electronic" is club and dance music; electronic-leaning indie goes to indie.'

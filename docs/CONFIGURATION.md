@@ -1,220 +1,391 @@
 # Configuration reference
 
-Sources, in order of precedence:
-
-| Script | Lowest | Middle | Highest |
+| Source | Read by | Format | In git |
 |---|---|---|---|
-| `daily_finds.py` settings | `DEFAULTS` dict in code | `finds_config.json` (keys present override defaults) | none (no env or CLI overrides for settings) |
-| Environment variables (both scripts) | `.env` file | | process environment (already-set variables win; `.env` uses `setdefault`) |
+| `configs/base.yaml` | all jobs | YAML, sectioned | Yes. Shared defaults. No personal values, no secrets. |
+| `configs/settings.yaml` | all jobs | YAML, same structure as `base.yaml`, only the keys you change | Optional. Commit it in your private copy so CI uses it. Never in a pull request upstream. |
+| `$DAILYFINDS_SETTINGS` | all jobs | Path to another overlay file, used instead of `configs/settings.yaml` | n/a |
+| `configs/genres.yaml` | `spotify-makeover`, `nightly-sort` | YAML (or JSON via `--config x.json`) | Yes in your private copy, if you use the nightly sort in CI |
+| `.env` | all jobs | `KEY=VALUE` lines | No (git-ignored) |
+| Process environment / GitHub secrets | all jobs | Environment variables | Secrets are stored by GitHub |
+| GitHub repository variables | workflows | `DAILY_FINDS_ENABLED`, `NIGHTLY_SORT_ENABLED` | Stored by GitHub |
+| CLI flags | each command | See [CLI flags](#cli-flags) | n/a |
 
-If `finds_config.json` is missing, `daily_finds.py` creates it from `DEFAULTS` and logs `created finds_config.json with default settings`. Unknown keys in `finds_config.json` are ignored.
+## How settings are loaded
 
-## daily_finds.py settings (`finds_config.json`)
+1. `configs/base.yaml` is read.
+2. The overlay is read: the file named by `DAILYFINDS_SETTINGS` if set, else `configs/settings.yaml`. A relative path is taken from the repo root. If the file does not exist, it is skipped without a message.
+3. The two are deep-merged. Dicts merge key by key. Any other value (string, number, bool, list) in the overlay replaces the base value. Lists are replaced, not appended: an overlay `subreddits: [indieheads]` leaves only that one subreddit.
+4. Keys the code does not read are ignored. A misspelled key has no effect and no warning.
 
-"Code default" is the `DEFAULTS` dict in `daily_finds.py` (source of truth). "Current" is `finds_config.json` in the working tree on 2026-11-06. `nightly_sort.py` loads the same file and uses `ranker`, `ranker_model` and `sort_min_confidence`.
+Environment variables already set in the process win over `.env`.
 
-| Key | Type | Code default | Current | Allowed values | Scope | What it does | What breaks if wrong |
-|---|---|---|---|---|---|---|---|
-| `playlist_name` | string | `⋆˚ daily finds ✧` | same | Any playlist name | Step 1, 5 | Exact name of the playlist to write. Excluded from taste clusters. | A new name creates a new playlist. The old one stays and becomes a taste cluster (its songs count as known). |
-| `playlist_description` | string | `fresh drops + under-the-radar picks, chosen daily` | `made by my own bot ⋆ 50 new + under-the-radar songs, picked fresh every morning` | Short text (Spotify limits description length, about 300 characters) | Step 5 | Description. ` ⋆ updated <dd mon>` is appended. | Too long: Spotify rejects the update and the run fails before writing. |
-| `public` | bool | `true` | `true` | `true`, `false` | Step 5, creation only | Visibility when the playlist is created. | Has no effect on an existing playlist. Change visibility in Spotify. |
-| `size` | int | `25` | `50` | 1 to 100 | Step 4, 5 | Songs per day. | Above 100: Spotify's replace call rejects it and the run fails. |
-| `fresh_days` | int | `21` | `21` | ≥ 1 | Step 2 | Release age limit for fresh releases and scene drops. | Too small: few fresh candidates. Too large: "fresh" songs are old. |
-| `max_artist_listeners` | int | `400000` | `400000` | ≥ 1 | Step 2, 3, 4 | Listener cap: new-to-you artists above this count as mainstream and are dropped. | Too low: few candidates. Too high: mainstream songs pass. |
-| `max_listeners_south_asian` | int | `40000` | `40000` | ≥ 1 | Step 2, 3, 4 | Listener cap for artists with a South Asian tag (`hindi`, `bollywood`, `desi`, `punjabi`, `tamil`, ...). | Same as above. The AI prompt tells the model to trust the MAINSTREAM flag, which uses this value. |
-| `max_mainstream_picks` | int | `3` | `5` | ≥ 0 | Step 4 | Mainstream cap: mainstream songs (big artists you already play) allowed per day. | Soft cap: ignored in the second fill pass if the list is short. |
-| `skip_film_songs` | bool | `true` | `true` | `true`, `false` | Step 3 | Drops titles matching `from "...`, `title track` or `OST` by artists you don't play. | `false`: more Bollywood soundtrack songs. |
-| `per_genre_cap` | int | `5` | `9` | ≥ 1 | Step 4 | Max picks per taste cluster (candidates with no cluster share one `?` bucket). | Soft cap, like `max_mainstream_picks`. Too low with a large `size` makes the loose pass do most of the work. |
-| `history_days` | int | `45` | `45` | 1 to 120 | Step 3 | Do not repeat a song recommended within this many days. | Values above 120 act like 120: history keeps only 120 days. |
-| `seed_artists` | int | `30` | `30` | ≥ 1 | Step 2 | Top weighted artists to expand. The top 2 of every cluster are added too. | Higher means more Last.fm calls and a longer run. |
-| `similar_per_seed` | int | `20` | `20` | 1 to Last.fm max | Step 2 | `limit` for `artist.getsimilar`. | Higher gives more similar artists per seed (no extra calls). Too low: few candidates when similar data exists. |
-| `discovery_tags` | int | `14` | `18` | ≥ 0 | Step 2 | How many of your top Last.fm tags to explore (2 pages × 50 artists each). | 0 disables tag discovery. High values add calls and noise. |
-| `fresh_check_artists` | int | `70` | `80` | ≥ 1 | Step 2 | Artists checked for new releases. Half the budget goes to your seeds, the rest to niche new artists. | High values mean many Spotify search calls and a longer run (CI timeout is 45 minutes). |
-| `deep_cut_artists` | int | `30` | `30` | ≥ 0 | Step 2 | Niche new artists to pull top tracks from (2 tracks each). | 0 disables deep cuts. |
-| `subreddits` | list of strings | `IndianHipHopHeads`, `indieheads`, `hiphopheads`, `electronicmusic` | same | Subreddit names without `r/` | Step 2 | Sources for scene drops. For `indieheads`, `hiphopheads`, `electronicmusic` only `[FRESH]` posts count (hard-coded). | A wrong name logs an error for that feed and is skipped. |
-| `ranker` | string | `auto` | `auto` | `auto`, `groq`, `gemini`, `ollama`, `claude`, `none` | Step 4 | Which ranker to use. See [ranker selection](#ranker-selection). | Unknown value: error logged, heuristic used. |
-| `free_ranker_pool` | int | `90` | not set (90) | ≥ `size` recommended | Step 4 | Candidates sent to Groq/Gemini/Ollama. | Too high: Groq HTTP 413. Below `size`: the LLM cannot fill the list and the heuristic fills the rest. |
-| `ranker_model` | string | `""` | `""` | A model id of the chosen free provider | Step 4 | Overrides the free ranker's default model. Not used for Claude. | Wrong id: HTTP error, heuristic fallback. |
-| `model` | string | `claude-opus-5-5` | same | An Anthropic model id | Step 4, `ranker=claude` only | Claude model. | Wrong id: error, heuristic fallback. |
-| `sort_min_confidence` | float | `0.6` | not set | 0 to 1 | Nightly sort only | Minimum AI confidence to place a song. | Too low: wrong playlists. Too high: most AI songs stay unsure. |
-| `cover_image` | string (path) | `covers_preview/daily-finds.jpg` | same | Path relative to the repo root | Step 5, creation only | Cover uploaded when the playlist is first created. Re-cropped to 600×600 and compressed below 256 KB base64. | Missing file: no cover, no error. Image under 300 px: `cover upload` error. |
+Everything under `paths` and `finds.cover_image` is relative to the repo root. The repo root is the folder that holds `configs/` (found from the installed package; editable install required), or `DAILYFINDS_HOME` if set.
 
-### Free rankers (`FREE_RANKERS` in code)
+Example overlay:
 
-All use an OpenAI-compatible `POST <base>/chat/completions` with `temperature 0.4`, `max_tokens 3500`, `response_format: json_object` (dropped and retried once on an HTTP 400 that mentions JSON), and a 600 s timeout. For `gpt-oss` models, `reasoning_effort` is set to `low`.
+```yaml
+# configs/settings.yaml
+finds:
+  size: 40
+  public: false
+  subreddits: [indieheads, hiphopheads]
+  free_ranker_pool: 70
+sort:
+  min_confidence: 0.7
+```
 
-| Name | Base URL | Default model | Key env var |
-|---|---|---|---|
-| `groq` | `https://api.groq.com/openai/v1` | `openai/gpt-oss-120b` | `GROQ_API_KEY` |
-| `gemini` | `https://generativelanguage.googleapis.com/v1beta/openai` | `gemini-2.5-flash` | `GEMINI_API_KEY` |
-| `ollama` | `http://localhost:11434/v1` | `qwen3:8b` | none |
+Other environments (for example a test account): put a second overlay next to it and select it per run.
 
-Claude ranker: `anthropic.Anthropic().beta.messages.create` with `model` from config, `max_tokens 16000`, effort `medium`, JSON-schema output, up to 160 candidates in the full (non-compact) prompt.
+bash:
+
+```bash
+DAILYFINDS_SETTINGS=configs/settings.test.yaml daily-finds --dry-run
+```
+
+PowerShell:
+
+```powershell
+$env:DAILYFINDS_SETTINGS = "configs/settings.test.yaml"; daily-finds --dry-run
+```
+
+## `finds`: daily finds
+
+`nightly-sort` reads `ranker` and `ranker_model` from this section too.
+
+| Key | Type | Default | Description | What breaks if wrong |
+|---|---|---|---|---|
+| `playlist_name` | string | `⋆˚ daily finds ✧` | Exact name of the playlist to write. It is found among playlists you own. It is excluded from taste clusters. | Changing it creates a new playlist. The old one stays and becomes a taste cluster, so its songs count as known. Rename in Spotify first. |
+| `playlist_description` | string | `fresh drops + under-the-radar picks, chosen daily` | Playlist description. ` ⋆ updated <dd mon>` is appended on every run. | Too long (Spotify allows about 300 characters): the update fails and the playlist is not written. |
+| `public` | bool | `true` | Visibility when the playlist is created. | No effect on an existing playlist. Change visibility in Spotify. |
+| `size` | int | `25` | Songs per day. | Above 100: Spotify rejects the replace call and the run fails. |
+| `fresh_days` | int | `21` | A release counts as fresh within this many days. Applies to fresh releases and scene drops. | Too small: few fresh candidates. Too large: "fresh" songs are old. |
+| `max_artist_listeners` | int | `400000` | Last.fm listener cap. Artists new to you above it count as mainstream and are dropped. | Too low: few candidates. Too high: mainstream songs pass. |
+| `max_listeners_south_asian` | int | `40000` | Lower cap for artists whose Last.fm tags match `discovery.south_asian_tags` (Last.fm undercounts these audiences). | Same as above, for those artists only. |
+| `max_mainstream_picks` | int | `3` | Max songs per day by big artists you already play. | Soft cap: ignored in the fill pass if the list is short. |
+| `skip_film_songs` | bool | `true` | Drop titles matching `discovery.film_pattern` by artists you don't play. | `false`: more film soundtrack songs. |
+| `per_genre_cap` | int | `5` | Max picks per taste cluster. Candidates with no cluster share one bucket. | Soft cap. Too low with a large `size` makes the fill pass do most of the work. |
+| `history_days` | int | `45` | Don't repeat a song recommended within this many days. | Values above `recommended_days_kept` act like `recommended_days_kept`. |
+| `seed_artists` | int | `30` | How many top weighted artists to expand. The top 2 of every cluster are added on top. | Higher: more Last.fm calls, longer runs. |
+| `similar_per_seed` | int | `20` | `limit` for Last.fm `artist.getsimilar`. | Higher: more similar artists per seed, no extra calls. |
+| `discovery_tags` | int | `14` | How many of your top Last.fm tags to explore (2 pages × 50 artists each). | `0` turns tag discovery off, and with empty similar-artist data you get few candidates. High values add calls and noise. |
+| `fresh_check_artists` | int | `70` | Artists checked for new releases per run. About half go to your seeds, the rest to niche new artists. | High values mean many Spotify searches and longer runs (CI timeout: 45 minutes). |
+| `deep_cut_artists` | int | `30` | Niche new artists to take top tracks from (2 each). | `0` turns deep cuts off. |
+| `subreddits` | list of strings | `[indieheads, hiphopheads, electronicmusic]` | Subreddit names, without `r/`, for scene drops. Subreddits listed in `discovery.fresh_only_subreddits` only count posts tagged `[FRESH]`. | A wrong name logs an error for that feed and is skipped. Pick subreddits that match your taste. |
+| `ranker` | string | `auto` | `auto`, `groq`, `gemini`, `ollama`, `claude` or `none`. See [Ranker selection](#ranker-selection). | Unknown value: the call fails and the heuristic is used. |
+| `ranker_model` | string | `""` | Model id for the free provider. Empty means the provider default (`llm.providers.<name>.model`). Not used for Claude. | Wrong id: HTTP error, heuristic fallback. |
+| `free_ranker_pool` | int | `90` | Candidates sent to Groq, Gemini or Ollama. | Too high: Groq HTTP 413. Below `size`: the LLM cannot fill the list and the heuristic fills the rest. |
+| `model` | string | `claude-opus-5-5` | Claude model id, used when the ranker is `claude`. | Wrong id: error, heuristic fallback. |
+| `cover_image` | string (path) | `""` | Image uploaded when the playlist is first created. Relative to the repo root. Re-cropped to `covers.size` square and compressed. Empty: no cover. | Missing file: no cover, no error. Image under 300 px: `cover upload` error (playlist still written). `state/` is git-ignored, so for CI keep the image in a committed folder. |
+| `recommended_days_kept` | int | `120` | How long picked songs stay in `recommended` in `state/finds_history.json`. | Lower than `history_days`: songs repeat sooner than `history_days` says. |
+| `runs_kept` | int | `30` | Past runs kept in `runs` in the history file. Feedback from saved songs reads the last run. | `0` keeps every run, not none. Use at least `1`. |
+
+## `sort`: nightly sort
+
+| Key | Type | Default | Description | What breaks if wrong |
+|---|---|---|---|---|
+| `inbox_name` | string | `⋆ inbox ✉` | Name of the inbox playlist. Found among playlists you own; created private if missing (not in a dry run). | Changing it creates a new inbox. Songs in the old one are no longer sorted. Rename in Spotify first. |
+| `inbox_description` | string | `drop songs here ⋆ they get sorted into the right playlist every night` | Description set when the inbox is created. | Only used at creation. |
+| `min_confidence` | float | `0.6` | Minimum AI confidence (0 to 1) to place a song. | Too low: wrong playlists. Too high: most AI songs stay unsure. |
+| `runs_kept` | int | `60` | Runs kept in `state/sort_state.json`. `learned_artists` is kept forever regardless. | `0` keeps every run, not none. |
+
+## `llm`: language models
+
+| Key | Default | Description |
+|---|---|---|
+| `providers.groq` | `base_url: https://api.groq.com/openai/v1`, `model: openai/gpt-oss-120b`, `key_env: GROQ_API_KEY` | Groq, OpenAI-compatible. |
+| `providers.gemini` | `base_url: https://generativelanguage.googleapis.com/v1beta/openai`, `model: gemini-2.5-flash`, `key_env: GEMINI_API_KEY` | Gemini, OpenAI-compatible. |
+| `providers.ollama` | `base_url: http://localhost:11434/v1`, `model: qwen3:8b`, `key_env: ""` | Local Ollama, no key. |
+| `auto_order` | `[groq, gemini]` | Providers `ranker: auto` tries, in order, if their `key_env` is set. Then Claude. Providers with an empty `key_env` (Ollama) are never picked by `auto`. |
+| `rank` | `temperature: 0.4`, `max_tokens: 3500`, `timeout_s: 600` | Daily finds call to a free provider. |
+| `sort` | `temperature: 0.1`, `max_tokens: 3000`, `timeout_s: 300` | Nightly sort call. |
+| `claude` | `max_tokens: 16000`, `effort: medium` | Claude ranker call. |
+
+You can add another OpenAI-compatible provider under `providers` with `base_url`, `model` and `key_env`, then set `finds.ranker` to its name. Add it to `auto_order` if `auto` should find it.
+
+### How a free provider is called
+
+`POST <base_url>/chat/completions` with `temperature`, `max_tokens`, a system and a user message, and JSON mode (`response_format: json_object`). If the provider answers HTTP 400 mentioning JSON, the call is repeated once without JSON mode. Models with `gpt-oss` in the id also get `reasoning_effort: low`. An answer cut off by `max_tokens` counts as an error.
+
+Claude ranker: `anthropic.Anthropic().beta.messages.create` with `finds.model`, `llm.claude.max_tokens`, `llm.claude.effort`, and JSON-schema output. It sees up to 160 candidates (fixed in code) with more detail per candidate than the free rankers.
 
 ### Ranker selection
 
-`--no-llm` forces `none`. Otherwise `pick_ranker()`:
+`--no-llm` forces `none`. Otherwise `pick_ranker()` in `llm.py`:
 
-| `ranker` value | Result |
+| `finds.ranker` | Result |
 |---|---|
-| `groq` / `gemini` | That provider if its key env var is set, else `none` (logged). |
+| `groq` / `gemini` (or any provider with a `key_env`) | That provider if its key is set, else `none` (logged: `ranker is groq but GROQ_API_KEY is not set`). |
 | `claude` | Claude if `ANTHROPIC_API_KEY` or `ANTHROPIC_AUTH_TOKEN` is set, else `none` (logged). |
 | `ollama` | Ollama, no key check. If Ollama is not running, the call fails and the heuristic is used. |
-| `none` | Heuristic. |
-| `auto` | First of: `groq` (if `GROQ_API_KEY`), `gemini` (if `GEMINI_API_KEY`), `claude` (if Anthropic key), else `none`. **`auto` never selects Ollama.** |
+| `none` | Heuristic score. |
+| `auto` | First provider in `llm.auto_order` whose key is set, then `claude` (if an Anthropic key), else `none`. |
 
-### Fixed values in code (not configurable)
+The nightly sort uses the same selection, but only providers in `llm.providers` place songs. If the result is `claude` or `none`, no AI placement happens.
 
-| Value | Where | Meaning |
+## `discovery`: discovery filters
+
+| Key | Default | Description |
 |---|---|---|
-| 2 songs per artist | `diversify(per_artist=2)` | Hard cap, applied in both passes |
-| 120 days | `main()` | `recommended` entries older than this are pruned |
-| 30 runs | `main()` | Only the last 30 runs are kept in history |
-| 30 days | `Cache.save()` | Cache entries older than this are dropped |
-| 7 / 7 / 3 / 7 days | `LastFM` | Cache TTL for similar / info / tag top artists / top tracks |
-| 0.22 s | `LastFM._call` | Delay after each uncached Last.fm call |
-| 30 posts | `gather_candidates` | Posts per subreddit searched on Spotify |
-| 5 s | `gather_candidates` | Pause between subreddits |
-| `GENERIC_TAGS`, `SOUTH_ASIAN_TAGS` | top of file | Tags ignored for discovery; tags that switch to the South Asian cap |
-| `JUNK`, `FILM` regexes | top of file | Edit and film-song detection |
-| `INBOX_NAME = "⋆ inbox ✉"` | `nightly_sort.py` | Inbox playlist name (created private if missing) |
-| AI sort call | `nightly_sort.ai_sort` | `temperature 0.1`, `max_tokens 3000`, 300 s timeout; free rankers only |
-| 60 runs | `nightly_sort.main` | Runs kept in `sort_state.json` |
+| `generic_tags` | `seen live`, `favorites`, `pop`, `rock`, `indie`, ... (see the file) | Last.fm tags ignored when choosing discovery tags. Compared lower-case. Tags shorter than 3 characters are also ignored. |
+| `south_asian_tags` | `hindi`, `bollywood`, `desi`, `punjabi`, `tamil`, ... | If any of an artist's tags contains one of these, `finds.max_listeners_south_asian` is the cap. |
+| `film_pattern` | `\bfrom\s+["“]\|\btitle track\b\|\bOST\b` | Regex (case-insensitive) for film songs. |
+| `junk_pattern` | `\b(sped ?up\|slowed\|reverb\|8d audio\|nightcore\|instrumental\|karaoke)\b` | Regex (case-insensitive) for edits that are always dropped. |
+| `fresh_only_subreddits` | `[indieheads, hiphopheads, electronicmusic]` | Subreddits where only `[FRESH]` posts count. |
+| `subreddit_posts_checked` | `30` | `Artist - Title` posts per subreddit searched on Spotify. |
+
+Regexes are YAML single-quoted strings. Inside single quotes, write a single quote as `''`.
+
+## `endpoints`: external services
+
+| Key | Default | Used for |
+|---|---|---|
+| `lastfm` | `https://ws.audioscrobbler.com/2.0/` | Last.fm API |
+| `reddit_feed` | `https://www.reddit.com/r/{sub}/new/.rss?limit=100` | Subreddit feed; `{sub}` is replaced |
+| `ntfy` | `https://ntfy.sh/` | Phone notifications from the jobs. The workflows' failure alert uses `https://ntfy.sh/` directly. |
+| `spotify_playlist` | `https://open.spotify.com/playlist/{id}` | Link in the "is ready" notification |
+| `spotify_recover` | `https://www.spotify.com/account/recover-playlists/` | Shown after the makeover unfollows owned playlists |
+
+## `http`
+
+| Key | Default | Description |
+|---|---|---|
+| `user_agent` | `daily-finds/0.2 (personal music discovery script)` | Sent to Last.fm and Reddit. |
+| `browser_user_agent` | a desktop Chrome string | Sent when the makeover downloads cover images. |
+| `timeout_s` | `20` | Timeout for Last.fm, Reddit, ntfy and image downloads. |
+| `spotify_timeout_s` | `30` | spotipy request timeout. |
+| `spotify_retries` | `5` | spotipy retries. Status retries (3, on 500/502/503/504) are fixed in code. |
+
+## `rate_limits`
+
+| Key | Default | Description |
+|---|---|---|
+| `spotify_max_wait_s` | `60` | A Spotify 429 with a longer `Retry-After` stops all further searches for the run; the job uses what it found. |
+| `lastfm_gap_s` | `0.22` | Pause after each uncached Last.fm call. |
+| `reddit_retry_waits_s` | `[0, 8, 20]` | Waits before each try of a subreddit feed (retried on 429). |
+| `reddit_gap_s` | `5` | Pause between subreddits. |
+| `image_search_gap_s` | `1.5` | Pause between image searches (makeover). |
+
+## `cache_days`
+
+Lifetimes of entries in `state/cache.json`, in days.
+
+| Key | Default | Entries |
+|---|---|---|
+| `lastfm_artist` | `7` | Last.fm similar artists, artist info, top tracks |
+| `lastfm_tag` | `3` | Last.fm tag top artists |
+| `spotify_track_search` | `14` | Spotify track search |
+| `spotify_album_search` | `0.5` | Spotify album search (new releases) |
+| `spotify_album_tracks` | `30` | Spotify album track lists |
+| `max_age` | `30` | Entries older than this are dropped when the cache is saved |
+
+## `covers`
+
+| Key | Default | Description |
+|---|---|---|
+| `size` | `600` | Cover edge in pixels. If the JPEG is too big for Spotify (256 KB base64), quality drops, then the size shrinks in 60 px steps down to 300. |
+| `candidates_per_master` | `3` | Cover candidates saved per master by the makeover. |
+
+## `paths`
+
+Relative to the repo root.
+
+| Key | Default | Contents |
+|---|---|---|
+| `genres` | `configs/genres.yaml` | Default genre config for the makeover and the nightly sort |
+| `history` | `state/finds_history.json` | Daily finds history |
+| `sort_state` | `state/sort_state.json` | Nightly sort state |
+| `cache` | `state/cache.json` | API cache |
+| `logs` | `state/logs` | One JSON file per daily finds run |
+| `backups` | `state/backups` | Makeover audit, track dump, sort preview, cleanup log |
+| `covers` | `state/covers` | Makeover covers, candidates and manifest |
+
+If you move `history`, `sort_state`, `cache` or `logs`, also change the paths in the workflows (`git add` lines and `actions/cache` paths) and in `.gitignore`.
+
+## `configs/genres.yaml`
+
+Copy `configs/genres.example.yaml` and edit it. Validated by `load_genres()` in `config.py`. Errors stop the command with a clear message. JSON with the same keys also works (`--config my-genres.json`; the file must end in `.json`).
+
+```yaml
+masters:
+- name: indie
+  description: indie, alt and singer-songwriter
+  pinterest_search_query: site:pinterest.com dreamy bedroom window light film photo
+  source_playlist_ids: ["<playlist id>", "<playlist id>"]
+- name: throwbacks
+  description: the songs you grew up with
+sort_playlist_ids: ["<mixed playlist id>"]
+unfollow_playlist_ids: ["<followed playlist id>"]
+artist_routes:
+  Artist Name: indie
+track_routes:
+  spotify:track:<id>: throwbacks
+genre_rules:
+- '- "indie" is independent music, not major-label pop.'
+- '- "throwbacks" is anything released before 2016.'
+```
+
+| Key | Type | Default | Description | What breaks if wrong |
+|---|---|---|---|---|
+| `masters` | list of objects | required | Your genre playlists. Must not be empty. | Exit: `expected a non-empty 'masters' list`. |
+| `masters[].name` | string | required | Playlist name. Unique. The makeover reuses a playlist you own with this exact name, or creates one. The nightly sort finds it by exact name. | Exit on duplicate or missing. Renaming in Spotify only: the makeover creates a new playlist; the nightly sort logs `genre playlists not found (renamed?)` and ignores it. |
+| `masters[].description` | string | required | Playlist description, set on every makeover run. The nightly sort's AI also reads it. | Exit if missing. A vague description gives weaker AI sorting. |
+| `masters[].pinterest_search_query` | string | none (optional) | Image search query for the cover. `site:` and quotes are removed in fallback queries. | Missing: that master gets no cover (logged). A poor query gives poor or no images. |
+| `masters[].source_playlist_ids` | list of strings | `[]` | Playlists whose songs go to this master by default. Each id may appear in only one master. | Exit: `playlist <id> is a source of both ...`. |
+| `sort_playlist_ids` | list of strings | `[]` | Mixed playlists. Their songs are placed only by `track_routes` and `artist_routes`. | Songs without a route stay unsorted, and that playlist is not cleaned up. |
+| `unfollow_playlist_ids` | list of strings | `[]` | Followed playlists to unfollow without merging (for example ones the API cannot read). | Ids of playlists you own are skipped with a message. |
+| `artist_routes` | map: artist name → master name | `{}` | Send all songs by an artist to a master. Case-insensitive. Any credited artist matches. Keys starting with `_` are ignored. Also used by the nightly sort. | Exit if the master name is unknown. |
+| `track_routes` | map: track URI → master name | `{}` | Send one song to a master. Beats artist routes. Keys starting with `_` are ignored. Also used by the nightly sort. | Exit if the master name is unknown. |
+| `genre_rules` | list of strings (or one string) | `[]` | Plain-language rules for the nightly sort's AI, one per line. Joined with newlines into the prompt. | Empty: the AI uses only descriptions and example artists. Rules naming a master that does not exist confuse the AI. Keep them in sync when you rename masters. |
+
+Other top-level keys are ignored.
+
+Routing order in the makeover: `track_routes`, then `artist_routes`, then the master whose `source_playlist_ids` contains the song's playlist. Each song lands in one master. Duplicates are removed by URI and by first artist + title. Local files are skipped (the API cannot add them).
+
+Masters are set to public when created or reused.
 
 ## Environment variables
 
-Loaded from `.env` by `spotify_makeover.load_env()` (both scripts). Format: `KEY=VALUE`, `#` comment lines, optional quotes, optional `export `, inline comments only when preceded by a space and the value is not empty.
+Loaded from `.env` in the repo root by `load_env()` in `config.py`. Format: `KEY=VALUE`, `#` comment lines, optional quotes, optional `export ` prefix. `KEY=` followed by only a `# comment` means empty. Text after ` #` is treated as a comment.
 
-> **Known issue:** a line like `GROQ_API_KEY=        # free tier: ...` sets the value to `# free tier: ...`. Delete unused lines from `.env` or remove their comments.
+| Variable | Required | Used by | Description | What breaks if wrong |
+|---|---|---|---|---|
+| `SPOTIPY_CLIENT_ID` | Yes | all | Spotify app client ID (read by spotipy). | Exit with `Missing SPOTIPY_CLIENT_ID ...`. |
+| `SPOTIPY_CLIENT_SECRET` | Yes | all | Spotify app client secret. | Missing: exit. Wrong: login or token refresh fails (`invalid_client`). |
+| `SPOTIPY_REDIRECT_URI` | Yes | all | Must match the dashboard exactly: `http://127.0.0.1:8888/callback`. Also required in CI, though no browser is used. | Login fails with a redirect mismatch. |
+| `LASTFM_API_KEY` | Strongly recommended | daily finds, nightly sort | Similar artists, tag discovery, deep cuts, listener counts. In the nightly sort, only adds tags to the AI prompt. | Missing: no listener counts, so the mainstream filter is off and candidates are few. |
+| `GROQ_API_KEY` | Optional | daily finds, nightly sort | Groq ranker. | Invalid: HTTP 401, heuristic fallback. |
+| `GEMINI_API_KEY` | Optional | daily finds, nightly sort | Gemini ranker. | Same. |
+| `ANTHROPIC_API_KEY` | Optional | daily finds | Claude ranker (paid). `ANTHROPIC_AUTH_TOKEN` also works. | Same. |
+| `NTFY_TOPIC` | Optional | daily finds, nightly sort, workflows | ntfy topic for phone messages. | Wrong topic: messages go to someone else's topic. |
+| `DAILYFINDS_SETTINGS` | Optional | all | Overlay file instead of `configs/settings.yaml`. Relative paths start at the repo root. | Missing file: silently uses `configs/base.yaml` only. |
+| `DAILYFINDS_HOME` | Optional | all | Repo root (where `configs/`, `state/` and `.env` are). Default: found from the installed package. | Wrong folder: `configs/base.yaml` not found. |
+| `CI` | Set by GitHub Actions | all | When set, a missing or invalid Spotify token raises an error instead of opening a browser. | Setting it locally blocks the browser login. |
+| `PYTHONIOENCODING` | Optional | all | `utf-8` makes Windows consoles print `⋆˚✧`. Without it, symbols that cannot print are shown as `?` (no crash). The workflows set it. | None. |
+| `PYTHONUNBUFFERED` | Set by the workflows | all | Live log output in Actions. | None. |
 
-| Variable | Required | Used by | Default | Description | What breaks if wrong |
-|---|---|---|---|---|---|
-| `SPOTIPY_CLIENT_ID` | yes | both | none | Spotify app client ID (read by spotipy). | Makeover exits with `Missing ...`. Daily finds fails in spotipy. |
-| `SPOTIPY_CLIENT_SECRET` | yes | both | none | Spotify app client secret. | Login or token refresh fails. |
-| `SPOTIPY_REDIRECT_URI` | yes | both | none | Must match the dashboard exactly. Use `http://127.0.0.1:8888/callback`. Also required in CI, though no browser is used. | Login fails with a redirect mismatch. |
-| `LASTFM_API_KEY` | strongly recommended | daily finds | none | Enables similar artists, tag discovery, deep cuts, listener counts. | Without it the mainstream filter is off and candidates are few. |
-| `GROQ_API_KEY` | optional | daily finds | none | Groq ranker. | Invalid: HTTP 401, heuristic fallback. |
-| `GEMINI_API_KEY` | optional | daily finds | none | Gemini ranker. | Same. |
-| `ANTHROPIC_API_KEY` | optional | daily finds | none | Claude ranker (paid). `ANTHROPIC_AUTH_TOKEN` also counts. | Same. |
-| `NTFY_TOPIC` | optional | daily finds, workflow | none | ntfy topic for phone messages. A shared secret. | Wrong topic: messages go to someone else's topic. |
-| `CI` | set by GitHub Actions | daily finds | unset | When set, a missing/invalid Spotify token raises an error instead of opening a browser. | Setting it locally prevents the browser login. |
-| `PYTHONIOENCODING` | recommended on Windows | both | unset | Set to `utf-8` so playlist names print. Set by `run_daily_finds.ps1` and the workflow. | `UnicodeEncodeError` on Windows consoles. |
+## GitHub Actions
 
-`nightly_sort.py` uses the same variables as daily finds, except that Claude is never used for sorting (`ranker: "claude"` means no AI placement). `LASTFM_API_KEY` there only adds tags to the AI prompt.
+### Secrets
 
-### GitHub Actions secrets
+Both job workflows read the same secrets.
 
 | Secret | Required | Becomes |
 |---|---|---|
-| `SPOTIPY_CLIENT_ID` | yes | env var |
-| `SPOTIPY_CLIENT_SECRET` | yes | env var |
-| `SPOTIPY_REDIRECT_URI` | yes | env var |
-| `SPOTIFY_TOKEN_CACHE` | yes | contents of `.spotify_token_cache` written to disk |
-| `LASTFM_API_KEY` | recommended | env var |
-| `GROQ_API_KEY` | optional | env var |
-| `NTFY_TOPIC` | optional | env var, and used by the failure alert step |
+| `SPOTIPY_CLIENT_ID` | Yes | env var |
+| `SPOTIPY_CLIENT_SECRET` | Yes | env var |
+| `SPOTIPY_REDIRECT_URI` | Yes | env var |
+| `SPOTIFY_TOKEN_CACHE` | Yes | written to `.spotify_token_cache`, deleted at the end of the job |
+| `LASTFM_API_KEY` | Recommended | env var |
+| `GROQ_API_KEY` | Optional | env var |
+| `NTFY_TOPIC` | Optional | env var, and used by the failure alert step |
 
-Both workflows use the same secrets. Neither passes `GEMINI_API_KEY` or `ANTHROPIC_API_KEY`. To use them in the cloud, add a secret and a line under `env:` in the run step ("Build today's playlist" / "Sort new songs into genre playlists").
+The workflows do not pass `GEMINI_API_KEY` or `ANTHROPIC_API_KEY`. To use them in the cloud, add the secret and a line under `env:` in the run step (`Build today's playlist` or `Sort new songs into genre playlists`).
 
-## Workflow inputs
+`ci.yml` uses only the built-in `GITHUB_TOKEN` (for gitleaks).
+
+### Repository variables
+
+| Variable | Effect |
+|---|---|
+| `DAILY_FINDS_ENABLED` | Must be `true` for `daily-finds.yml` to run, scheduled or manual (`if: vars.DAILY_FINDS_ENABLED == 'true'` on the job). |
+| `NIGHTLY_SORT_ENABLED` | Must be `true` for `nightly-sort.yml` to run, scheduled or manual. |
+
+### Workflow inputs (manual runs)
 
 | Workflow | Input | Type | Default | Effect |
 |---|---|---|---|---|
-| `daily finds` | `dry_run` | boolean | `false` | Adds `--dry-run`. Picks are logged and `finds_log/<date>.json` is still committed; Spotify and `finds_history.json` are unchanged. |
-| `nightly sort` | `dry_run` | boolean | `false` | Adds `--dry-run`. |
-| `nightly sort` | `backfill_days` | number | `0` | Passed as `--backfill-days`. |
+| daily finds | `dry_run` | boolean | `false` | Adds `--dry-run`. `state/logs/<date>.json` is still committed; Spotify and `state/finds_history.json` are unchanged. |
+| nightly sort | `dry_run` | boolean | `false` | Adds `--dry-run`. |
+| nightly sort | `backfill_days` | number | `0` | Passed as `--backfill-days`. |
 
-## daily_finds.py CLI flags
+### Other workflow settings
 
-| Flag | Type | Default | Effect |
+| Setting | daily finds | nightly sort | ci |
 |---|---|---|---|
-| `--dry-run` | switch | off | Runs steps 1 to 4, writes `finds_log/<date>.json` and the cache. Skips feedback, the playlist write, ntfy and `finds_history.json`. |
-| `--no-llm` | switch | off | Uses the heuristic ranker. |
-| `-h`, `--help` | switch | | Prints help. Does not create `finds_config.json`. |
+| Trigger | `cron: "30 2 * * *"` (UTC), manual | `cron: "0 18 * * *"` (UTC), manual | push (ignoring `state/**`), pull request |
+| `timeout-minutes` | 45 | 20 | 10 (`check`) |
+| Python | 3.12 | 3.12 | 3.10 and 3.12 |
+| Install | `pip install -r requirements.txt && pip install --no-deps -e .` | same | `requirements-dev.txt` + `--no-deps -e .` |
+| Cache | `state/cache.json`, key `finds-cache-<run_id>` | key `sort-cache-<run_id>`, restores `sort-cache-` or `finds-cache-` | pip cache |
+| Commits | `state/finds_history.json`, `state/logs/*.json` | `state/sort_state.json` | none |
+| Push target | `${{ github.ref_name }}` | `${{ github.ref_name }}` | n/a |
+| Concurrency group | `spotify-state` | `spotify-state` | none |
+| Permissions | `contents: write` | `contents: write` | `contents: read` |
 
-## nightly_sort.py CLI flags
+## CLI flags
 
-| Flag | Type | Default | Effect |
+### daily-finds
+
+| Flag | Default | Effect |
+|---|---|---|
+| `--dry-run` | off | Runs steps 1 to 4 and writes `state/logs/<date>.json` and the cache. Skips feedback, the playlist write, ntfy and `state/finds_history.json`. |
+| `--no-llm` | off | Uses the heuristic ranker. |
+| `-h`, `--help` | | Prints help. |
+
+### nightly-sort
+
+| Flag | Default | Effect |
+|---|---|---|
+| `--dry-run` | off | Shows where songs would go. Does not create the inbox, add or remove songs, save `state/sort_state.json` or notify. |
+| `--backfill-days N` | `0` | Also sort songs liked in the last N days. |
+| `-h`, `--help` | | Prints help. |
+
+### spotify-makeover
+
+Exactly one mode is required: `--audit`, `--execute` or `--upload-covers`.
+
+| Flag | Kind | Allowed with | Effect |
 |---|---|---|---|
-| `--dry-run` | switch | off | Shows where songs would go. Does not create the inbox, add or remove songs, save `sort_state.json` or notify. |
-| `--backfill-days N` | int | `0` | Also sort songs liked in the last N days (overrides `last_liked_at` for this run). |
-| `-h`, `--help` | switch | | Prints help. |
+| `--audit` | mode | | Read-only. Writes `state/backups/my_library_audit.json` and `state/backups/my_library_tracks.json`. |
+| `--execute` | mode | options below | Merge, cleanup, then covers. Safe to re-run: masters are matched by name and only get missing songs. |
+| `--upload-covers` | mode | | Uploads the newest `state/covers/<slug>.*` image for each master in `state/covers/_manifest.json`. |
+| `--archive-old` | switch | `--execute` | Unfollow owned source playlists instead of making them private. |
+| `--skip-covers` | switch | `--execute`, not with `--covers-only` | Merge and cleanup only. |
+| `--covers-only` | switch | `--execute`, not with `--skip-covers` | Build covers for masters that already exist. No merge, no cleanup. |
+| `--dry-run` | switch | `--execute` | Sort songs and write `state/backups/sort_preview.json`. Changes nothing. Has no effect with `--covers-only`. |
+| `--config PATH` | path | any (used by `--execute`) | Genre config file. Default: `paths.genres` (`configs/genres.yaml`). A `.json` file is read as JSON. |
 
-## spotify_makeover.py CLI flags
+The `--help` texts give the same locations.
 
-Exactly one mode is required.
-
-| Flag | Type | Default | Allowed with | Effect |
-|---|---|---|---|---|
-| `--audit` | mode | | `--config` (ignored) | Read-only. Writes `my_library_audit.json` and `my_library_tracks.json`. |
-| `--execute` | mode | | all options below | Merge, then cleanup, then covers. Safe to re-run: masters are matched by name and only get missing songs. |
-| `--upload-covers` | mode | | | Uploads the newest `covers_preview/<slug>.*` for each slug in `_manifest.json`. |
-| `--archive-old` | switch | off | `--execute` | Unfollow owned source playlists instead of making them private. |
-| `--skip-covers` | switch | off | `--execute`; not with `--covers-only` | Merge and cleanup only. |
-| `--covers-only` | switch | off | `--execute`; not with `--skip-covers` | Build covers for masters that already exist. No merge, no cleanup. |
-| `--dry-run` | switch | off | `--execute` | Sort songs and write `sort_preview.json`. **Ignored with `--covers-only`**: covers are still searched and the upload prompt still appears. |
-| `--config PATH` | path | `makeover_config.json` next to the script | any | Config file. A relative path is resolved from the current directory. |
-
-Using `--archive-old`, `--skip-covers`, `--covers-only` or `--dry-run` without `--execute` is an argument error.
-
-### Cleanup behaviour
+Cleanup behaviour:
 
 | Old playlist | Default | `--archive-old` |
 |---|---|---|
 | Owned by you | Made private | Unfollowed (recoverable for 90 days) |
 | Followed (someone else's) | Unfollowed | Unfollowed |
 | Blend or collaborative | Untouched | Untouched |
-| Already private, owned | Skipped (`already private`) | Unfollowed |
 
 A playlist counts as a Blend if its name or description contains "blend" (any case).
 
-## makeover_config.json schema
+## Fixed values in code
 
-```json
-{
-  "masters": [
-    {
-      "name": "✦ hip hop",
-      "description": "heavy bass for late drives.",
-      "source_playlist_ids": ["<playlist id>", "<playlist id>"],
-      "pinterest_search_query": "site:pinterest.com night street car moody aesthetic film photo"
-    }
-  ],
-  "sort_playlist_ids": ["<mixed playlist id>"],
-  "unfollow_playlist_ids": ["<followed playlist id>"],
-  "artist_routes": { "Seedhe Maut": "☾⋆ desi hip hop" },
-  "track_routes": { "spotify:track:<id>": "✧˖° new pop" }
-}
-```
+Everything else is in `configs/base.yaml`.
 
-| Key | Type | Required | Default | Rules | What breaks if wrong |
-|---|---|---|---|---|---|
-| `masters` | list of objects | yes | | Non-empty. | Exit: `expected a non-empty 'masters' list`. |
-| `masters[].name` | string | yes | | Unique. Matched by exact name against playlists you own. | Exit on duplicate. A renamed master creates a new playlist. |
-| `masters[].description` | string | yes | | Set on every run. | Exit if missing. |
-| `masters[].pinterest_search_query` | string | no | | Image search query. `site:` and quotes are stripped in fallback queries. | Missing: that master gets no cover. A poor query gives poor or no covers. |
-| `genre_rules` | list of strings | no | `[]` | One plain-language rule per line for the nightly sort's AI, for example `- "indie" is non-film independent music`. Joined with newlines. | Empty: the AI uses only playlist descriptions and example artists. Names that don't match a master confuse the AI. |
-| `masters[].source_playlist_ids` | list of strings | no | `[]` | Each id may appear in only one master. | Exit: `playlist <id> is a source of both ...`. |
-| `sort_playlist_ids` | list of strings | no | `[]` | Mixed playlists. Songs are placed only by routes. | Unrouted songs stay unsorted and the playlist is not cleaned up. |
-| `unfollow_playlist_ids` | list of strings | no | `[]` | Followed playlists to unfollow without merging. Owned ids are skipped. | |
-| `artist_routes` | object: artist → master name | no | `{}` | Case-insensitive. Any credited artist matches. Keys starting with `_` are ignored (use for comments). | Exit if the master name is unknown. |
-| `track_routes` | object: track URI → master name | no | `{}` | Beats artist routes. Keys starting with `_` are ignored. | Exit if the master name is unknown. |
-
-Routing order per song: `track_routes` → `artist_routes` → the master whose `source_playlist_ids` contains the song's playlist. Each song lands in one master. Duplicates are removed by URI and by lead artist + title. Local files are skipped.
-
-Masters are always set to public when created or reused.
+| Value | Where | Meaning |
+|---|---|---|
+| 2 songs per artist | `diversify(per_artist=2)` in `daily_finds.py`; also stated in `SYSTEM` | Hard cap in both passes |
+| Heuristic and taste weights | `heuristic_score()`, `read_taste()` | See [ARCHITECTURE.md](ARCHITECTURE.md#heuristic-score) |
+| 4 tags per seed, 2 pages × 50 artists per tag, 300 similar artists checked | `gather_candidates()` | Discovery breadth |
+| 3 tracks per new album, 2 top tracks per deep-cut artist | `fresh_releases()`, `gather_candidates()` | Candidates per artist |
+| 160 candidates | `build_prompt(limit=160)` | Claude pool size |
+| 120 characters | `picks_from()` | Stored reason length |
+| `SYSTEM`, `SORT_SCHEMA_HINT` | `daily_finds.py`, `nightly_sort.py` | Prompts |
+| 8 example artists per master, 8 songs in the notification | `nightly_sort.py` | Prompt and message size |
+| 256 KB base64, 300 px minimum | `spotify.to_cover_jpeg` | Cover limits Spotify accepts |
+| 3 tries with 4, 8, 12 s backoff, 40 results | `makeover._ddg_images` | Image search retries |
+| `SCOPES` | `spotify.py` | Spotify permissions (one set for all jobs) |
 
 ## Files written at runtime
 
 | File | Written by | Contents | In git |
 |---|---|---|---|
-| `.spotify_token_cache` | both | Spotify access and refresh token | no (secret) |
-| `.finds_cache.json` | daily finds | `{"lfm:<method>:<params>": {"t": <unix time>, "v": <response>}}` | no (Actions cache in CI) |
-| `finds_history.json` | daily finds | `recommended` (uri → date), `runs` (date, picks uri → artist, `feedback_done`, `kept`), `kept_artists`, `playlist_name` | yes, committed by the bot |
-| `finds_log/<date>.json` | daily finds | `now`, `picks` (uri, name, artists, release_date, kind, source, cluster, sim, listeners, tags, reason), `candidates` | ignored locally; force-added by the bot |
-| `sort_state.json` | nightly sort | `last_liked_at`, `learned_artists` (artist → master), `runs` (at, sorted, unsure) | not in `.gitignore`; force-added by the nightly bot |
-| `finds_log/scheduled.log` | `run_daily_finds.ps1` | Console output of each scheduled run | no |
-| `my_library_audit.json`, `my_library_tracks.json` | makeover `--audit` | Playlist summaries; full track lists | no |
-| `sort_preview.json` | makeover `--execute --dry-run` | Songs per master, unsorted songs | no |
-| `cleanup_log.json` | makeover `--execute` | One entry per playlist changed (appended) | no |
-| `covers_preview/` | makeover | Candidates, chosen covers, `_manifest.json` | only `daily-finds.jpg` |
+| `.spotify_token_cache` | all | Spotify access and refresh token | No (secret) |
+| `state/cache.json` | daily finds, nightly sort | Cached Last.fm and Spotify responses with timestamps | No (Actions cache in CI) |
+| `state/finds_history.json` | daily finds | `recommended` (URI → date), `runs`, `kept_artists`, `playlist_name` | Yes, committed by the bot |
+| `state/logs/<date>.json` | daily finds | `now`, `picks` (with kind, source, listeners, tags, reason), `candidates` (count) | Git-ignored, but force-added by the bot |
+| `state/sort_state.json` | nightly sort | `last_liked_at`, `learned_artists`, `runs` | Yes, committed by the bot |
+| `state/backups/my_library_audit.json`, `my_library_tracks.json` | makeover `--audit` | Playlist summaries, full track lists | No |
+| `state/backups/sort_preview.json` | makeover `--execute --dry-run` | Songs per master, unsorted songs | No |
+| `state/backups/cleanup_log.json` | makeover `--execute` | One entry per playlist changed (appended) | No |
+| `state/covers/` | makeover | `candidates/`, chosen covers `<slug>.jpg`, `_manifest.json` | No |

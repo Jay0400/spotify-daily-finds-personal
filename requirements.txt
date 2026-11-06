@@ -1,5 +1,7 @@
-spotipy>=2.26.0
-ddgs
-Pillow
-requests
-anthropic
+# Exact versions the jobs are tested with (CI installs these, then the package itself).
+anthropic==2.5.0
+ddgs==9.16.1
+pillow==13.0.0
+PyYAML==6.0.3
+requests==2.34.2
+spotipy==2.26.0

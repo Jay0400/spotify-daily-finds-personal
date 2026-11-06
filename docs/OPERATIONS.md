@@ -1,183 +1,247 @@
 # Operations
 
-How to tell if the daily job is healthy, what to do when it is not, and routine upkeep.
+How to tell whether the jobs are healthy, what to do when they are not, and routine upkeep. Replace `<you>/<your-repo>` with your repository. Settings named below live in `configs/settings.yaml` (your overrides of `configs/base.yaml`).
 
 ## A normal day
 
-| Time (IST) | Event |
-|---|---|
-| 08:00 or a bit later | GitHub cron starts the `daily finds` workflow |
-| +10 to 30 min | Playlist replaced; phone gets "⋆˚ daily finds ✧ is ready" with the top 3 picks |
-| Same run | Bot commits `daily finds YYYY-MM-DD` with `finds_history.json` and `finds_log/<date>.json` |
-| 23:30 or a bit later | `nightly sort` workflow files new likes and inbox songs; phone gets "sorted N new songs" if anything was found; bot commits `nightly sort YYYY-MM-DD` with `sort_state.json` |
+Times are the default cron times in UTC. GitHub often starts scheduled runs late.
 
-Run time is driven mostly by Spotify search calls (`fresh_check_artists`, `deep_cut_artists`) and Last.fm calls on a cold cache. The job timeout is 45 minutes.
+| Time (UTC) | Event |
+|---|---|
+| 02:30 or later | `daily finds` workflow starts |
+| +10 to 30 min | Playlist replaced. Phone gets "`<playlist name>` is ready" with the top 3 picks. Bot commits `daily finds YYYY-MM-DD` with `state/finds_history.json` and `state/logs/<date>.json`. |
+| 18:00 or later | `nightly sort` workflow files new likes and inbox songs. Phone gets "sorted N new songs" if anything was found. Bot commits `nightly sort YYYY-MM-DD` with `state/sort_state.json`. |
+
+Run time depends mostly on Spotify searches (`finds.fresh_check_artists`, `finds.deep_cut_artists`) and Last.fm calls on a cold cache. The first run is the slowest.
+
+Bot commits touch only `state/`. They do not trigger the `ci` workflow (`paths-ignore: state/**`).
 
 ## Where to look
 
 | Question | Look at |
 |---|---|
-| Did today's run succeed? | `gh run list --workflow daily-finds.yml --repo Jay0400/spotify-daily-finds-personal --limit 5` |
-| Why did it fail? | `gh run view <run-id> --repo Jay0400/spotify-daily-finds-personal --log`, then search for `!! ERROR` and `Traceback` |
-| What was picked and why? | `finds_log/<date>.json` (`picks[].kind`, `source`, `listeners`, `reason`) |
-| How many past picks did I keep? | `finds_history.json` → `runs[].kept` (set on the next real run) |
-| Which artists get a boost from my saves? | `finds_history.json` → `kept_artists` |
-| Local scheduled run output | `finds_log/scheduled.log` |
-| Which playlists did the makeover change? | `cleanup_log.json` |
+| Did today's run succeed? | `gh run list --workflow daily-finds.yml --repo <you>/<your-repo> --limit 5` |
+| Why did it fail? | `gh run view <run-id> --repo <you>/<your-repo> --log`, then search for `!! ERROR` and `Traceback` |
+| What was picked and why? | `state/logs/<date>.json`: `picks[].kind`, `source`, `listeners`, `reason` |
+| How many past picks did I keep? | `state/finds_history.json` → `runs[].kept` (filled in by the next real run) |
+| Which artists get a boost from my saves? | `state/finds_history.json` → `kept_artists` |
+| Where did the nightly sort put songs? | `state/sort_state.json` → `runs[].sorted`, `runs[].unsure` |
+| Which playlists did the makeover change? | `state/backups/cleanup_log.json` (local only) |
+| Output of a local scheduled run | `state/logs/scheduled.log` (if you set one up as in [SETUP.md](SETUP.md#optional-run-daily-finds-on-your-own-computer-instead)) |
+| Is the code healthy? | `gh run list --workflow ci.yml --repo <you>/<your-repo> --limit 5`, or `scripts/check.sh` locally |
 
 ### Reading the console log
 
 | Pattern | Meaning |
 |---|---|
-| `=== N/5 ... ===` | Step header |
-| `ranker: <name>` | First line. `heuristic (no AI key set)` means no LLM. |
-| `!! ERROR <context>: <detail>` | A non-fatal or fatal error. Also listed again at the end. |
-| `!! ERROR fatal: ...` plus a traceback | The run stopped |
-| `=== daily finds finished ===` then `no errors.` | Clean run |
+| `ranker: <name>` | First line of daily finds. `heuristic (no AI key set)` means no LLM. |
+| `=== N/5 ... ===` | Step header (daily finds has 5 steps, nightly sort 3) |
+| `!! ERROR <context>: <detail>` | An error. Most are non-fatal. All are listed again at the end. |
+| `!! ERROR fatal: ...` plus a traceback | The run stopped. |
+| `=== daily finds finished ===`, then `no errors.` | Clean run. |
 | `N error(s):` | Errors happened. If the playlist was written, the exit code is still 0. |
 
 ### Exit codes
 
-| Script | 0 | 1 | 130 |
+| Command | 0 | 1 | 130 |
 |---|---|---|---|
-| `daily_finds.py` | Playlist written (even with non-fatal errors), or a dry run / no-candidate run with no errors | Not written and at least one error | Ctrl+C |
-| `spotify_makeover.py` | No errors | Any error recorded | Ctrl+C |
-| `nightly_sort.py` | No errors | Any error recorded, including an AI error after rule-based songs were already written | Ctrl+C |
+| `daily-finds` | Playlist written (even with non-fatal errors), or a dry run / no-candidate run with no errors | Not written and at least one error | Ctrl+C |
+| `nightly-sort` | Changes written (even with non-fatal errors), or a dry run with no errors | Not written and at least one error | Ctrl+C |
+| `spotify-makeover` | No errors | Any error recorded | Ctrl+C |
 
-The workflow's failure alert fires only on a non-zero exit (or a failed setup step).
+A missing `SPOTIPY_*` variable or a missing/invalid `configs/genres.yaml` stops the command with a message and exit code 1.
+
+The workflow's failure alert fires only on a non-zero exit or a failed setup step.
 
 ## Health checks
 
-| Check | Healthy | Investigate when |
+| Log line | Healthy | Investigate when |
 |---|---|---|
-| `candidates left` in step 3 | Well above `size` | Near or below `size`: list gets padded with weaker picks |
-| `Last.fm tags ...: N candidate artists` | Hundreds or more | 0: check `LASTFM_API_KEY` |
-| `new releases (last 21 days): N tracks` | Tens or more | 0 for several days: check Spotify search errors |
-| `r/<sub>: N song posts` | Some posts per sub | `!! ERROR r/<sub> feed` every day: Reddit is blocking |
-| `<ranker> (<model>) picked N` | N = `size` | Fewer: shortfall filled by heuristic |
-| `kept` in history | Any number | Always 0: picks may be off-taste, or you listen without saving |
+| `N candidates left` (step 3) | Well above `finds.size` | Near or below `finds.size`: the list is padded with weaker picks |
+| `Last.fm tags ...: N candidate artists` | Hundreds | 0: check `LASTFM_API_KEY` |
+| `new releases (last 21 days): N tracks from M artists` | Tens or more | 0 for several days: look for Spotify search errors or rate limits |
+| `r/<sub>: N song posts, M fresh and on Spotify` | Some posts per subreddit | An error for the same subreddit every day |
+| `<ranker> (<model>) picked N` | N = `finds.size` | Fewer: the heuristic filled the rest |
+| `Spotify searches this run: N (the rest came from the cache)` | Falls after the first run | Stays high: the cache is not restored (check the Actions cache step) |
+| `runs[].kept` in history | Any number above 0 now and then | Always 0: picks may be off, or you listen without saving |
 
 ## Routine tasks
 
 | Task | When | How |
 |---|---|---|
-| Check the run | Daily (or when no notification arrives) | Phone notification, or `gh run list` |
+| Check the run | Daily, or when no notification arrives | Phone, or `gh run list` |
 | Pull bot commits | Before any local change | `git pull --rebase` |
-| Refresh Spotify login secret | When CI says login expired, or after scope changes | [DEPLOYMENT.md → Refresh the Spotify login secret](DEPLOYMENT.md#refresh-the-spotify-login-secret) |
-| Rotate API keys | If a key leaks, or yearly | Create a new key at the provider, update `.env` and `gh secret set`, revoke the old key |
-| Tune settings | When picks feel off | Edit `finds_config.json`, run `--dry-run`, commit, push |
-| Clear Last.fm cache | If tag or listener data looks stale | Locally: delete `.finds_cache.json`. CI: `gh cache list --repo Jay0400/spotify-daily-finds-personal` then `gh cache delete <key> --repo Jay0400/spotify-daily-finds-personal` |
-| Reset recommendation memory | To allow repeats now | Remove entries from `recommended` in `finds_history.json`, commit, push |
-| Trim `finds_log/` | When the folder grows large | Delete old `finds_log/*.json` and commit; nothing reads them back |
+| Refresh the Spotify token secret | CI says login expired, after scope changes, or after revoking access | [R2](#r2-spotify-login-fails-in-ci) |
+| Rotate API keys | If a key leaks, or yearly | New key at the provider, update `.env` and `gh secret set`, revoke the old key |
+| Tune settings | When picks feel off | Edit `configs/settings.yaml`, run `daily-finds --dry-run` locally, commit, push |
+| Clear the cache | If Last.fm data looks stale | Locally: delete `state/cache.json`. CI: `gh cache list --repo <you>/<your-repo>`, then `gh cache delete <key> --repo <you>/<your-repo>` |
+| Allow repeats now | When you want old picks back | Remove entries from `recommended` in `state/finds_history.json`, commit, push |
+| Trim `state/logs/` | When the folder grows large | Delete old `state/logs/*.json` and commit. Nothing reads them back. |
+| Keep the schedule alive | If GitHub disables a scheduled workflow | `gh workflow enable daily-finds.yml --repo <you>/<your-repo>` |
+| Update dependencies | When you want newer packages | Change the pins in `requirements.txt` / `requirements-dev.txt`, run `scripts/check.sh` and a `--dry-run`, open a pull request |
 
 ## Data retention
 
 | Data | Kept |
 |---|---|
-| `finds_history.json` `recommended` | 120 days |
-| `finds_history.json` `runs` | Last 30 runs |
-| `.finds_cache.json` entries | 30 days (TTL per entry 3 to 7 days) |
-| Actions cache | GitHub evicts unused caches after 7 days, and old ones when the repo cache limit is reached |
-| `finds_log/*.json` | Forever (no pruning) |
-| `sort_state.json` `runs` | Last 60 runs; `learned_artists` forever |
-| `cleanup_log.json` | Forever, local only |
+| `state/finds_history.json` → `recommended` | `finds.recommended_days_kept` (120 days) |
+| `state/finds_history.json` → `runs` | Last `finds.runs_kept` (30) runs |
+| `state/cache.json` entries | Up to `cache_days.max_age` (30 days); TTL per entry 0.5 to 30 days |
+| Actions cache | GitHub evicts caches unused for 7 days, and old ones when the repo cache limit is reached |
+| `state/logs/*.json` | Forever (no pruning) |
+| `state/sort_state.json` → `runs` | Last `sort.runs_kept` (60) runs. `learned_artists` forever. |
+| `state/backups/cleanup_log.json` | Forever, local only |
 
-## Rate limits and call budgets
+## Rate limits
 
-| Service | Limit handling in code |
+| Service | Handling in code |
 |---|---|
-| Spotify | spotipy with `retries=5`, `requests_timeout=30` |
-| Last.fm | 0.22 s sleep after each uncached call (about 4.5 calls/s); responses cached |
-| Reddit | 0, 8, 20 s retries on 429; 5 s pause between subreddits |
-| Spotify search | 429 with Retry-After ≤ 60 s: wait and retry once. Longer: stop searching, build from what was found. Results cached (`sp:` keys in `.finds_cache.json`) |
-| Groq free tier | Compact prompt, `free_ranker_pool` candidates (default 90) to stay near 8k tokens/minute |
-| DuckDuckGo images | 3 tries with 4, 8, 12 s backoff; 1.5 s between queries and between masters |
+| Spotify (general) | spotipy with `http.spotify_retries` (5), `http.spotify_timeout_s` (30), status retries on 500/502/503/504 |
+| Spotify search | 429 with `Retry-After` ≤ `rate_limits.spotify_max_wait_s` (60 s): wait and retry once. Longer: stop searching and build from what was found. Results cached. |
+| Last.fm | `rate_limits.lastfm_gap_s` (0.22 s) pause after each uncached call; responses cached |
+| Reddit | Tries after `rate_limits.reddit_retry_waits_s` (0, 8, 20 s) on 429; `rate_limits.reddit_gap_s` (5 s) between subreddits |
+| Groq free tier | Compact prompt, at most `finds.free_ranker_pool` candidates (default 90) |
+| DuckDuckGo images | 3 tries with 4, 8, 12 s backoff; `rate_limits.image_search_gap_s` (1.5 s) between queries |
 
 ## Runbooks
 
-### R1. No notification this morning
+### R1. No notification arrived
 
-1. `gh run list --workflow daily-finds.yml --repo Jay0400/spotify-daily-finds-personal --limit 3`.
-2. No run today: GitHub cron is late or the workflow is disabled. `gh workflow view daily-finds.yml --repo Jay0400/spotify-daily-finds-personal`. Run it by hand: `gh workflow run daily-finds.yml --repo Jay0400/spotify-daily-finds-personal`.
-3. Run succeeded but no message: check the `NTFY_TOPIC` secret and your ntfy app subscription. Look for `!! ERROR ntfy notification` in the log.
-4. Run failed: go to R2.
+1. `gh run list --workflow daily-finds.yml --repo <you>/<your-repo> --limit 3`.
+2. No run today: GitHub cron is late, the workflow is disabled, or `DAILY_FINDS_ENABLED` is not `true`. Check with `gh workflow view daily-finds.yml --repo <you>/<your-repo>` and `gh variable list --repo <you>/<your-repo>`. Start one by hand: `gh workflow run daily-finds.yml --repo <you>/<your-repo>`.
+3. Run shows as skipped: set the repository variable to `true`.
+4. Run succeeded but no message: check the `NTFY_TOPIC` secret and your subscription in the ntfy app. Search the log for `!! ERROR ntfy notification`.
+5. Run failed: see R2 to R4.
 
-### R2. Run failed
+### R2. Spotify login fails in CI
+
+Log text: `Spotify login is missing or expired. Run daily-finds --dry-run once on your laptop...`, or `SpotifyOauthError ... invalid_grant`.
+
+Cause: the `SPOTIFY_TOKEN_CACHE` secret is empty, or the refresh token was revoked or rotated.
+
+Fix, bash:
+
+```bash
+rm .spotify_token_cache
+daily-finds --dry-run                              # log in again in the browser
+scripts/push-spotify-token.sh <you>/<your-repo>
+gh workflow run daily-finds.yml --repo <you>/<your-repo> -f dry_run=true
+```
+
+Fix, PowerShell:
+
+```powershell
+Remove-Item .spotify_token_cache
+daily-finds --dry-run
+Get-Content .spotify_token_cache -Raw | gh secret set SPOTIFY_TOKEN_CACHE --repo <you>/<your-repo>
+gh workflow run daily-finds.yml --repo <you>/<your-repo> -f dry_run=true
+```
+
+### R3. Other run failures
 
 | Log text | Cause | Fix |
 |---|---|---|
-| `Spotify login is missing or expired` | Token secret empty, revoked, or missing scopes | Refresh the secret ([DEPLOYMENT.md](DEPLOYMENT.md#refresh-the-spotify-login-secret)) |
-| `SpotifyOauthError: error: invalid_grant` | Refresh token no longer valid | Same as above |
-| `invalid_client` | Wrong `SPOTIPY_CLIENT_ID` / `SPOTIPY_CLIENT_SECRET` secret | `gh secret set` both again |
-| `HTTP 403` on playlist calls | Account not allowed for the Spotify app (development mode) or scope missing | Add your account under User Management in the Spotify dashboard; refresh the token |
-| `git pull --rebase` or push fails in "Save history" | Conflicting change on `main` that `-X theirs` could not resolve, or a network error | Rerun the job, or commit the state file by hand |
-| Job cancelled after 45 min | Too many calls (cold cache, large budgets). Before v0.1.0 this also happened when spotipy slept through a long Spotify Retry-After; `sp_cached()` now stops instead | Lower `fresh_check_artists` / `deep_cut_artists`; rerun |
+| `Missing SPOTIPY_CLIENT_ID, ...` | A `SPOTIPY_*` secret is not set (CI) or missing from `.env` (local) | Set it |
+| `invalid_client` | Wrong `SPOTIPY_CLIENT_ID` or `SPOTIPY_CLIENT_SECRET` | Set both secrets again |
+| `INVALID_CLIENT: Invalid redirect URI` (local) | `.env` and dashboard redirect URIs differ | Use `http://127.0.0.1:8888/callback` in both |
+| `HTTP 403` on Spotify calls | The account is not allowed to use your app (development mode), or a scope is missing | Add the account under User Management in the Spotify dashboard; then R2 |
+| `Genre config not found: .../configs/genres.yaml` (nightly sort) | The file is not committed | Commit `configs/genres.yaml` and push |
+| `configs/genres.yaml: ...` (any validation message) | Duplicate master, missing key, route to an unknown master | Fix the file; run `nightly-sort --dry-run` locally |
+| Push fails in "Save history" / "Save sort state" with 403 | The workflow token cannot write | Settings > Actions > General > Workflow permissions: **Read and write**. Remove or relax branch protection that blocks the bot. |
+| `git pull --rebase` fails in the save step | A conflicting change on the branch | Rerun the job. |
+| Job cancelled after 45 minutes | Too many calls (cold cache, large budgets) | Lower `finds.fresh_check_artists` and `finds.deep_cut_artists`; rerun |
+| `FileNotFoundError: .../configs/base.yaml` | Package installed without `-e`, or wrong `DAILYFINDS_HOME` | `pip install --no-deps -e .` from the repo root, or set `DAILYFINDS_HOME` |
 
-### R3. Ranker errors
+### R4. Ranker errors
+
+The run still finishes with heuristic ranking in every case below.
 
 | Log text | Cause | Fix |
 |---|---|---|
-| `groq HTTP 413` | Prompt over Groq free-tier size | Lower `free_ranker_pool` (for example 60) |
-| `groq HTTP 429` | Groq rate limit | Retry later; heuristic was used today |
-| `groq HTTP 401` | Bad key, or `.env` line read its comment as the key (see R6) | Fix the key |
-| `<ranker>'s answer was cut off` | Model used all 3,500 output tokens | Lower `size` or `free_ranker_pool`, or set `ranker_model` to a faster model |
-| `no JSON in the model's answer` | Model ignored the format | Try another `ranker_model` |
-| `Claude declined` | Refusal | Heuristic used; inspect candidate titles in `finds_log` |
-| `ollama ... ConnectionError` | Ollama not running | `ollama serve`; `ollama pull qwen3:8b` |
+| `groq HTTP 413` | Prompt over Groq's free-tier size | Lower `finds.free_ranker_pool` (for example `60`) |
+| `groq HTTP 429` | Groq rate limit | Retry later |
+| `groq HTTP 401` | Bad key | Fix the key in `.env` or the secret |
+| `ranker is groq but GROQ_API_KEY is not set` | `finds.ranker` names a provider without a key | Add the key, or set `finds.ranker: auto` |
+| `<ranker>'s answer was cut off` | The model used its whole output budget | Lower `finds.size` or `finds.free_ranker_pool`, raise `llm.rank.max_tokens`, or set `finds.ranker_model` |
+| `no JSON in the model's answer` | The model ignored the format | Try another `finds.ranker_model` |
+| `Claude declined` | Refusal | Inspect candidate titles in `state/logs/<date>.json` |
+| `ollama ... ConnectionError` | Ollama is not running | `ollama serve`, then `ollama pull qwen3:8b` |
 
-The run still completes with heuristic ranking in all these cases.
-
-### R4. Few or poor candidates
+### R5. Few or poor candidates
 
 | Symptom | Fix |
 |---|---|
-| `Last.fm similar: 0 artists` | Normal now. Tag discovery covers it. |
-| Tag discovery also 0 | Check `LASTFM_API_KEY`. Raise `discovery_tags`. |
-| `dropped N: too mainstream` is most of the list | Raise `max_artist_listeners` or `max_listeners_south_asian` |
-| Same artists every day | Lower `seed_artists`, raise `discovery_tags`, or lower `per_genre_cap` |
-| Too many Bollywood soundtrack songs | Keep `skip_film_songs: true`; lower `max_listeners_south_asian` |
+| `Last.fm similar: 0 artists near your top N` | Normal. Tag discovery runs next. |
+| Tag discovery also 0 | Check `LASTFM_API_KEY`. Raise `finds.discovery_tags`. |
+| `dropped N: too mainstream` is most of the list | Raise `finds.max_artist_listeners` (and `finds.max_listeners_south_asian` if relevant) |
+| `dropped N: already in your library ...` is most of the list | Expected for large libraries. Raise `finds.fresh_check_artists`, `finds.deep_cut_artists` or `finds.discovery_tags`. |
+| Same artists every day | Lower `finds.seed_artists`, raise `finds.discovery_tags`, lower `finds.per_genre_cap` |
+| `Spotify asked to pause for N min; using the candidates found so far` | Non-fatal. Searches are cached, so later runs need fewer. Lower `finds.fresh_check_artists` / `finds.deep_cut_artists` if it repeats. |
 
-### R5. Reddit errors
+### R6. Reddit errors
 
-`!! ERROR r/<sub> feed: HTTPError: 429` or `403`. Reddit limits anonymous RSS, and may block cloud IP ranges. The run continues without that subreddit. If one sub fails every day, remove it from `subreddits`.
+`!! ERROR r/<sub> feed: HTTPError: 429` or `403`. Reddit limits anonymous RSS and may block cloud IP ranges. The run continues without that subreddit. If one subreddit fails every day, remove it from `finds.subreddits`.
 
-### R6. Groq or Gemini is chosen but no key was set
+### R7. Symbols show as `?` on Windows
 
-Cause: `.env` copied from `.env.example` with lines like `GROQ_API_KEY=            # free tier: ...`. The parser takes `# free tier: ...` as the value, so `auto` picks Groq and the call fails with 401.
-
-Fix: delete the empty key lines from `.env`, or remove the trailing comments.
-
-### R7. `UnicodeEncodeError` on Windows
-
-Set `$env:PYTHONIOENCODING = "utf-8"` before running. `run_daily_finds.ps1` and the workflow already do this.
+Playlist names print as `? daily finds ?`. Only the console output is affected; Spotify gets the right name. Run `$env:PYTHONIOENCODING = "utf-8"` before the command to see the symbols. The workflows already set it.
 
 ### R8. Local and cloud histories diverged
 
-Symptom: `git pull` conflicts on `finds_history.json` or `finds_log/*.json`.
+Symptom: `git pull` conflicts on `state/finds_history.json`, `state/logs/` or `state/sort_state.json`.
 
-1. Disable the Windows task: `Disable-ScheduledTask -TaskName "Spotify daily finds"`.
-2. Keep the bot's version: `git fetch`, then `git checkout origin/main -- finds_history.json finds_log`, then finish the merge or rebase and commit.
+1. Run only one scheduler. Disable the local task if you have one.
+2. Keep the bot's version (replace `main` with your default branch):
+
+   ```bash
+   git fetch
+   git checkout origin/main -- state/finds_history.json state/logs state/sort_state.json
+   ```
+
+3. Finish the merge or rebase and commit.
 
 ### R9. Nightly sort problems
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| `genre playlists not found (renamed?): ...` | A master was renamed in Spotify | Rename it back, or update `masters` and `genre_rules` in `makeover_config.json` |
-| `first run: only songs you like from now on will be sorted` | No `last_liked_at` yet | Expected. Use `--backfill-days N` for older likes. |
-| Many `unsure` songs | No free ranker key, `ranker` is `claude`/`none`, or confidence below `sort_min_confidence` | Set `GROQ_API_KEY`; lower `sort_min_confidence`; add `artist_routes` |
-| `AI sorting uses the free rankers (groq/gemini/ollama); skipping` | `ranker: "claude"` | Claude is not used for sorting; set a free ranker |
-| "nightly sort failed" alert but songs were sorted | `!! ERROR AI sorting` makes the run exit 1 | Check the AI error; rule-based placements were already saved |
-| A liked song never got sorted | It was `unsure`; `last_liked_at` has moved past it | File it by hand or add it to the inbox |
-| A song went to the wrong playlist | Wrong route, learned artist, or AI guess | See [DEPLOYMENT.md, section 4, Rollback](DEPLOYMENT.md#4-nightly-sort-github-actions) |
+| `genre playlists not found (renamed?): ...` | A master was renamed in Spotify | Rename it back, or update `masters` and `genre_rules` in `configs/genres.yaml` |
+| `first run: only songs you like from now on will be sorted` | No `last_liked_at` yet | Expected. Use `--backfill-days N` (or `-f backfill_days=N`) for older likes. |
+| Many `unsure` songs | No free ranker key, `finds.ranker` is `claude` or `none`, or confidence below `sort.min_confidence` | Set `GROQ_API_KEY`; lower `sort.min_confidence`; add `artist_routes` |
+| `AI sorting uses the free rankers (groq/gemini/ollama); skipping` | Ranker resolved to Claude | Claude is not used for sorting. Add a free ranker key. |
+| A liked song never got sorted | It was `unsure`, and `last_liked_at` moved past it | Add it to the inbox playlist, or rerun with `--backfill-days` |
+| A song went to the wrong playlist | Wrong route, learned artist, or AI guess | Remove it from that playlist in Spotify. Add an `artist_routes` or `track_routes` entry, or delete the artist from `learned_artists` in `state/sort_state.json`. |
 
-### R10. Makeover: a playlist was not cleaned up
+### R10. Makeover did not clean up a playlist
 
-The console names the reason:
+The console names the reason.
 
 | Message | Meaning |
 |---|---|
 | `blend/collaborative playlist, left untouched` | Protected by design |
-| `has songs that matched no rule, leaving it untouched` | Add `artist_routes` / `track_routes`, or move the playlist to a master's `source_playlist_ids` |
-| `merge into <master> had errors, leaving it untouched` | Fix the merge error and rerun `--execute` |
-| `couldn't be read, leaving it untouched` | API refused to read it; list it in `unfollow_playlist_ids` if it is a followed playlist you want gone |
+| `has songs that matched no rule, leaving it untouched` | Add `artist_routes` / `track_routes`, or list the playlist in a master's `source_playlist_ids` |
+| `merge into <master> had errors, leaving it untouched` | Fix the merge error and rerun `spotify-makeover --execute` |
+| `couldn't be read, leaving it untouched` | The API refused to read it. If it is a followed playlist you want gone, list it in `unfollow_playlist_ids`. |
 | `in unfollow_playlist_ids but you own it; skipping` | List it as a source instead |
+
+### R11. Undo makeover changes
+
+| Playlist | How to get it back |
+|---|---|
+| Owned, made private | Make it public again in Spotify. |
+| Owned, unfollowed (`unfollowed (owned, recoverable)` in `state/backups/cleanup_log.json`) | <https://www.spotify.com/account/recover-playlists/> within 90 days. |
+| Followed, unfollowed | Find its `id` in `state/backups/cleanup_log.json`, open `https://open.spotify.com/playlist/<id>`, and follow it again. |
+
+Songs added to masters are not removed by any of these. Remove them by hand if needed.
+
+### R12. (retired)
+
+Before 0.2.0 the makeover failed with `FileNotFoundError` when `state/backups/` did not exist. It now creates `state/backups/` and `state/covers/` at start.
+
+### R13. CI fails on a pull request
+
+| Failing step | Fix |
+|---|---|
+| `Lint` | `ruff check --fix .` and `ruff format .`, commit |
+| `Unit tests` | `python -m pytest -x`, fix, commit |
+| `Commands start` | An import error in a job module; run `<command> --help` locally |
+| `secrets` (gitleaks) | A secret is in the branch history. Rotate it ([SECURITY.md](SECURITY.md#if-a-secret-leaks)), then remove it from the branch (rewrite the branch before merge). |

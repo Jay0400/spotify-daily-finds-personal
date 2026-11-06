@@ -1,0 +1,106 @@
+# Shared defaults for every job. Do not put personal values or secrets here.
+# Your own values go in configs/settings.yaml (same structure, only the keys you change).
+# Another overlay file can be chosen with the DAILYFINDS_SETTINGS environment variable.
+
+# --- daily finds -------------------------------------------------------------------------
+finds:
+  playlist_name: "⋆˚ daily finds ✧"
+  playlist_description: "fresh drops + under-the-radar picks, chosen daily"
+  public: true
+  size: 25                         # songs per day
+  fresh_days: 21                   # "fresh" = released within this many days
+  max_artist_listeners: 400000     # Last.fm listeners above this = mainstream (new artists)
+  max_listeners_south_asian: 40000 # Last.fm undercounts Indian/Pakistani listeners
+  max_mainstream_picks: 3          # mainstream songs allowed per day
+  skip_film_songs: true            # drop film soundtracks from artists you don't play
+  per_genre_cap: 5                 # picks per taste cluster (your genre playlists)
+  history_days: 45                 # don't repeat a song within this window
+  seed_artists: 30                 # your top artists used as discovery seeds
+  similar_per_seed: 20             # Last.fm similar artists per seed
+  discovery_tags: 14               # your Last.fm genre tags explored per run
+  fresh_check_artists: 70          # artists checked for new releases per run
+  deep_cut_artists: 30             # new-to-you artists to pull top tracks from
+  subreddits: [indieheads, hiphopheads, electronicmusic]
+  ranker: auto                     # auto | groq | gemini | ollama | claude | none
+  ranker_model: ""                 # blank = the provider's default model (llm.providers)
+  free_ranker_pool: 90             # candidates sent to free rankers (Groq caps request size)
+  model: claude-opus-5-5           # used when ranker = claude
+  cover_image: ""                  # optional image uploaded when the playlist is first created
+  recommended_days_kept: 120       # how long picked songs stay in state/finds_history.json
+  runs_kept: 30                    # past runs kept in the history file
+
+# --- nightly sort ------------------------------------------------------------------------
+sort:
+  inbox_name: "⋆ inbox ✉"
+  inbox_description: "drop songs here ⋆ they get sorted into the right playlist every night"
+  min_confidence: 0.6              # below this the AI's guess counts as "unsure"
+  runs_kept: 60
+
+# --- language models -----------------------------------------------------------------------
+llm:
+  providers:                       # OpenAI-compatible chat endpoints
+    groq:   {base_url: "https://api.groq.com/openai/v1", model: openai/gpt-oss-120b, key_env: GROQ_API_KEY}
+    gemini: {base_url: "https://generativelanguage.googleapis.com/v1beta/openai", model: gemini-2.5-flash, key_env: GEMINI_API_KEY}
+    ollama: {base_url: "http://localhost:11434/v1", model: "qwen3:8b", key_env: ""}
+  auto_order: [groq, gemini]       # ranker: auto tries these (key set in env), then claude
+  rank:   {temperature: 0.4, max_tokens: 3500, timeout_s: 600}
+  sort:   {temperature: 0.1, max_tokens: 3000, timeout_s: 300}
+  claude: {max_tokens: 16000, effort: medium}
+
+# --- discovery filters ---------------------------------------------------------------------
+discovery:
+  generic_tags: [seen live, favorites, favourite, favorite, all, male vocalists, female vocalists,
+                 male vocalist, female vocalist, love, awesome, beautiful, american, british, uk,
+                 usa, india, indian, pakistan, pakistani, spotify, under 2000 listeners, 00s, 10s,
+                 20s, 2020s, 2010s, music, singer-songwriter, pop, rap, hip-hop, hip hop, rock,
+                 electronic, indie]
+  south_asian_tags: [hindi, bollywood, desi, punjabi, indian, india, tamil, telugu, kannada,
+                     malayalam, marathi, bengali, urdu, pakistan, hindie, filmi, haryanvi, bhangra]
+  film_pattern: '\bfrom\s+["“]|\btitle track\b|\bOST\b'
+  junk_pattern: '\b(sped ?up|slowed|reverb|8d audio|nightcore|instrumental|karaoke)\b'
+  fresh_only_subreddits: [indieheads, hiphopheads, electronicmusic]   # only [FRESH] posts
+  subreddit_posts_checked: 30
+
+# --- external services -------------------------------------------------------------------
+endpoints:
+  lastfm: "https://ws.audioscrobbler.com/2.0/"
+  reddit_feed: "https://www.reddit.com/r/{sub}/new/.rss?limit=100"
+  ntfy: "https://ntfy.sh/"
+  spotify_playlist: "https://open.spotify.com/playlist/{id}"
+  spotify_recover: "https://www.spotify.com/account/recover-playlists/"
+
+http:
+  user_agent: "daily-finds/0.2 (personal music discovery script)"
+  browser_user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+  timeout_s: 20
+  spotify_timeout_s: 30
+  spotify_retries: 5
+
+rate_limits:
+  spotify_max_wait_s: 60           # longer Retry-After: stop searching, use what was found
+  lastfm_gap_s: 0.22               # Last.fm allows ~5 requests/second
+  reddit_retry_waits_s: [0, 8, 20]
+  reddit_gap_s: 5
+  image_search_gap_s: 1.5
+
+cache_days:                        # state/cache.json entry lifetimes
+  lastfm_artist: 7
+  lastfm_tag: 3
+  spotify_track_search: 14
+  spotify_album_search: 0.5
+  spotify_album_tracks: 30
+  max_age: 30                      # entries older than this are dropped on save
+
+covers:
+  size: 600
+  candidates_per_master: 3
+
+# --- files (relative to the repo root) ---------------------------------------------------
+paths:
+  genres: configs/genres.yaml
+  history: state/finds_history.json
+  sort_state: state/sort_state.json
+  cache: state/cache.json
+  logs: state/logs
+  backups: state/backups           # makeover library audit + full track dump
+  covers: state/covers

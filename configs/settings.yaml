@@ -1,0 +1,14 @@
+# Your settings. Same structure as configs/base.yaml; only list what you change.
+
+finds:
+  playlist_description: made by my own bot ⋆ 50 new + under-the-radar songs, picked fresh every morning
+  size: 50
+  discovery_tags: 18
+  fresh_check_artists: 80
+  subreddits:
+  - IndianHipHopHeads
+  - indieheads
+  - hiphopheads
+  - electronicmusic
+  per_genre_cap: 9
+  max_mainstream_picks: 5

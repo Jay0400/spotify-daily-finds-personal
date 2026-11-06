@@ -1,6 +1,6 @@
 # Security
 
-Scope: a personal tool that acts on one Spotify account. No server, no users other than the owner, no inbound network access.
+Scope: a personal tool that acts on one Spotify account. It has no server and accepts no inbound connections. Each user runs their own copy with their own Spotify app and keys.
 
 ## Assets
 
@@ -8,80 +8,92 @@ Scope: a personal tool that acts on one Spotify account. No server, no users oth
 |---|---|---|
 | Spotify token (access + refresh) | `.spotify_token_cache`; secret `SPOTIFY_TOKEN_CACHE` | Read your playlists and listening history, edit or unfollow playlists, change covers, until revoked |
 | Spotify client secret | `.env`; secret `SPOTIPY_CLIENT_SECRET` | Others can act as your Spotify app |
-| LLM keys (Groq, Gemini, Anthropic) | `.env`; secret `GROQ_API_KEY` | Spend on your account (Anthropic is paid) |
+| LLM keys (Groq, Gemini, Anthropic) | `.env`; secrets | Spending on your account (Anthropic is paid) |
 | Last.fm key | `.env`; secret `LASTFM_API_KEY` | Quota abuse under your name |
-| ntfy topic | `.env`; secret `NTFY_TOPIC` | Anyone can read and send messages on the topic |
-| Listening data | `finds_log/*.json`, `finds_history.json`, `sort_state.json` (in git); `my_library_*.json`, `cleanup_log.json` (local) | Reveals personal taste and habits |
+| ntfy topic | `.env`; secret `NTFY_TOPIC` | Anyone can read your messages and send you fake ones |
+| Listening data | `state/finds_history.json`, `state/logs/*.json`, `state/sort_state.json` (committed by the bot); `state/backups/` (local) | Reveals your taste and habits |
+| Playlist ids and personal tuning | `configs/genres.yaml`, `configs/settings.yaml` (committed in your private copy) | Links the repo to your Spotify playlists |
+
+## Where secrets go
+
+| Kind of value | Put it in | Never in |
+|---|---|---|
+| Keys, tokens, client secret, ntfy topic | `.env` locally; GitHub repository secrets for CI | `configs/*.yaml`, code, issues, logs, screenshots |
+| Shared defaults | `configs/base.yaml` | n/a (no personal values here either) |
+| Your tuning, playlist ids | `configs/settings.yaml`, `configs/genres.yaml` in your private copy | Pull requests to the upstream repo |
+
+## Keep your copy private
+
+The workflows commit listening data to your repo every day. If your repo is public, so is that data. Use a private repo (see [SETUP.md](SETUP.md#61-create-your-own-repo)). A fork of a public repo cannot be private.
 
 ## Spotify OAuth scopes
 
-| Scope | Script | Why |
-|---|---|---|
-| `playlist-read-private` | both | Read your private playlists |
-| `playlist-read-collaborative` | both | Read collaborative playlists (to detect and skip them) |
-| `playlist-modify-public` | both | Create and edit public playlists, unfollow |
-| `playlist-modify-private` | both | Make playlists private, edit private playlists |
-| `ugc-image-upload` | both | Upload cover images |
-| `user-top-read` | daily finds | Top artists |
-| `user-read-recently-played` | daily finds | Recent plays |
-| `user-read-currently-playing` | daily finds | Now playing and its playlist |
-| `user-library-read` | daily finds, nightly sort | Read Liked Songs: skip songs you already saved, check if you saved yesterday's picks, find new likes to sort. Read-only; Liked Songs are never changed. |
+All three commands log in through `get_spotify()` in `src/dailyfinds/spotify.py` and ask for the same scopes. They share `.spotify_token_cache`, so a login from any command works for all.
 
-`nightly_sort.py` uses the daily finds scopes (it calls `daily_finds.get_spotify()`). It writes only to master playlists and to its own private `⋆ inbox ✉` playlist.
-
-Both scripts share `.spotify_token_cache`. A token from `daily_finds.py` covers the makeover; a token from the makeover alone does not cover daily finds (spotipy will ask for a new login).
+| Scope | Why |
+|---|---|
+| `playlist-read-private` | Read your private playlists |
+| `playlist-read-collaborative` | Read collaborative playlists (to detect and skip them) |
+| `playlist-modify-public` | Create and edit public playlists, unfollow |
+| `playlist-modify-private` | Make playlists private, edit private playlists |
+| `ugc-image-upload` | Upload cover images |
+| `user-top-read` | Top artists |
+| `user-read-recently-played` | Recent plays |
+| `user-read-currently-playing` | What is playing now, and from which playlist |
+| `user-library-read` | Read Liked Songs. Liked Songs is never changed. |
 
 ## Threat model
 
-| # | Threat | Likelihood | Impact | Current control | Gap / recommendation |
-|---|---|---|---|---|---|
-| T1 | `.env` or token cache committed to git | Medium | High | Both in `.gitignore` | Check `git status` before each commit. Consider a pre-commit secret scanner. |
-| T2 | Token cache synced off the laptop | Medium | High | None | The repo folder is inside OneDrive, so `.env` and `.spotify_token_cache` sync to the cloud. Move the repo out of OneDrive, or accept the risk. |
-| T3 | Secret leak from GitHub Actions logs | Low | High | Secrets are masked; token file deleted in an `always()` step | Do not add `set -x` or print env vars in the workflow. |
-| T4 | Malicious or broken dependency | Low | High | None; `requirements.txt` is unpinned (except `spotipy>=2.26.0`); actions pinned to major tags | Pin versions (a lock file) and pin actions to commit SHAs. |
-| T5 | ntfy topic guessed or leaked | Medium | Low | Topic is a secret; code docstring says to pick a hard-to-guess name | Treat the topic as a password. Never put it in docs, logs, or screenshots. Anyone with the topic can read your messages and send fake ones (including fake "click" links). |
-| T6 | Prompt injection via Reddit post titles or song names | Medium | Low | System prompt says to treat candidates as data; the LLM returns only ids, range-checked against the candidate list; reasons capped at 120 chars | Worst case: odd picks or odd reasons for one day. |
-| T7 | Makeover removes the wrong playlist | Low | Medium | Blends (name or description contains "blend") and collaborative playlists are never changed; cleanup only after a clean merge; `--dry-run`; `cleanup_log.json`; owned playlists recoverable for 90 days | A Blend without "blend" in its name or description is not detected. Review `sort_preview.json` first. |
-| T8 | Repo made public | Low | Medium | Repo is private | `finds_log/*.json` and `finds_history.json` expose listening data; `makeover_config.json` exposes playlist ids; `covers_preview/daily-finds.jpg` may be a copyrighted image. Review before making public. |
-| T9 | Daily playlist reveals taste | High | Low | `public: true` by default | Set `public: false` before the first run, or make it private in Spotify. |
-| T10 | Bot pushes to `main` | Certain | Low | Workflow permission is `contents: write` only | A compromised workflow could push code. Keep branch protection off only if you accept that; or restrict the bot to data files. |
-| T11 | Nightly sort adds songs to the wrong playlist, or to a same-named playlist you do not own | Medium | Low | Routes and learned artists first; AI needs `sort_min_confidence`; only exact master names accepted | Masters are matched by name without an owner check. Adds to a followed playlist you cannot edit would likely fail with 403. |
+| # | Threat | Control in place | Recommendation |
+|---|---|---|---|
+| T1 | `.env` or token cache committed | Both in `.gitignore`. Pre-commit hooks `gitleaks` and `detect-private-key`. CI job `secrets` runs gitleaks on the full history. | Run `scripts/setup.sh` (installs the hooks). Run `git status` before each commit. Turn on GitHub push protection. |
+| T2 | Secret leaks from Actions logs | GitHub masks secrets; the token file is deleted in an `always()` step | Do not add `set -x` or print env vars in the workflows. |
+| T3 | Malicious or broken dependency | Exact pins in `requirements.txt` and `requirements-dev.txt`; CI and the job workflows install those pins. Pre-commit hook revs are pinned. | Actions are pinned to major tags (`@v4`, `@v5`, `@v2`), not commit SHAs. Pin them to SHAs in your copy. Review pin bumps like code. |
+| T4 | ntfy topic guessed or leaked | Topic stored as a secret | Use a long random topic. Never put it in issues, logs or screenshots. |
+| T5 | Prompt injection through Reddit titles or song names | System prompts say to treat them as data. The LLM returns only ids, range-checked against the candidate list. Reasons capped at 120 characters. | Worst case: odd picks or odd reasons for one day. |
+| T6 | Makeover removes the wrong playlist | Blends and collaborative playlists are never changed. Cleanup only after a clean merge. `--dry-run`, `state/backups/cleanup_log.json`, 90-day recovery for owned playlists. | A Blend without "blend" in its name or description is not detected. Review `state/backups/sort_preview.json` first. |
+| T7 | Daily playlist reveals your taste | `finds.public` setting | The default is `true`. Set `finds.public: false` in `configs/settings.yaml` before the first run, or make it private in Spotify. Masters created by the makeover are always public. |
+| T8 | Workflow pushes code | Job workflows have `permissions: contents: write`; `ci.yml` has `contents: read`. CODEOWNERS review on `/.github/`. | A compromised workflow or action could push code. Review changes to `.github/workflows/` before merging. |
+| T9 | Nightly sort writes to the wrong playlist | Routes and learned artists first; AI needs `sort.min_confidence`; only exact master names accepted | Masters are matched by name with no owner check. Avoid following other people's playlists with the same name as a master. |
+| T10 | Personal config sent upstream | `configs/settings.yaml` and `configs/genres.yaml` are not git-ignored (your private copy needs them committed) | Never include them in a pull request to `Jay0400/spotify-daily-finds`. Reviewers reject PRs that do. |
 
 ## Data sent to third parties
 
-| Recipient | Data sent | Notes |
-|---|---|---|
-| Spotify | API calls on your behalf | Under Spotify's Developer Terms |
-| Last.fm | Artist names, tag names, your API key | |
-| Reddit | Anonymous RSS GETs with a `daily-finds/0.1` user agent | |
-| Groq / Gemini / Ollama / Anthropic | Your playlist names, top artists, now-playing track, and up to 90 (free) or 160 (Claude) candidate songs with artist, title, release date, listeners, tags | No secrets. Ollama stays on your machine. |
-| Groq / Gemini / Ollama (nightly sort) | Master names and descriptions, top 8 artists per master, genre rules, new liked/inbox songs with artist, title, year, Last.fm tags | Claude is not used here |
-| ntfy.sh | Playlist name, song count, top 3 picks, playlist link; nightly: up to 8 sorted song names and targets; on failure, the run URL | Public service; topic is the only protection |
-| DuckDuckGo / Pinterest CDN | Search queries, image downloads | Makeover only |
+| Recipient | Data sent |
+|---|---|
+| Spotify | API calls on your behalf |
+| Last.fm | Artist names, tag names, your API key |
+| Reddit | Anonymous RSS requests with the `http.user_agent` (`daily-finds/0.2 ...`) |
+| Groq / Gemini / Ollama / Anthropic (daily finds) | Your playlist names, top artists, the track playing now, and up to `finds.free_ranker_pool` (free rankers, default 90) or 160 (Claude) candidate songs with artist, title, release date, listeners and tags. No secrets. Ollama stays on your computer. |
+| Groq / Gemini / Ollama (nightly sort) | Master names and descriptions, up to 8 artists per master, `genre_rules`, new songs with artist, title, year and Last.fm tags |
+| ntfy.sh | Playlist name, song count, top 3 picks, playlist link; up to 8 sorted song names; on failure, the run URL |
+| DuckDuckGo and image hosts | Search queries and image downloads (makeover only) |
 
 ## Policy notes
 
-- **Spotify Developer Policy:** Spotify does not allow using Spotify content or data to train machine-learning or AI models. This project sends Spotify metadata to an LLM for a one-off ranking (inference), not training. Choose a provider whose terms say API inputs are not used for training.
-- **Gemini free tier:** Google's terms for the free tier allow inputs to be used to improve its products. That could count as training on Spotify data. Prefer Groq, Ollama, a paid Gemini tier, or Claude if this matters to you.
-- **Cover images:** The makeover downloads images found via image search (mostly Pinterest). Rights belong to their creators. Fine for a private library; do not redistribute.
+- **Spotify Developer Terms:** Spotify does not allow using Spotify content or data to train machine-learning or AI models. This project sends Spotify metadata to an LLM to rank songs (inference), not to train a model. Choose a provider whose terms say API inputs are not used for training.
+- **Gemini free tier:** Google's terms for the free tier allow inputs to be used to improve its products. If that matters to you, prefer Groq, Ollama, a paid Gemini tier, or Claude.
+- **Cover images:** The makeover's image search may find copyrighted images. Use them for your own library only, or supply your own images. Do not commit downloaded images to a public repo. (`state/covers/` is git-ignored.)
 
 ## Never commit
 
-`.env`, `.spotify_token_cache`, `.finds_cache.json`, `my_library_audit.json`, `my_library_tracks.json`, `sort_preview.json`, `cleanup_log.json`, `covers_preview/*` except `daily-finds.jpg`. All are in `.gitignore`.
+`.env` (and any `.env.*` except `.env.example`), `.spotify_token_cache`, and everything under `state/` except `state/finds_history.json` and `state/sort_state.json`. All are in `.gitignore`.
 
-Note: `finds_history.json` and `finds_log/` are also listed in `.gitignore`, but the bot force-adds them (`git add -f`). They contain listening data, not secrets.
+`state/logs/` is also ignored, but the daily finds workflow force-adds `state/logs/*.json`. It holds listening data, not secrets.
+
+To the upstream repo, also never send `configs/settings.yaml`, `configs/genres.yaml` or any `state/` file.
 
 ## If a secret leaks
 
-| Secret | Revoke / rotate |
+| Secret | Revoke or rotate |
 |---|---|
-| Spotify token | <https://www.spotify.com/account/apps/> → remove access for your app. Then log in again and update `SPOTIFY_TOKEN_CACHE`. |
-| Spotify client secret | Spotify dashboard → your app → Settings → reset the client secret. Update `.env` and the secret. Log in again. |
+| Spotify token | <https://www.spotify.com/account/apps/> → remove access for your app. Log in again and update `SPOTIFY_TOKEN_CACHE` (`scripts/push-spotify-token.sh`). |
+| Spotify client secret | Spotify dashboard → your app → Settings → rotate the client secret. Update `.env` and the secret. Log in again. |
 | Groq / Gemini / Anthropic / Last.fm key | Delete the key in the provider console, create a new one, update `.env` and `gh secret set`. |
-| ntfy topic | Pick a new topic, update `.env`, `gh secret set NTFY_TOPIC`, resubscribe in the app. |
+| ntfy topic | Pick a new topic, update `.env` and `gh secret set NTFY_TOPIC`, resubscribe in the app. |
 
-If a secret was committed, rotating it is required. Removing it from git history alone is not enough.
+If a secret was committed, rotate it. Removing it from git history is not enough.
 
-## Reporting
+## Reporting a vulnerability
 
-Private project. Report issues to the maintainer on GitHub ([Jay0400](https://github.com/Jay0400)), not in a public place.
+Do not open a public issue. Use GitHub's private vulnerability reporting on [Jay0400/spotify-daily-finds](https://github.com/Jay0400/spotify-daily-finds) (Security tab > Report a vulnerability), or contact [Jay0400](https://github.com/Jay0400) on GitHub.
