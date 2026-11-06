@@ -17,8 +17,8 @@ Run time is driven mostly by Spotify search calls (`fresh_check_artists`, `deep_
 
 | Question | Look at |
 |---|---|
-| Did today's run succeed? | `gh run list --workflow daily-finds.yml --repo Jay0400/spotify-daily-finds --limit 5` |
-| Why did it fail? | `gh run view <run-id> --repo Jay0400/spotify-daily-finds --log`, then search for `!! ERROR` and `Traceback` |
+| Did today's run succeed? | `gh run list --workflow daily-finds.yml --repo Jay0400/spotify-daily-finds-personal --limit 5` |
+| Why did it fail? | `gh run view <run-id> --repo Jay0400/spotify-daily-finds-personal --log`, then search for `!! ERROR` and `Traceback` |
 | What was picked and why? | `finds_log/<date>.json` (`picks[].kind`, `source`, `listeners`, `reason`) |
 | How many past picks did I keep? | `finds_history.json` → `runs[].kept` (set on the next real run) |
 | Which artists get a boost from my saves? | `finds_history.json` → `kept_artists` |
@@ -66,7 +66,7 @@ The workflow's failure alert fires only on a non-zero exit (or a failed setup st
 | Refresh Spotify login secret | When CI says login expired, or after scope changes | [DEPLOYMENT.md → Refresh the Spotify login secret](DEPLOYMENT.md#refresh-the-spotify-login-secret) |
 | Rotate API keys | If a key leaks, or yearly | Create a new key at the provider, update `.env` and `gh secret set`, revoke the old key |
 | Tune settings | When picks feel off | Edit `finds_config.json`, run `--dry-run`, commit, push |
-| Clear Last.fm cache | If tag or listener data looks stale | Locally: delete `.finds_cache.json`. CI: `gh cache list --repo Jay0400/spotify-daily-finds` then `gh cache delete <key> --repo Jay0400/spotify-daily-finds` |
+| Clear Last.fm cache | If tag or listener data looks stale | Locally: delete `.finds_cache.json`. CI: `gh cache list --repo Jay0400/spotify-daily-finds-personal` then `gh cache delete <key> --repo Jay0400/spotify-daily-finds-personal` |
 | Reset recommendation memory | To allow repeats now | Remove entries from `recommended` in `finds_history.json`, commit, push |
 | Trim `finds_log/` | When the folder grows large | Delete old `finds_log/*.json` and commit; nothing reads them back |
 
@@ -97,8 +97,8 @@ The workflow's failure alert fires only on a non-zero exit (or a failed setup st
 
 ### R1. No notification this morning
 
-1. `gh run list --workflow daily-finds.yml --repo Jay0400/spotify-daily-finds --limit 3`.
-2. No run today: GitHub cron is late or the workflow is disabled. `gh workflow view daily-finds.yml --repo Jay0400/spotify-daily-finds`. Run it by hand: `gh workflow run daily-finds.yml --repo Jay0400/spotify-daily-finds`.
+1. `gh run list --workflow daily-finds.yml --repo Jay0400/spotify-daily-finds-personal --limit 3`.
+2. No run today: GitHub cron is late or the workflow is disabled. `gh workflow view daily-finds.yml --repo Jay0400/spotify-daily-finds-personal`. Run it by hand: `gh workflow run daily-finds.yml --repo Jay0400/spotify-daily-finds-personal`.
 3. Run succeeded but no message: check the `NTFY_TOPIC` secret and your ntfy app subscription. Look for `!! ERROR ntfy notification` in the log.
 4. Run failed: go to R2.
 

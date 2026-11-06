@@ -3,7 +3,7 @@
 Personal Spotify library makeover plus a daily, non-mainstream discovery playlist that refreshes itself every morning.
 
 <!-- Badge placeholders. The repo is private, so public badge URLs will not render for other people.
-![daily finds](https://github.com/Jay0400/spotify-daily-finds/actions/workflows/daily-finds.yml/badge.svg)
+![daily finds](https://github.com/Jay0400/spotify-daily-finds-personal/actions/workflows/daily-finds.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.12%20%7C%203.14-blue)
 ![license](https://img.shields.io/badge/license-TBD-lightgrey)
 -->
@@ -320,9 +320,9 @@ More: [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md).
 Cloud setup in short:
 
 ```powershell
-gh secret set SPOTIPY_CLIENT_ID --repo Jay0400/spotify-daily-finds        # prompts for the value
-Get-Content .spotify_token_cache -Raw | gh secret set SPOTIFY_TOKEN_CACHE --repo Jay0400/spotify-daily-finds
-gh workflow run daily-finds.yml --repo Jay0400/spotify-daily-finds -f dry_run=true
+gh secret set SPOTIPY_CLIENT_ID --repo Jay0400/spotify-daily-finds-personal        # prompts for the value
+Get-Content .spotify_token_cache -Raw | gh secret set SPOTIFY_TOKEN_CACHE --repo Jay0400/spotify-daily-finds-personal
+gh workflow run daily-finds.yml --repo Jay0400/spotify-daily-finds-personal -f dry_run=true
 ```
 
 Full runbook, all secrets, verification and rollback: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
@@ -364,7 +364,7 @@ All of these are already in `.gitignore`. Full threat model: [docs/SECURITY.md](
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| Local run prints `Spotify needs you to log in (new permissions for listening history)...` and opens a browser. In CI: `RuntimeError: Spotify login is missing or expired...` | The saved token is missing, revoked, or lacks a scope the script now asks for (`daily_finds.py` needs more scopes than the makeover). | Run `python daily_finds.py --dry-run` locally and log in. Then update the secret: `Get-Content .spotify_token_cache -Raw \| gh secret set SPOTIFY_TOKEN_CACHE --repo Jay0400/spotify-daily-finds`. |
+| Local run prints `Spotify needs you to log in (new permissions for listening history)...` and opens a browser. In CI: `RuntimeError: Spotify login is missing or expired...` | The saved token is missing, revoked, or lacks a scope the script now asks for (`daily_finds.py` needs more scopes than the makeover). | Run `python daily_finds.py --dry-run` locally and log in. Then update the secret: `Get-Content .spotify_token_cache -Raw \| gh secret set SPOTIFY_TOKEN_CACHE --repo Jay0400/spotify-daily-finds-personal`. |
 | `!! ERROR groq ranking (falling back to heuristic): RuntimeError: groq HTTP 413: ...` | The prompt is larger than Groq's free tier allows (about 8,000 tokens per minute). | Lower `free_ranker_pool` in `finds_config.json` (for example to 60). |
 | `Spotify asked to pause for N min; using the candidates found so far` | Too many Spotify searches (on 2026-11-06 Spotify asked for a ~23 h pause after several test runs). | Non-fatal: the playlist is built from what was found. Searches are cached (track lookups 14 days, album tracks 30 days); lower `fresh_check_artists` / `deep_cut_artists` if it repeats. |
 | `!! ERROR r/<sub> feed: HTTPError: 429 Client Error: Too Many Requests` | Reddit rate-limited the RSS request after 3 tries (waits 0, 8, 20 s). | Non-fatal; other sources still work. Remove a subreddit from `subreddits` if it keeps failing. |

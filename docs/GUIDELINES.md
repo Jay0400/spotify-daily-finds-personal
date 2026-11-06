@@ -38,12 +38,12 @@ Settings are in `finds_config.json` unless noted. After any change, run `python 
 | If you want to... | Do this |
 |---|---|
 | Change the run time | Edit `cron` in `.github/workflows/daily-finds.yml`. It is in UTC (IST − 5:30). |
-| Run now in the cloud | `gh workflow run daily-finds.yml --repo Jay0400/spotify-daily-finds` |
-| Do a cloud dry run | `gh workflow run daily-finds.yml --repo Jay0400/spotify-daily-finds -f dry_run=true` |
-| Pause the daily run | `gh workflow disable daily-finds.yml --repo Jay0400/spotify-daily-finds` |
+| Run now in the cloud | `gh workflow run daily-finds.yml --repo Jay0400/spotify-daily-finds-personal` |
+| Do a cloud dry run | `gh workflow run daily-finds.yml --repo Jay0400/spotify-daily-finds-personal -f dry_run=true` |
+| Pause the daily run | `gh workflow disable daily-finds.yml --repo Jay0400/spotify-daily-finds-personal` |
 | Run on your laptop instead | See [DEPLOYMENT.md, section 2](DEPLOYMENT.md#2-windows-task-scheduler-optional-fallback). Disable the cloud run first. |
 | Get phone notifications | Pick a hard-to-guess topic, set `NTFY_TOPIC` in `.env` and as a secret, subscribe to it in the ntfy app. |
-| Stop phone notifications | Remove `NTFY_TOPIC` from `.env` and `gh secret delete NTFY_TOPIC --repo Jay0400/spotify-daily-finds`. |
+| Stop phone notifications | Remove `NTFY_TOPIC` from `.env` and `gh secret delete NTFY_TOPIC --repo Jay0400/spotify-daily-finds-personal`. |
 
 ## Makeover
 
@@ -72,7 +72,7 @@ Settings are in `finds_config.json` unless noted. After any change, run `python 
 | Forget a learned artist | Delete it from `learned_artists` in `sort_state.json`, commit, push. |
 | Make the AI stricter | Raise `sort_min_confidence` in `finds_config.json` (default 0.6). |
 | Rename or add a master | Update `masters` and `genre_rules` in `makeover_config.json`, and rename the playlist in Spotify. |
-| Pause it | `gh workflow disable nightly-sort.yml --repo Jay0400/spotify-daily-finds` |
+| Pause it | `gh workflow disable nightly-sort.yml --repo Jay0400/spotify-daily-finds-personal` |
 
 ## Data and state
 

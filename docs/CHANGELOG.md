@@ -43,5 +43,5 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `run_daily_finds.ps1` for Windows Task Scheduler.
 - ntfy phone notification when the playlist is ready, and a workflow alert when the run fails.
 
-[Unreleased]: https://github.com/Jay0400/spotify-daily-finds/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Jay0400/spotify-daily-finds/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Jay0400/spotify-daily-finds-personal/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Jay0400/spotify-daily-finds-personal/releases/tag/v0.1.0

@@ -5,7 +5,7 @@ This is a private, single-owner project. These rules keep changes safe for a job
 ## Setup
 
 ```powershell
-git clone https://github.com/Jay0400/spotify-daily-finds.git
+git clone https://github.com/Jay0400/spotify-daily-finds-personal.git
 cd spotify-daily-finds
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1

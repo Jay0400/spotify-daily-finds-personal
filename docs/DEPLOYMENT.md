@@ -133,12 +133,12 @@ Other settings: `permissions: contents: write`, `concurrency: spotify-state` (sh
 
 ### Set secrets
 
-The commands in this section use `$repo`. Set it once per PowerShell session: `$repo = "Jay0400/spotify-daily-finds"`.
+The commands in this section use `$repo`. Set it once per PowerShell session: `$repo = "Jay0400/spotify-daily-finds-personal"`.
 
 `gh secret set NAME` with no `--body` prompts for the value, so it does not land in shell history.
 
 ```powershell
-$repo = "Jay0400/spotify-daily-finds"
+$repo = "Jay0400/spotify-daily-finds-personal"
 gh secret set SPOTIPY_CLIENT_ID     --repo $repo
 gh secret set SPOTIPY_CLIENT_SECRET --repo $repo
 gh secret set SPOTIPY_REDIRECT_URI  --repo $repo     # http://127.0.0.1:8888/callback
@@ -152,7 +152,7 @@ gh secret list --repo $repo
 Git Bash alternative for the token:
 
 ```bash
-gh secret set SPOTIFY_TOKEN_CACHE --repo Jay0400/spotify-daily-finds < .spotify_token_cache
+gh secret set SPOTIFY_TOKEN_CACHE --repo Jay0400/spotify-daily-finds-personal < .spotify_token_cache
 ```
 
 ### First run (dry run)

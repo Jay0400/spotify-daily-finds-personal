@@ -71,7 +71,7 @@ flowchart TB
 |---|---|
 | Version | 0.1.0 (2026-11-06) |
 | Stage | Personal project, in daily use |
-| Repo | Private: `Jay0400/spotify-daily-finds` |
+| Repo | Private: `Jay0400/spotify-daily-finds-personal` |
 | Run location | GitHub Actions (primary); Windows Task Scheduler (optional fallback for daily finds) |
 | Nightly sort | New; not yet committed on 2026-11-06 |
 
