@@ -1,0 +1,82 @@
+name: nightly sort
+
+on:
+  schedule:
+    - cron: "0 18 * * *"      # 18:00 UTC = 23:30 IST (GitHub may start it a little late)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (show where songs would go, don't change Spotify)"
+        type: boolean
+        default: false
+      backfill_days:
+        description: "Also sort songs liked in the last N days (0 = only new likes)"
+        type: number
+        default: 0
+
+permissions:
+  contents: write             # to save sort_state.json back to the repo
+
+concurrency: spotify-state    # shared with daily finds: the two jobs never overlap
+
+jobs:
+  sort:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Restore Last.fm cache
+        uses: actions/cache@v4
+        with:
+          path: .finds_cache.json
+          key: sort-cache-${{ github.run_id }}
+          restore-keys: |
+            sort-cache-
+            finds-cache-
+
+      - name: Spotify login (from repo secret)
+        env:
+          TOKEN: ${{ secrets.SPOTIFY_TOKEN_CACHE }}
+        run: printf '%s' "$TOKEN" > .spotify_token_cache
+
+      - name: Sort new songs into genre playlists
+        env:
+          PYTHONIOENCODING: utf-8
+          SPOTIPY_CLIENT_ID: ${{ secrets.SPOTIPY_CLIENT_ID }}
+          SPOTIPY_CLIENT_SECRET: ${{ secrets.SPOTIPY_CLIENT_SECRET }}
+          SPOTIPY_REDIRECT_URI: ${{ secrets.SPOTIPY_REDIRECT_URI }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+          BACKFILL: ${{ inputs.backfill_days || 0 }}
+        run: python -u nightly_sort.py $DRY --backfill-days "$BACKFILL"
+
+      - name: Save sort state
+        if: always()
+        run: |
+          rm -f .spotify_token_cache
+          git config user.name "daily-finds-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f sort_state.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "nightly sort $(date -u +%F)"
+          git pull --rebase -X theirs origin main && git push
+
+      - name: Tell your phone if the run failed
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -n "$NTFY_TOPIC" ] || exit 0
+          curl -s -H "Title: nightly sort failed" -H "Tags: warning" -H "Click: $RUN_URL" \
+            -d "New songs were not sorted tonight. Tap to see what went wrong." "https://ntfy.sh/$NTFY_TOPIC"

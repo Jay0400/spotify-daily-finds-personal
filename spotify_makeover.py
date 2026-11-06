@@ -125,6 +125,8 @@ def load_env(path: Path = ENV_PATH) -> None:
         key, value = key.strip(), value.strip()
         if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
             value = value[1:-1]
+        elif value.startswith("#"):
+            value = ""                       # "KEY=   # comment" means no value
         elif " #" in value:
             value = value.split(" #", 1)[0].rstrip()
         os.environ.setdefault(key, value)

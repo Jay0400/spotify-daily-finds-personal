@@ -1,6 +1,6 @@
 {
  "playlist_name": "⋆˚ daily finds ✧",
- "playlist_description": "50 fresh drops + under-the-radar picks, refreshed every morning",
+ "playlist_description": "made by my own bot ⋆ 50 new + under-the-radar songs, picked fresh every morning",
  "public": true,
  "size": 50,
  "fresh_days": 21,
@@ -9,8 +9,8 @@
  "seed_artists": 30,
  "similar_per_seed": 20,
  "discovery_tags": 18,
- "fresh_check_artists": 130,
- "deep_cut_artists": 50,
+ "fresh_check_artists": 80,
+ "deep_cut_artists": 30,
  "subreddits": [
   "IndianHipHopHeads",
   "indieheads",

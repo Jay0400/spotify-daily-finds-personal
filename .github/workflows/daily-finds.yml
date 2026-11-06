@@ -13,7 +13,7 @@ on:
 permissions:
   contents: write             # to save finds_history.json back to the repo
 
-concurrency: daily-finds
+concurrency: spotify-state     # never overlaps with the nightly sort
 
 jobs:
   run:
@@ -49,6 +49,7 @@ jobs:
           SPOTIPY_REDIRECT_URI: ${{ secrets.SPOTIPY_REDIRECT_URI }}
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: python -u daily_finds.py $DRY
 
@@ -61,4 +62,13 @@ jobs:
           git add -f finds_history.json finds_log/*.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "daily finds $(date -u +%F)"
-          git push
+          git pull --rebase -X theirs origin main && git push
+
+      - name: Tell your phone if the run failed
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -n "$NTFY_TOPIC" ] || exit 0
+          curl -s -H "Title: daily finds failed" -H "Tags: warning" -H "Click: $RUN_URL"             -d "Today's playlist was not updated. Tap to see what went wrong." "https://ntfy.sh/$NTFY_TOPIC"

@@ -77,6 +77,7 @@ DEFAULTS = {
     "deep_cut_artists": 30,           # new-to-you artists to pull top tracks from
     "subreddits": ["IndianHipHopHeads", "indieheads", "hiphopheads", "electronicmusic"],
     "ranker": "auto",                 # auto | groq | gemini | ollama | claude | none
+    "sort_min_confidence": 0.6,       # nightly_sort: below this the AI's guess is "unsure"
     "free_ranker_pool": 90,           # candidates sent to free rankers (Groq caps request size)
     "ranker_model": "",               # blank = the provider default (FREE_RANKERS)
     "model": "claude-opus-5-5",       # used when ranker = claude
@@ -112,7 +113,13 @@ def norm(s: str) -> str:
 
 def song_key(artist: str, title: str) -> str:
     title = re.sub(r"\s*[\(\[].*?[\)\]]", "", title or "")   # drop (feat. x) / [prod. y]
+    title = re.sub(r"\s+-\s+.*$", "", title)                  # drop " - From X" / " - Remastered"
     return f"{norm(artist)}|{norm(title)}"
+
+
+def song_keys(artists: list[str], title: str) -> set[str]:
+    """One key per credited artist, so 'A, B - Song' matches 'B, A - Song'."""
+    return {song_key(a, title) for a in artists if a}
 
 
 def listener_cap(cfg: dict, tags: list[str]) -> int:
@@ -168,7 +175,47 @@ def get_spotify() -> spotipy.Spotify:
                                "your laptop, then update the SPOTIFY_TOKEN_CACHE repo secret "
                                "with the contents of .spotify_token_cache")
         log("Spotify needs you to log in (new permissions for listening history)...")
-    return spotipy.Spotify(auth_manager=auth, requests_timeout=30, retries=5)
+    # 429 is handled by sp_search(): spotipy would otherwise obey Retry-After blindly,
+    # and Spotify has answered with waits of ~23 hours.
+    return spotipy.Spotify(auth_manager=auth, requests_timeout=30, retries=5,
+                           status_retries=3, status_forcelist=(500, 502, 503, 504))
+
+
+class RateLimited(Exception):
+    """Spotify asked us to wait too long; stop searching and use what we have."""
+
+
+SPOTIFY = {"cache": None, "limited": False, "calls": 0}
+
+
+def sp_cached(key: str, ttl_days: float, fn):
+    """Run a Spotify read through the JSON cache, and stop cleanly on long rate limits."""
+    cache = SPOTIFY["cache"]
+    if cache is not None:
+        hit = cache.get(key, ttl_days)
+        if hit is not None:
+            return hit
+    if SPOTIFY["limited"]:
+        raise RateLimited()
+    for attempt in (1, 2):
+        try:
+            SPOTIFY["calls"] += 1
+            value = fn()
+            break
+        except spotipy.SpotifyException as exc:
+            if exc.http_status != 429:
+                raise
+            headers = {k.lower(): v for k, v in (exc.headers or {}).items()}
+            wait = int(headers.get("retry-after") or 5)
+            if wait > 60 or attempt == 2:
+                SPOTIFY["limited"] = True
+                log(f"Spotify asked to pause for {wait // 60} min; using the candidates "
+                    f"found so far", 1)
+                raise RateLimited() from exc
+            time.sleep(wait + 1)
+    if cache is not None:
+        cache.put(key, value)
+    return value
 
 
 class Cache:
@@ -274,24 +321,46 @@ def read_taste(sp, history: dict, finds_name: str) -> dict:
     library = sm.fetch_all_playlists(sp)
     clusters: dict[str, Counter] = {}
     known_uris, known_keys, known_artists = set(), set(), set()
+    def remember(o: dict) -> list[str]:
+        arts = sm.item_artists(o)
+        if o.get("uri"):
+            known_uris.add(o["uri"])
+        if arts:
+            known_keys.update(song_keys(arts, o.get("name")))
+            known_artists.add(norm(arts[0]))
+        return arts
+
     for pl in library:
-        if (pl.get("owner") or {}).get("id") != my_id or pl.get("name") == finds_name:
+        if pl.get("name") == finds_name:
             continue
+        mine = (pl.get("owner") or {}).get("id") == my_id
         try:
             items = sm.fetch_playlist_items(sp, pl["id"])
         except Exception as exc:
-            record_error(f"reading playlist {pl.get('name')!r}", exc)
+            if mine:                       # followed playlists are often unreadable in dev mode
+                record_error(f"reading playlist {pl.get('name')!r}", exc)
             continue
         c = Counter()
         for o in items:
-            arts = sm.item_artists(o)
-            if o.get("uri"):
-                known_uris.add(o["uri"])
+            arts = remember(o)
             if arts:
-                known_keys.add(song_key(arts[0], o.get("name")))
                 c[arts[0]] += 1
-                known_artists.add(norm(arts[0]))
-        clusters[pl["name"]] = c
+        if mine and not sm.is_protected(pl):   # your own playlists = taste clusters
+            clusters[pl["name"]] = c
+
+    # Liked Songs: never recommend something you've already saved
+    n_liked, off = 0, 0
+    while True:
+        page = safe("Liked Songs", lambda: sp.current_user_saved_tracks(limit=50, offset=off))
+        if not page:
+            break
+        for it in page.get("items", []):
+            if it.get("track"):
+                remember(it["track"])
+                n_liked += 1
+        if not page.get("next"):
+            break
+        off += 50
 
     # what's playing right now, and from which playlist
     now = None
@@ -325,7 +394,7 @@ def read_taste(sp, history: dict, finds_name: str) -> dict:
                 artist_cluster[a] = name
 
     log(f"{len(weights)} weighted artists, {len(clusters)} taste clusters, "
-        f"{len(known_uris)} songs already in your playlists", 1)
+        f"{len(known_uris)} songs you already have ({n_liked} liked)", 1)
     if now:
         log(f"now playing: {now['track']}" + (f" (from {now['playlist']})" if now["playlist"] else ""), 1)
     return {"user_id": my_id, "weights": weights, "clusters": clusters, "now": now,
@@ -340,7 +409,8 @@ def read_taste(sp, history: dict, finds_name: str) -> dict:
 
 def spotify_find_track(sp, artist: str, title: str) -> dict | None:
     q = f'track:"{title[:80]}" artist:"{artist[:60]}"'
-    for t in (sp.search(q, type="track", limit=5).get("tracks") or {}).get("items", []):
+    res = sp_cached(f"sp:track:{q}", 14, lambda: sp.search(q, type="track", limit=5))
+    for t in (res.get("tracks") or {}).get("items", []):
         if any(norm(a["name"]) == norm(artist) for a in t.get("artists", [])):
             return t
     return None
@@ -351,13 +421,15 @@ def fresh_releases(sp, artist: str, cutoff: date) -> list[dict]:
     y = date.today().year
     q = f'artist:"{artist[:60]}" year:{y - 1}-{y}'
     out = []
-    for al in (sp.search(q, type="album", limit=10).get("albums") or {}).get("items", []):
+    res = sp_cached(f"sp:albums:{q}", 0.5, lambda: sp.search(q, type="album", limit=10))
+    for al in (res.get("albums") or {}).get("items", []):
         if not al or not any(norm(a["name"]) == norm(artist) for a in al.get("artists", [])):
             continue
         rd = parse_date(al.get("release_date"))
         if not rd or rd < cutoff or al.get("release_date_precision") == "year":
             continue
-        tracks = sp.album_tracks(al["id"], limit=50).get("items", [])
+        tracks = sp_cached(f"sp:album_tracks:{al['id']}", 30,
+                           lambda: sp.album_tracks(al["id"], limit=50)).get("items", [])
         for t in tracks[:3]:   # singles fully; albums: first few tracks
             t = dict(t)
             t["album"] = {"name": al.get("name"), "release_date": al.get("release_date"),
@@ -499,6 +571,8 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
                       f"new release; same scene as {via.get(a, '?')}"
                 add(t, "fresh", src, cl, sim=similar.get(a, 2.0))
                 n_fresh += 1
+        except RateLimited:
+            break
         except Exception as exc:
             record_error(f"new releases for {a!r}", exc)
     log(f"new releases (last {cfg['fresh_days']} days): {n_fresh} tracks from {len(check)} artists", 1)
@@ -514,6 +588,8 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
                         add(t, "deep cut", f"same scene as {via.get(a, '?')}",
                             artist_cluster.get(via.get(a, "")), sim=similar.get(a, 0))
                         n_deep += 1
+            except RateLimited:
+                break
             except Exception as exc:
                 record_error(f"deep cuts for {a!r}", exc)
         log(f"deep cuts: {n_deep} tracks from {min(len(niche_new), cfg['deep_cut_artists'])} new-to-you artists", 1)
@@ -521,6 +597,8 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
     # scene drops from subreddits
     n_scene = 0
     for sub in cfg["subreddits"]:
+        if SPOTIFY["limited"]:
+            break
         try:
             pairs = subreddit_posts(sub)
         except Exception as exc:
@@ -530,6 +608,8 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
         for artist, song in pairs[:30]:
             try:
                 t = spotify_find_track(sp, artist, song)
+            except RateLimited:
+                break
             except Exception as exc:
                 record_error(f"Spotify search for {artist} - {song}", exc)
                 continue
@@ -540,6 +620,7 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
         n_scene += found
         log(f"r/{sub}: {len(pairs)} song posts, {found} fresh and on Spotify", 1)
         time.sleep(5)   # Reddit rate-limits bursts
+    log(f"Spotify searches this run: {SPOTIFY['calls']} (the rest came from the cache)", 1)
 
     # attach Last.fm listeners/tags to everything
     for c in cands.values():
@@ -561,8 +642,8 @@ def filter_candidates(cands: list[dict], taste: dict, history: dict, cfg: dict) 
     for c in cands:
         key = song_key(c["artists"][0], c["name"])
         known_artist = norm(c["artists"][0]) in taste["known_artists"]
-        if c["uri"] in taste["known_uris"] or key in taste["known_keys"]:
-            why["already in your playlists"] += 1
+        if c["uri"] in taste["known_uris"] or song_keys(c["artists"], c["name"]) & taste["known_keys"]:
+            why["already in your library (playlists or Liked Songs)"] += 1
         elif c["uri"] in recent:
             why[f"recommended in the last {cfg['history_days']} days"] += 1
         elif JUNK.search(c["name"] or ""):
@@ -652,7 +733,8 @@ Rules:
   they are playing right now (if any), but cover several of their clusters.
 - Prefer fresh releases and scene drops; mix in some deep cuts from new-to-them artists.
 - Prefer smaller artists (fewer listeners) when fit is otherwise equal. Listener counts come
-  from Last.fm, which badly undercounts Indian/Pakistani audiences: treat 50k+ there as big.
+  from Last.fm, which badly undercounts Indian/Pakistani audiences; the MAINSTREAM flag already
+  accounts for that, so trust it over the raw number.
 - MAINSTREAM = a big artist they already play; they will hear it anyway. Respect the MAINSTREAM limit given below.
   Bollywood film songs are mainstream too; prefer independent releases.
 - At most 2 songs per artist; respect the per-cluster limit given below; spread across their clusters. Skip anything that looks like a remix spam, edit, or mismatch.
@@ -875,6 +957,22 @@ def write_playlist(sp, taste: dict, picks: list[dict], cfg: dict, history: dict)
     return pid
 
 
+def notify(title: str, message: str, click: str | None = None, tags: str = "headphones") -> None:
+    """Phone push via ntfy.sh (free, no account). Set NTFY_TOPIC to a hard-to-guess name and
+    subscribe to the same topic in the ntfy app. Anyone who knows the topic can read it."""
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        return
+    body = {"topic": topic, "title": title, "message": message, "tags": [tags]}
+    if click:
+        body["click"] = click
+    try:
+        requests.post("https://ntfy.sh/", json=body, timeout=15).raise_for_status()
+        log("sent phone notification", 1)
+    except Exception as exc:
+        record_error("ntfy notification", exc)
+
+
 def print_picks(picks: list[dict]) -> None:
     log("")
     for i, c in enumerate(picks, 1):
@@ -894,6 +992,7 @@ def main() -> int:
     sm.load_env()
     history = load_json(HISTORY_PATH, {})
     cache = Cache(CACHE_PATH)
+    SPOTIFY["cache"] = cache
     lfm_key = os.environ.get("LASTFM_API_KEY")
     lfm = LastFM(lfm_key, cache) if lfm_key else None
     written = False
@@ -921,7 +1020,13 @@ def main() -> int:
             log("\n(dry run: Spotify not changed)")
             return sm.finish("daily finds")
 
-        write_playlist(sp, taste, picks, cfg, history)
+        pid = write_playlist(sp, taste, picks, cfg, history)
+        top = "\n".join(f"• {c['artists'][0]} – {c['name']}" for c in picks[:3])
+        n_fresh = sum(c["kind"] != "deep cut" for c in picks)
+        notify(f"{cfg['playlist_name']} is ready",
+               f"{len(picks)} songs ({n_fresh} released in the last {cfg['fresh_days']} days). "
+               f"Top picks:\n{top}",
+               click=f"https://open.spotify.com/playlist/{pid}")
         today = date.today().isoformat()
         rec = history.setdefault("recommended", {})
         for c in picks:
