@@ -29,5 +29,5 @@ def test_audit_on_a_fresh_copy_creates_state_folders(tmp_path, monkeypatch):
 
 
 def test_slugify():
-    assert makeover.slugify("⋆｡˚ indie") == "indie"
+    assert makeover.slugify("✧ late night drives ✧") == "late-night-drives"
     assert makeover.slugify("☾ ⋆") == "master"
