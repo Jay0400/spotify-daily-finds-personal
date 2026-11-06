@@ -1,0 +1,28 @@
+{
+ "playlist_name": "⋆˚ daily finds ✧",
+ "playlist_description": "50 fresh drops + under-the-radar picks, refreshed every morning",
+ "public": true,
+ "size": 50,
+ "fresh_days": 21,
+ "max_artist_listeners": 400000,
+ "history_days": 45,
+ "seed_artists": 30,
+ "similar_per_seed": 20,
+ "discovery_tags": 18,
+ "fresh_check_artists": 130,
+ "deep_cut_artists": 50,
+ "subreddits": [
+  "IndianHipHopHeads",
+  "indieheads",
+  "hiphopheads",
+  "electronicmusic"
+ ],
+ "ranker": "auto",
+ "ranker_model": "",
+ "model": "claude-opus-5-5",
+ "cover_image": "covers_preview/daily-finds.jpg",
+ "per_genre_cap": 9,
+ "max_mainstream_picks": 5,
+ "max_listeners_south_asian": 40000,
+ "skip_film_songs": true
+}

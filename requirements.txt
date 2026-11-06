@@ -1,0 +1,5 @@
+spotipy>=2.26.0
+ddgs
+Pillow
+requests
+anthropic

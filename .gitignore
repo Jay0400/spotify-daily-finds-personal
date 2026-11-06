@@ -1,0 +1,15 @@
+.env
+.spotify_token_cache
+covers_preview/*
+!covers_preview/daily-finds.jpg
+.venv/
+__pycache__/
+.finds_cache.json
+finds_history.json
+finds_log/
+
+# personal library backups from the makeover (stay on this laptop)
+my_library_audit.json
+my_library_tracks.json
+sort_preview.json
+cleanup_log.json
