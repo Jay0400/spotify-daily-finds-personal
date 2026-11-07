@@ -1,0 +1,1010 @@
+{
+ "now": {
+  "track": "Kumaar, Amit Trivedi, Shahid Mallya - Karam Farma De (From \"Meethe Mein Kya Hai\")",
+  "playlist": null,
+  "artist": "Kumaar"
+ },
+ "picks": [
+  {
+   "uri": "spotify:track:1bcfGgCTDiIH2RYB2wL622",
+   "name": "BUZZ",
+   "artists": [
+    "Seedhe Maut",
+    "KR$NA"
+   ],
+   "release_date": "2026-10-23",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 3.4470182704660957,
+   "listeners": 46603,
+   "tags": [
+    "Desi Hip-Hop",
+    "rap",
+    "Hip-Hop",
+    "Indian",
+    "india"
+   ],
+   "reason": "fresh 15d; desi hip hop mainstream buzz"
+  },
+  {
+   "uri": "spotify:track:5ZI7w74O2IvPrfiQKyVMrN",
+   "name": "Tere Bina",
+   "artists": [
+    "Abhijeet Srivastava"
+   ],
+   "release_date": "2026-10-26",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 0.22463492498912305,
+   "listeners": 26692,
+   "tags": [
+    "film music",
+    "pop",
+    "india"
+   ],
+   "reason": "fresh 12d; indie film track"
+  },
+  {
+   "uri": "spotify:track:77OoUrVDWveVgWNEqXS72C",
+   "name": "Jaan-E-Jaan (From \"Between Distances\")",
+   "artists": [
+    "Aditya Rikhari",
+    "Farhan Khan",
+    "Ravator"
+   ],
+   "release_date": "2026-10-23",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 7.43892105517685,
+   "listeners": 99353,
+   "tags": [
+    "india",
+    "Indian",
+    "Hindie"
+   ],
+   "reason": "fresh 15d; indie film collaboration"
+  },
+  {
+   "uri": "spotify:track:2g20aO38HBLIpg6NbCrjE3",
+   "name": "Tu Mil Jaaye (From \"KING\")",
+   "artists": [
+    "Sachin-Jigar",
+    "Ed Sheeran",
+    "Arijit Singh",
+    "Kumaar",
+    "Madhubanti Bagchi"
+   ],
+   "release_date": "2026-11-02",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 6.89127401712884,
+   "listeners": 153725,
+   "tags": [
+    "bollywood",
+    "All",
+    "india",
+    "Indian",
+    "modern bollywood"
+   ],
+   "reason": "fresh 5d; bollywood pop hit"
+  },
+  {
+   "uri": "spotify:track:78T9zF3UVlN8t8FAcGvbIL",
+   "name": "Pal Pal Dil Ke Paas - Title Track - From \"Pal Pal Dil Ke Paas\"",
+   "artists": [
+    "Arijit Singh",
+    "Parampara Thakur",
+    "Sachet-Parampara",
+    "Siddharth - Garima"
+   ],
+   "release_date": "2026-10-31",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 6.89127401712884,
+   "listeners": 237190,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "Indian",
+    "Soundtrack",
+    "india"
+   ],
+   "reason": "fresh 7d; arijit hindi mainstream"
+  },
+  {
+   "uri": "spotify:track:1rL4P9Rv4HyO9mLCWbAfHZ",
+   "name": "Zakhmi",
+   "artists": [
+    "Samad - Bharath",
+    "Bharath",
+    "Samad Khan"
+   ],
+   "release_date": "2026-06-19",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 3.2524583665507762,
+   "listeners": 1485,
+   "tags": [],
+   "reason": "deep cut 141d; indie vibe"
+  },
+  {
+   "uri": "spotify:track:790djaPwpd5ovk4SG3JNwo",
+   "name": "Aakhri Saans",
+   "artists": [
+    "Samad - Bharath",
+    "Samad Khan",
+    "Bharath"
+   ],
+   "release_date": "2025-03-21",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 3.2524583665507762,
+   "listeners": 1485,
+   "tags": [],
+   "reason": "deep cut 596d; indie rawness"
+  },
+  {
+   "uri": "spotify:track:5iwjgcMnLYJktYFQAwkKJC",
+   "name": "Julie",
+   "artists": [
+    "AtharvaMusic",
+    "Janisht Joshi"
+   ],
+   "release_date": "2025-07-18",
+   "kind": "deep cut",
+   "source": "same scene as Samad Khan",
+   "cluster": "indie dudududududu",
+   "sim": 3.958357046510246,
+   "listeners": 2325,
+   "tags": [],
+   "reason": "deep cut 477d; indie experiment"
+  },
+  {
+   "uri": "spotify:track:3IxTnL73ezGgtFL71WX3vD",
+   "name": "Khula Hai Aasman",
+   "artists": [
+    "Purusharth Jain"
+   ],
+   "release_date": "2023-11-03",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.8266851196202967,
+   "listeners": 992,
+   "tags": [],
+   "reason": "deep cut 1100d; indie folk"
+  },
+  {
+   "uri": "spotify:track:5jDrPjeehn1duItAVaKd1u",
+   "name": "Kaise Likhu Ye Kahani",
+   "artists": [
+    "Purusharth Jain"
+   ],
+   "release_date": "2023-07-07",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.8266851196202967,
+   "listeners": 992,
+   "tags": [],
+   "reason": "deep cut 1219d; indie storytelling"
+  },
+  {
+   "uri": "spotify:track:1v6g0O3B9MmLPW8jNKPSQg",
+   "name": "Kya Kahein",
+   "artists": [
+    "Divyam Sodhi",
+    "Khwaab",
+    "Tanmay Maheshwari"
+   ],
+   "release_date": "2025-03-19",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.8559029324783456,
+   "listeners": 2354,
+   "tags": [],
+   "reason": "deep cut 598d; indie acoustic"
+  },
+  {
+   "uri": "spotify:track:3Uwok7aLLQyXhfqNlekSim",
+   "name": "Kaise Ho Tum",
+   "artists": [
+    "Divyam Sodhi",
+    "Khwaab",
+    "Likhari"
+   ],
+   "release_date": "2025-06-10",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.8559029324783456,
+   "listeners": 2354,
+   "tags": [],
+   "reason": "deep cut 515d; indie mellow"
+  },
+  {
+   "uri": "spotify:track:1E55UjXyalOxRWRlYzTHCi",
+   "name": "Seaside Village - Rain Version",
+   "artists": [
+    "JESSE",
+    "GNOD IAD",
+    "Posple"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.2947271675944,
+   "listeners": 269229,
+   "tags": [
+    "electro",
+    "electronic",
+    "finnish",
+    "synthpop",
+    "punk rock"
+   ],
+   "reason": "fresh 1d; bedroom pop rain vibe"
+  },
+  {
+   "uri": "spotify:track:3PtfrwCH2xd8qfILj3D8gM",
+   "name": "Fading Summer - Rain Version",
+   "artists": [
+    "JESSE",
+    "GNOD IAD",
+    "Posple"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.2947271675944,
+   "listeners": 269229,
+   "tags": [
+    "electro",
+    "electronic",
+    "finnish",
+    "synthpop",
+    "punk rock"
+   ],
+   "reason": "fresh 1d; bedroom pop rain vibe"
+  },
+  {
+   "uri": "spotify:track:3esJir7gENGYRq4TP9z4ZO",
+   "name": "Go Away",
+   "artists": [
+    "Troy Javelona"
+   ],
+   "release_date": "2023-05-26",
+   "kind": "deep cut",
+   "source": "same scene as Malcolm Todd",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.982654003248321,
+   "listeners": 192541,
+   "tags": [
+    "alternative rnb",
+    "indie",
+    "indie pop",
+    "singer-songwriter",
+    "indie    alternative rnb"
+   ],
+   "reason": "deep cut 192k; alt rnb bedroom feel"
+  },
+  {
+   "uri": "spotify:track:6EK3aQONb1VBRaVCoxwuKo",
+   "name": "Call Me",
+   "artists": [
+    "Troy Javelona"
+   ],
+   "release_date": "2024-05-10",
+   "kind": "deep cut",
+   "source": "same scene as Malcolm Todd",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.982654003248321,
+   "listeners": 192541,
+   "tags": [
+    "alternative rnb",
+    "indie",
+    "indie pop",
+    "singer-songwriter",
+    "indie    alternative rnb"
+   ],
+   "reason": "deep cut 911d; alt rnb bedroom feel"
+  },
+  {
+   "uri": "spotify:track:47rCs1JJXC6AG20WKbyOUR",
+   "name": "Back To You",
+   "artists": [
+    "Not For Radio"
+   ],
+   "release_date": "2025-10-10",
+   "kind": "deep cut",
+   "source": "same scene as The Marías",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 3.5305078934466048,
+   "listeners": 399938,
+   "tags": [
+    "dream pop",
+    "indie pop",
+    "bedroom pop",
+    "psychedelic",
+    "United States"
+   ],
+   "reason": "deep cut 399k; dream pop bedroom"
+  },
+  {
+   "uri": "spotify:track:17AnW24hC6ZU6P8VQwElH9",
+   "name": "Not the Only One",
+   "artists": [
+    "Not For Radio"
+   ],
+   "release_date": "2025-10-10",
+   "kind": "deep cut",
+   "source": "same scene as The Marías",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 3.5305078934466048,
+   "listeners": 399938,
+   "tags": [
+    "dream pop",
+    "indie pop",
+    "bedroom pop",
+    "psychedelic",
+    "United States"
+   ],
+   "reason": "deep cut 399k; dream pop bedroom"
+  },
+  {
+   "uri": "spotify:track:7o2YhfaZZE3eEV7GV5kFpc",
+   "name": "Mausambi Drip",
+   "artists": [
+    "Dhanji",
+    "dox"
+   ],
+   "release_date": "2020-12-17",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 4.409838664509093,
+   "listeners": 17278,
+   "tags": [
+    "jazz-rap",
+    "Indian",
+    "Desi Hip-Hop",
+    "Desi Hip Hop",
+    "weed tunes"
+   ],
+   "reason": "deep cut 2151d; desi jazz‑rap"
+  },
+  {
+   "uri": "spotify:track:5ReoNXyq1ebjsIpCiWTIz0",
+   "name": "KEH DO KI YE JHOOT HAI",
+   "artists": [
+    "Dhanji",
+    "Circle Tone"
+   ],
+   "release_date": "2024-12-12",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 4.409838664509093,
+   "listeners": 17278,
+   "tags": [
+    "jazz-rap",
+    "Indian",
+    "Desi Hip-Hop",
+    "Desi Hip Hop",
+    "weed tunes"
+   ],
+   "reason": "deep cut 695d; desi jazz‑rap"
+  },
+  {
+   "uri": "spotify:track:1x2AdMCvugMQyHUIo5Rs2o",
+   "name": "Gojira",
+   "artists": [
+    "Ikka",
+    "Sez on the Beat"
+   ],
+   "release_date": "2024-11-30",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.7522290523547532,
+   "listeners": 29003,
+   "tags": [
+    "Indian",
+    "rap",
+    "india",
+    "Hip-Hop",
+    "indian hip-hop"
+   ],
+   "reason": "deep cut 707d; indian rap"
+  },
+  {
+   "uri": "spotify:track:0Wt2nTFdp8maSu2cNRMxDx",
+   "name": "Paani Waala Dance",
+   "artists": [
+    "Ikka",
+    "Arko",
+    "Shraddha Pandit"
+   ],
+   "release_date": "2018-08-15",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.7522290523547532,
+   "listeners": 29003,
+   "tags": [
+    "Indian",
+    "rap",
+    "india",
+    "Hip-Hop",
+    "indian hip-hop"
+   ],
+   "reason": "deep cut 3006d; indian rap"
+  },
+  {
+   "uri": "spotify:track:3ujJHi1euHO2BM0cr2cJVm",
+   "name": "Christchurch you were the worst I've ever been",
+   "artists": [
+    "aridni orca"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 304,
+   "tags": [],
+   "reason": "scene drop 1d; experimental indie"
+  },
+  {
+   "uri": "spotify:track:6SKpMfjxBND3yw3qO7lNLV",
+   "name": "Direct Cremation",
+   "artists": [
+    "Trash Man"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 458,
+   "tags": [
+    "indie pop",
+    "techno",
+    "indie rock",
+    "hardcore techno",
+    "italiano"
+   ],
+   "reason": "scene drop 1d; indie techno"
+  },
+  {
+   "uri": "spotify:track:0VKPCcFFVx4SAoHlTcq7Cf",
+   "name": "Keep Going",
+   "artists": [
+    "Spitty"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 3083,
+   "tags": [
+    "rap",
+    "Hip-Hop"
+   ],
+   "reason": "scene drop 1d; rap hip‑hop"
+  },
+  {
+   "uri": "spotify:track:2lizYHXwmQW4ynzblW4Qd7",
+   "name": "Close To Me",
+   "artists": [
+    "6ixbuzz",
+    "Deep Jandu"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 13759,
+   "tags": [],
+   "reason": "scene drop 2d; punjabi rap"
+  },
+  {
+   "uri": "spotify:track:7yvcjL6LsOSCLK3q9Ir5t9",
+   "name": "1981 Saturn",
+   "artists": [
+    "Jade Street"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 19567,
+   "tags": [
+    "alternative rock"
+   ],
+   "reason": "scene drop 1d; alt rock vibe"
+  },
+  {
+   "uri": "spotify:track:7pyE5JgP8HfaqmeIpYLlzx",
+   "name": "Love's Arp",
+   "artists": [
+    "Dawuna"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 26833,
+   "tags": [
+    "electronic",
+    "soul",
+    "art pop",
+    "experimental",
+    "ambient pop"
+   ],
+   "reason": "scene drop 1d; electronic soul"
+  },
+  {
+   "uri": "spotify:track:1xCYzKj5GyVOvCM5wBXSS0",
+   "name": "Nowhere to Run",
+   "artists": [
+    "Visages",
+    "Roachee"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "scene drop",
+   "source": "posted on r/electronicmusic",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 35184,
+   "tags": [
+    "dubstep",
+    "Drum and bass",
+    "french",
+    "france",
+    "Grime"
+   ],
+   "reason": "scene drop 9d; dubstep drum‑and‑bass"
+  },
+  {
+   "uri": "spotify:track:2GnqjS5d3TPMfZzZyHYjyN",
+   "name": "Sobrevive (feat. Juan Son) - Rinzen Remix",
+   "artists": [
+    "Sainte Vie",
+    "Juan Son",
+    "Rinzen"
+   ],
+   "release_date": "2026-10-23",
+   "kind": "scene drop",
+   "source": "posted on r/electronicmusic",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 37974,
+   "tags": [
+    "deep house",
+    "mexico",
+    "downtempo",
+    "electronic",
+    "mexican"
+   ],
+   "reason": "scene drop 15d; deep house remix"
+  },
+  {
+   "uri": "spotify:track:6rNkIySdVgNXb5TwkMjoC6",
+   "name": "Paint It, Baby Blue",
+   "artists": [
+    "The Toxhards"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 59019,
+   "tags": [
+    "metal",
+    "rock",
+    "alternative",
+    "Progressive rock",
+    "los angeles"
+   ],
+   "reason": "scene drop 1d; metal rock energy"
+  },
+  {
+   "uri": "spotify:track:3T0rRrdQxeJD40Dmoj72hb",
+   "name": "Aap Is Dhoop Mein - From \"Gustaakh Ishq\"",
+   "artists": [
+    "Arijit Singh",
+    "Vishal Bhardwaj",
+    "Gulzar"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 8.74337227790874,
+   "listeners": 237190,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "Indian",
+    "Soundtrack",
+    "india"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:2iVj11OdEBNIGUv9f7jGPK",
+   "name": "Taare",
+   "artists": [
+    "Farak",
+    "10A",
+    "Saswat Balan"
+   ],
+   "release_date": "2026-06-23",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 3.6795480031934833,
+   "listeners": 5938,
+   "tags": [],
+   "reason": "deep cut 137d; indie energy"
+  },
+  {
+   "uri": "spotify:track:1zzSKPqScY8UUlrlHXo9rr",
+   "name": "Parwaaz",
+   "artists": [
+    "Farak",
+    "10A"
+   ],
+   "release_date": "2026-06-23",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 3.6795480031934833,
+   "listeners": 5938,
+   "tags": [],
+   "reason": "deep cut 137d; indie drive"
+  },
+  {
+   "uri": "spotify:track:67fXxubbZUO2hSoHb7JqEC",
+   "name": "Pixie",
+   "artists": [
+    "Stray"
+   ],
+   "release_date": "2026-10-28",
+   "kind": "scene drop",
+   "source": "posted on r/electronicmusic",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 64141,
+   "tags": [
+    "ebm",
+    "futurepop",
+    "Progressive rock",
+    "industrial",
+    "electronic"
+   ],
+   "reason": "scene drop 10d; ebm futurepop"
+  },
+  {
+   "uri": "spotify:track:1W3ccAbkj7tyiOm7v2wO0z",
+   "name": "Sludge",
+   "artists": [
+    "Shades",
+    "Eprom",
+    "Alix Perez"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "scene drop",
+   "source": "posted on r/electronicmusic",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 67482,
+   "tags": [
+    "halftime",
+    "dubstep",
+    "dark ambient",
+    "trap",
+    "future bass"
+   ],
+   "reason": "scene drop 2d; halftime dubstep"
+  },
+  {
+   "uri": "spotify:track:5VDOsMol8dt2XS4b51ZmJz",
+   "name": "Sometimes I Rap",
+   "artists": [
+    "MC SQUARE",
+    "Nikhil - Swapnil"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 14317,
+   "tags": [
+    "Indian",
+    "rap",
+    "india",
+    "haryanvi"
+   ],
+   "reason": "scene drop 2d; indian rap debut"
+  },
+  {
+   "uri": "spotify:track:2zVsKRGQOvvtq0Iv8vLxog",
+   "name": "Be (With U)",
+   "artists": [
+    "DJ Sabrina The Teenage DJ"
+   ],
+   "release_date": "2026-11-07",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 87620,
+   "tags": [
+    "outsider house",
+    "House",
+    "french house",
+    "electronic",
+    "funky house"
+   ],
+   "reason": "scene drop 0d; outsider house"
+  },
+  {
+   "uri": "spotify:track:0LX0grMDio3QRnEu57ev7J",
+   "name": "The Beat is Coming for You",
+   "artists": [
+    "Pixel Grip"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 108100,
+   "tags": [
+    "electronic",
+    "darkwave",
+    "ebm",
+    "synthpop",
+    "ambient"
+   ],
+   "reason": "scene drop 1d; darkwave electronic"
+  },
+  {
+   "uri": "spotify:track:6hPKUQEkGCm4Wr09rFC6VK",
+   "name": "Hardcore Energy",
+   "artists": [
+    "G Jones",
+    "Ashelyy"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "scene drop",
+   "source": "posted on r/electronicmusic",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 127045,
+   "tags": [
+    "slimepunk",
+    "trap",
+    "bass",
+    "acid trap",
+    "electronic"
+   ],
+   "reason": "scene drop 8d; slimepunk trap"
+  },
+  {
+   "uri": "spotify:track:5sdMjA4FRRt0GOJJdhIDxj",
+   "name": "Late loop",
+   "artists": [
+    "Andy Stott",
+    "Alison Skidmore"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "scene drop",
+   "source": "posted on r/electronicmusic",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 291343,
+   "tags": [
+    "dub techno",
+    "techno",
+    "minimal techno",
+    "minimal",
+    "electronic"
+   ],
+   "reason": "scene drop 8d; dub techno"
+  },
+  {
+   "uri": "spotify:track:39d5TnQ4x9PbB85ogX5TRw",
+   "name": "Immortal Anemone - Bonus Track",
+   "artists": [
+    "Punch Brothers"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 301719,
+   "tags": [
+    "bluegrass",
+    "folk",
+    "newgrass",
+    "progressive bluegrass",
+    "american"
+   ],
+   "reason": "scene drop 1d; bluegrass folk"
+  },
+  {
+   "uri": "spotify:track:1kbWPXpeiWNrpTvoHzZrn3",
+   "name": "Khoya Tha",
+   "artists": [
+    "Savneet Singh"
+   ],
+   "release_date": "2024-01-18",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.8942772269921218,
+   "listeners": 2275,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "deep cut 1024d; indie folk"
+  },
+  {
+   "uri": "spotify:track:01BPBihZYsD4RBAQhKTqIY",
+   "name": "Mulaqaatein",
+   "artists": [
+    "Savneet Singh"
+   ],
+   "release_date": "2024-10-30",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.8942772269921218,
+   "listeners": 2275,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "deep cut 738d; indie romance"
+  },
+  {
+   "uri": "spotify:track:2e8AjblbDpgW9FhrGI3k9v",
+   "name": "Kaise Keh Dein",
+   "artists": [
+    "Khwaab",
+    "Divyam Sodhi"
+   ],
+   "release_date": "2024-12-06",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 5.296855762764962,
+   "listeners": 7340,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "deep cut 701d; indie collaboration"
+  },
+  {
+   "uri": "spotify:track:3loLNJnzlEW47eQdaAANfs",
+   "name": "Faasle",
+   "artists": [
+    "Anand Bhaskar Collective"
+   ],
+   "release_date": "2017-01-24",
+   "kind": "deep cut",
+   "source": "same scene as The Yellow Diary",
+   "cluster": "indie dudududududu",
+   "sim": 3.0302962461416465,
+   "listeners": 8779,
+   "tags": [
+    "pop rock",
+    "alternative",
+    "folk rock",
+    "Indian",
+    "india"
+   ],
+   "reason": "deep cut 3574d; indie alt rock"
+  },
+  {
+   "uri": "spotify:track:6k2TVibnZaORINU61wKCtQ",
+   "name": "Jaadoogari",
+   "artists": [
+    "Anand Bhaskar Collective"
+   ],
+   "release_date": "2021-07-10",
+   "kind": "deep cut",
+   "source": "same scene as The Yellow Diary",
+   "cluster": "indie dudududududu",
+   "sim": 3.0302962461416465,
+   "listeners": 8779,
+   "tags": [
+    "pop rock",
+    "alternative",
+    "folk rock",
+    "Indian",
+    "india"
+   ],
+   "reason": "deep cut 1946d; indie alt rock"
+  },
+  {
+   "uri": "spotify:track:33N8uKOBrLUHdLZhZUwIjY",
+   "name": "Gulmohar",
+   "artists": [
+    "Ramil Ganjoo"
+   ],
+   "release_date": "2021-07-26",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 4.621002764273598,
+   "listeners": 10011,
+   "tags": [
+    "india",
+    "indie",
+    "Hindie"
+   ],
+   "reason": "deep cut 1930d; indie indie"
+  },
+  {
+   "uri": "spotify:track:5Qerb5XM4G7OQj8P5j5aeO",
+   "name": "Khala",
+   "artists": [
+    "Ramil Ganjoo",
+    "Vidya gopal",
+    "Vidhya"
+   ],
+   "release_date": "2023-06-10",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 4.621002764273598,
+   "listeners": 10011,
+   "tags": [
+    "india",
+    "indie",
+    "Hindie"
+   ],
+   "reason": "deep cut 1246d; indie duo"
+  },
+  {
+   "uri": "spotify:track:5YXEVfrMM9rZLhnsX3d1Aq",
+   "name": "aaj se",
+   "artists": [
+    "Vasu Raina",
+    "Adil"
+   ],
+   "release_date": "2024-05-03",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 3.321765851480259,
+   "listeners": 10222,
+   "tags": [
+    "indie",
+    "singer songwriter",
+    "india"
+   ],
+   "reason": "deep cut 918d; indie singer‑songwriter"
+  }
+ ],
+ "candidates": 68
+}
