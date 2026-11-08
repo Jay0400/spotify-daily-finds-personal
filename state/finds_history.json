@@ -100,7 +100,26 @@
   "spotify:track:6k2TVibnZaORINU61wKCtQ": "2026-11-07",
   "spotify:track:33N8uKOBrLUHdLZhZUwIjY": "2026-11-07",
   "spotify:track:5Qerb5XM4G7OQj8P5j5aeO": "2026-11-07",
-  "spotify:track:5YXEVfrMM9rZLhnsX3d1Aq": "2026-11-07"
+  "spotify:track:5YXEVfrMM9rZLhnsX3d1Aq": "2026-11-07",
+  "spotify:track:21SjjiKSPRMUMEWLynKMBe": "2026-11-08",
+  "spotify:track:6KEkaK1Ep1DYuYnObaMqqO": "2026-11-08",
+  "spotify:track:2k4rdHPk5UnKjo70jBXwVn": "2026-11-08",
+  "spotify:track:6YewfSA18qq5xl1KlJQkpY": "2026-11-08",
+  "spotify:track:0dIx5mpqRNeddiezetQH1X": "2026-11-08",
+  "spotify:track:5J9L7IbadCt0ivs9xmNrr0": "2026-11-08",
+  "spotify:track:2D8OLCCUyDJRMBT5QaFnED": "2026-11-08",
+  "spotify:track:6AiNfvAO4OVl85Tb0KSwPO": "2026-11-08",
+  "spotify:track:5thVzD79BxlDTYy0LfHzvu": "2026-11-08",
+  "spotify:track:1bhYympuYYM80b63IbCgQr": "2026-11-08",
+  "spotify:track:1Fib5F86hgXrIi8UV825hw": "2026-11-08",
+  "spotify:track:370gZ4jCM9B0TGQxTJlWxq": "2026-11-08",
+  "spotify:track:1qeLlMkDuVySs1febJY0fI": "2026-11-08",
+  "spotify:track:0XMCbziu9FViSaz539LLIO": "2026-11-08",
+  "spotify:track:6oK1LdaJYTRcTO0M7wGp8q": "2026-11-08",
+  "spotify:track:5qRYlSXWouPgHYrZN1gP7F": "2026-11-08",
+  "spotify:track:0cJTjTH3XVTTJh8F4Uq1db": "2026-11-08",
+  "spotify:track:0lbe1bIqb5rR1czdQP6fTK": "2026-11-08",
+  "spotify:track:1UUPg5BCqNc5G7bMetvGfS": "2026-11-08"
  },
  "runs": [
   {
@@ -213,6 +232,32 @@
     "spotify:track:33N8uKOBrLUHdLZhZUwIjY": "Ramil Ganjoo",
     "spotify:track:5Qerb5XM4G7OQj8P5j5aeO": "Ramil Ganjoo",
     "spotify:track:5YXEVfrMM9rZLhnsX3d1Aq": "Vasu Raina"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-11-08",
+   "picks": {
+    "spotify:track:21SjjiKSPRMUMEWLynKMBe": "itz SKIT",
+    "spotify:track:6KEkaK1Ep1DYuYnObaMqqO": "Vasu Raina",
+    "spotify:track:2k4rdHPk5UnKjo70jBXwVn": "Garvit - Priyansh",
+    "spotify:track:6YewfSA18qq5xl1KlJQkpY": "Justh",
+    "spotify:track:0dIx5mpqRNeddiezetQH1X": "Justh",
+    "spotify:track:5J9L7IbadCt0ivs9xmNrr0": "Zain Zohaib",
+    "spotify:track:2D8OLCCUyDJRMBT5QaFnED": "Pratsofficial",
+    "spotify:track:6AiNfvAO4OVl85Tb0KSwPO": "Pratsofficial",
+    "spotify:track:5thVzD79BxlDTYy0LfHzvu": "Aparshakti Khurana",
+    "spotify:track:1bhYympuYYM80b63IbCgQr": "Aparshakti Khurana",
+    "spotify:track:1Fib5F86hgXrIi8UV825hw": "BUBBLE TEA AND CIGARETTES",
+    "spotify:track:370gZ4jCM9B0TGQxTJlWxq": "BUBBLE TEA AND CIGARETTES",
+    "spotify:track:1qeLlMkDuVySs1febJY0fI": "Eileen Alister",
+    "spotify:track:0XMCbziu9FViSaz539LLIO": "Chaar Diwaari",
+    "spotify:track:6oK1LdaJYTRcTO0M7wGp8q": "Vismay Patel",
+    "spotify:track:5qRYlSXWouPgHYrZN1gP7F": "Vismay Patel",
+    "spotify:track:0cJTjTH3XVTTJh8F4Uq1db": "Dream Note",
+    "spotify:track:0lbe1bIqb5rR1czdQP6fTK": "Dream Note",
+    "spotify:track:1UUPg5BCqNc5G7bMetvGfS": "Quratulain Balouch"
    }
   }
  ],

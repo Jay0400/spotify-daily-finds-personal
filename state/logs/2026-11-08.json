@@ -1,0 +1,374 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:21SjjiKSPRMUMEWLynKMBe",
+   "name": "Discrete/Discreet",
+   "artists": [
+    "itz SKIT"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 26,
+   "tags": [],
+   "reason": "scene drop; posted on r/IndianHipHopHeads"
+  },
+  {
+   "uri": "spotify:track:6KEkaK1Ep1DYuYnObaMqqO",
+   "name": "aag",
+   "artists": [
+    "Vasu Raina"
+   ],
+   "release_date": "2024-09-19",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 3.3109804593727787,
+   "listeners": 10222,
+   "tags": [
+    "indie",
+    "singer songwriter",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:2k4rdHPk5UnKjo70jBXwVn",
+   "name": "Ghar Lagda (From \"Dilwali Diwali\")",
+   "artists": [
+    "Garvit - Priyansh",
+    "Prateeksha Srivastava",
+    "Aniket Shukla"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 4.148710197859654,
+   "listeners": 11447,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:6YewfSA18qq5xl1KlJQkpY",
+   "name": "Chor",
+   "artists": [
+    "Justh"
+   ],
+   "release_date": "2023-12-15",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 3.4387778825125457,
+   "listeners": 12226,
+   "tags": [
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as OutStation"
+  },
+  {
+   "uri": "spotify:track:0dIx5mpqRNeddiezetQH1X",
+   "name": "Unse Jaake Kehdo",
+   "artists": [
+    "Justh"
+   ],
+   "release_date": "2025-06-24",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 3.4387778825125457,
+   "listeners": 12226,
+   "tags": [
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as OutStation"
+  },
+  {
+   "uri": "spotify:track:5J9L7IbadCt0ivs9xmNrr0",
+   "name": "Ranjheya Ve",
+   "artists": [
+    "Zain Zohaib"
+   ],
+   "release_date": "2022-10-13",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 2.766441661243765,
+   "listeners": 22419,
+   "tags": [],
+   "reason": "deep cut; same scene as Hamza Malik"
+  },
+  {
+   "uri": "spotify:track:2D8OLCCUyDJRMBT5QaFnED",
+   "name": "Aziyat 2.0 - Reprise Version",
+   "artists": [
+    "Pratsofficial"
+   ],
+   "release_date": "2021-08-03",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 3.316606684215531,
+   "listeners": 15699,
+   "tags": [
+    "indie",
+    "Lo-Fi",
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:6AiNfvAO4OVl85Tb0KSwPO",
+   "name": "Aziyat",
+   "artists": [
+    "Pratsofficial"
+   ],
+   "release_date": "2020-02-27",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 3.316606684215531,
+   "listeners": 15699,
+   "tags": [
+    "indie",
+    "Lo-Fi",
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:5thVzD79BxlDTYy0LfHzvu",
+   "name": "Zaroor",
+   "artists": [
+    "Aparshakti Khurana",
+    "Savi Kahlon"
+   ],
+   "release_date": "2024-05-28",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 3.9649548724506505,
+   "listeners": 17953,
+   "tags": [
+    "india"
+   ],
+   "reason": "deep cut; same scene as Hamza Malik"
+  },
+  {
+   "uri": "spotify:track:1bhYympuYYM80b63IbCgQr",
+   "name": "Kudiye Ni",
+   "artists": [
+    "Aparshakti Khurana",
+    "Neeti Mohan"
+   ],
+   "release_date": "2019-05-31",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 3.9649548724506505,
+   "listeners": 17953,
+   "tags": [
+    "india"
+   ],
+   "reason": "deep cut; same scene as Hamza Malik"
+  },
+  {
+   "uri": "spotify:track:1Fib5F86hgXrIi8UV825hw",
+   "name": "Room 907",
+   "artists": [
+    "BUBBLE TEA AND CIGARETTES"
+   ],
+   "release_date": "2024-11-01",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": null,
+   "sim": 3.7021544268623683,
+   "listeners": 202680,
+   "tags": [
+    "dream pop",
+    "slowcore",
+    "indie rock",
+    "indie pop",
+    "bedroom pop"
+   ],
+   "reason": "deep cut; same scene as Cigarettes After Sex"
+  },
+  {
+   "uri": "spotify:track:370gZ4jCM9B0TGQxTJlWxq",
+   "name": "Cigarette Butt",
+   "artists": [
+    "BUBBLE TEA AND CIGARETTES"
+   ],
+   "release_date": "2022-09-02",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": null,
+   "sim": 3.7021544268623683,
+   "listeners": 202680,
+   "tags": [
+    "dream pop",
+    "slowcore",
+    "indie rock",
+    "indie pop",
+    "bedroom pop"
+   ],
+   "reason": "deep cut; same scene as Cigarettes After Sex"
+  },
+  {
+   "uri": "spotify:track:1qeLlMkDuVySs1febJY0fI",
+   "name": "Tiptoes",
+   "artists": [
+    "Eileen Alister"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 37667,
+   "tags": [
+    "pop",
+    "singer-songwriter",
+    "switzerland",
+    "pop rock",
+    "my top songs"
+   ],
+   "reason": "scene drop; posted on r/indieheads"
+  },
+  {
+   "uri": "spotify:track:0XMCbziu9FViSaz539LLIO",
+   "name": "Jo Bhi Hona Hai Ho Jayega (From \"Student Of The Year - After Dark\")",
+   "artists": [
+    "Chaar Diwaari",
+    "Samad Khan"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 34380,
+   "tags": [
+    "experimental",
+    "noise",
+    "india",
+    "Indian"
+   ],
+   "reason": "scene drop; posted on r/IndianHipHopHeads"
+  },
+  {
+   "uri": "spotify:track:6oK1LdaJYTRcTO0M7wGp8q",
+   "name": "Pal Behta Jaaye",
+   "artists": [
+    "Vismay Patel"
+   ],
+   "release_date": "2020-06-13",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 5.9878208275328175,
+   "listeners": 23887,
+   "tags": [
+    "Hindi",
+    "indie",
+    "india",
+    "peaceful"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:5qRYlSXWouPgHYrZN1gP7F",
+   "name": "Lage Nahi Man",
+   "artists": [
+    "Vismay Patel"
+   ],
+   "release_date": "2022-05-10",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 5.9878208275328175,
+   "listeners": 23887,
+   "tags": [
+    "Hindi",
+    "indie",
+    "india",
+    "peaceful"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:0cJTjTH3XVTTJh8F4Uq1db",
+   "name": "Waqt Ki Baatein",
+   "artists": [
+    "Dream Note"
+   ],
+   "release_date": "2018-03-15",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 8.847802454072866,
+   "listeners": 31832,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "independent",
+    "indie",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:0lbe1bIqb5rR1czdQP6fTK",
+   "name": "Kahaani",
+   "artists": [
+    "Dream Note"
+   ],
+   "release_date": "2022-04-21",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 8.847802454072866,
+   "listeners": 31832,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "independent",
+    "indie",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:1UUPg5BCqNc5G7bMetvGfS",
+   "name": "Thagyan - Farasat Anees Remix",
+   "artists": [
+    "Quratulain Balouch",
+    "Zain Zohaib"
+   ],
+   "release_date": "2025-06-27",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 2.766441661243765,
+   "listeners": 14773,
+   "tags": [
+    "pop",
+    "folk",
+    "pakistani",
+    "Progressive rock",
+    "sufi"
+   ],
+   "reason": "deep cut; same scene as Hamza Malik"
+  }
+ ],
+ "candidates": 19
+}
