@@ -119,7 +119,14 @@
   "spotify:track:5qRYlSXWouPgHYrZN1gP7F": "2026-11-08",
   "spotify:track:0cJTjTH3XVTTJh8F4Uq1db": "2026-11-08",
   "spotify:track:0lbe1bIqb5rR1czdQP6fTK": "2026-11-08",
-  "spotify:track:1UUPg5BCqNc5G7bMetvGfS": "2026-11-08"
+  "spotify:track:1UUPg5BCqNc5G7bMetvGfS": "2026-11-08",
+  "spotify:track:7GXYtrkG2ut4VkWWoXjJ7p": "2026-11-09",
+  "spotify:track:4c8XvOCEfmjUXPrVcNvWHP": "2026-11-09",
+  "spotify:track:7DVgAClud6TSY6Yl2bZSjY": "2026-11-09",
+  "spotify:track:7gl1TEeJaXnR9MWNRTvAgm": "2026-11-09",
+  "spotify:track:0nn9prhzNlPiVbTFVb74Qs": "2026-11-09",
+  "spotify:track:3TCnvIZa91A0btdK83bZoq": "2026-11-09",
+  "spotify:track:2XyCErsPyf8qGFjG7I6kFz": "2026-11-09"
  },
  "runs": [
   {
@@ -258,6 +265,20 @@
     "spotify:track:0cJTjTH3XVTTJh8F4Uq1db": "Dream Note",
     "spotify:track:0lbe1bIqb5rR1czdQP6fTK": "Dream Note",
     "spotify:track:1UUPg5BCqNc5G7bMetvGfS": "Quratulain Balouch"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-11-09",
+   "picks": {
+    "spotify:track:7GXYtrkG2ut4VkWWoXjJ7p": "PAR.SEK",
+    "spotify:track:4c8XvOCEfmjUXPrVcNvWHP": "Black Belt Eagle Scout",
+    "spotify:track:7DVgAClud6TSY6Yl2bZSjY": "Knifeplay",
+    "spotify:track:7gl1TEeJaXnR9MWNRTvAgm": "Moss",
+    "spotify:track:0nn9prhzNlPiVbTFVb74Qs": "Amtrac",
+    "spotify:track:3TCnvIZa91A0btdK83bZoq": "The Bamboos",
+    "spotify:track:2XyCErsPyf8qGFjG7I6kFz": "Scott Reef"
    }
   }
  ],

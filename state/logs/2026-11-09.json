@@ -1,0 +1,150 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:7GXYtrkG2ut4VkWWoXjJ7p",
+   "name": "TOUT RECOMMENCER",
+   "artists": [
+    "PAR.SEK"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 712,
+   "tags": [],
+   "reason": "scene drop; posted on r/indieheads"
+  },
+  {
+   "uri": "spotify:track:4c8XvOCEfmjUXPrVcNvWHP",
+   "name": "Fantasy",
+   "artists": [
+    "Black Belt Eagle Scout"
+   ],
+   "release_date": "2026-11-09",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 103091,
+   "tags": [
+    "dream pop",
+    "indie rock",
+    "female vocalists",
+    "ambient",
+    "indie"
+   ],
+   "reason": "scene drop; posted on r/indieheads"
+  },
+  {
+   "uri": "spotify:track:7DVgAClud6TSY6Yl2bZSjY",
+   "name": "Toil (Reprise)",
+   "artists": [
+    "Knifeplay"
+   ],
+   "release_date": "2026-11-09",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 134136,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "slowcore",
+    "Lo-Fi",
+    "indie"
+   ],
+   "reason": "scene drop; posted on r/indieheads"
+  },
+  {
+   "uri": "spotify:track:7gl1TEeJaXnR9MWNRTvAgm",
+   "name": "Lost In Motion",
+   "artists": [
+    "Moss"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 143820,
+   "tags": [
+    "doom metal",
+    "drone",
+    "Sludge",
+    "drone doom",
+    "funeral doom"
+   ],
+   "reason": "scene drop; posted on r/indieheads"
+  },
+  {
+   "uri": "spotify:track:0nn9prhzNlPiVbTFVb74Qs",
+   "name": "Dream",
+   "artists": [
+    "Amtrac"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 228595,
+   "tags": [
+    "House",
+    "electronic",
+    "synthpop",
+    "dance",
+    "All"
+   ],
+   "reason": "scene drop; posted on r/indieheads"
+  },
+  {
+   "uri": "spotify:track:3TCnvIZa91A0btdK83bZoq",
+   "name": "Sugar On Top",
+   "artists": [
+    "The Bamboos"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 309335,
+   "tags": [
+    "funk",
+    "soul",
+    "deep funk",
+    "australian",
+    "tru thoughts"
+   ],
+   "reason": "scene drop; posted on r/indieheads"
+  },
+  {
+   "uri": "spotify:track:2XyCErsPyf8qGFjG7I6kFz",
+   "name": "If Not Now - Extended Version",
+   "artists": [
+    "Scott Reef",
+    "King Gizzard & The Lizard Wizard",
+    "Jimmy Barnes",
+    "Fred Leone",
+    "Alex Lahey",
+    "Drifting Clouds",
+    "Montaigne",
+    "DOBBY",
+    "Urthboy",
+    "Birdland"
+   ],
+   "release_date": "2026-11-09",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "scene drop; posted on r/indieheads"
+  }
+ ],
+ "candidates": 7
+}
