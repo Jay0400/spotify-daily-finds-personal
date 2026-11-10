@@ -23,7 +23,7 @@ finds:
   niche_pool_size: 240             # new-to-you niche artists to rotate through, a new order each day
   tag_page_rotation: 3             # Last.fm tag pages read rotate over this many day-pairs (1-2, 3-4, ...)
   top_up_rounds: 3                 # extra deep-cut rounds while fewer than `size` new songs are left
-  timezone: UTC                    # your time zone (e.g. Asia/Kolkata): defines "today" for history,
+  timezone: UTC                    # your time zone (e.g. Europe/Berlin): defines "today" for history,
                                    # the playlist date and --once-per-day
   subreddits: [indieheads, hiphopheads, electronicmusic]
   ranker: auto                     # auto | groq | gemini | ollama | claude | none
