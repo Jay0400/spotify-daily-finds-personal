@@ -8,7 +8,7 @@ Times are the default cron times in UTC. GitHub often starts scheduled runs late
 
 | Time (UTC) | Event |
 |---|---|
-| 02:30 or later | `daily finds` workflow starts |
+| Overnight (5 slots) | `daily finds` starts; the first run of the day builds the playlist, later slots stop at once ("today's playlist was already written") |
 | +10 to 30 min | Playlist replaced. Phone gets "`<playlist name>` is ready" with the top 3 picks. Bot commits `daily finds YYYY-MM-DD` with `state/finds_history.json` and `state/logs/<date>.json`. |
 | 18:00 or later | `nightly sort` workflow files new likes and inbox songs. Phone gets "sorted N new songs" if anything was found. Bot commits `nightly sort YYYY-MM-DD` with `state/sort_state.json`. |
 

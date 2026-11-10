@@ -17,7 +17,7 @@ on:
 permissions:
   contents: write             # to save state/sort_state.json back to the repo
 
-concurrency: spotify-state    # shared with daily finds: the two jobs never overlap
+concurrency: nightly-sort     # own queue: a waiting daily-finds run can't cancel this one
 
 jobs:
   sort:

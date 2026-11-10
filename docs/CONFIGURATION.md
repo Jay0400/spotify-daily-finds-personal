@@ -70,7 +70,11 @@ $env:DAILYFINDS_SETTINGS = "configs/settings.test.yaml"; daily-finds --dry-run
 | `similar_per_seed` | int | `20` | `limit` for Last.fm `artist.getsimilar`. | Higher: more similar artists per seed, no extra calls. |
 | `discovery_tags` | int | `14` | How many of your top Last.fm tags to explore (2 pages × 50 artists each). | `0` turns tag discovery off, and with empty similar-artist data you get few candidates. High values add calls and noise. |
 | `fresh_check_artists` | int | `70` | Artists checked for new releases per run. About half go to your seeds, the rest to niche new artists. | High values mean many Spotify searches and longer runs (CI timeout: 45 minutes). |
-| `deep_cut_artists` | int | `30` | Niche new artists to take top tracks from (2 each). | `0` turns deep cuts off. |
+| `deep_cut_artists` | int | `30` | Niche new artists to take top tracks from (2 each), per round. | `0` turns deep cuts off. |
+| `niche_pool_size` | int | `240` | New-to-you artists under the mainstream line that the day's fresh-release checks and deep cuts rotate through. A new weighted order every day (closer matches more likely first; same order all day). | Too small: the same artists recur and the playlist shrinks as songs enter the 45-day history. Large: more Last.fm calls on a cold cache (cached 7 days). |
+| `tag_page_rotation` | int | `3` | Last.fm tag pages read rotate by day: pages 1-2, then 3-4, then 5-6, ... over this many days. Deeper pages hold smaller artists. | `1` = always pages 1-2 (less variety). |
+| `top_up_rounds` | int | `3` | Extra deep-cut rounds (each `deep_cut_artists` more artists from today's pool) while fewer than `size` usable songs are left after filtering (max 2 per artist). | `0` = no top-ups: the playlist can come out short. High values add Spotify searches. |
+| `timezone` | string | `UTC` | Your IANA time zone (e.g. `Europe/Berlin`). Defines "today" for the no-repeat history, the playlist's "updated" date, the daily rotation and `--once-per-day`. | Wrong zone: a run just after your midnight counts as yesterday and `--once-per-day` skips the new day. |
 | `subreddits` | list of strings | `[indieheads, hiphopheads, electronicmusic]` | Subreddit names, without `r/`, for scene drops. Subreddits listed in `discovery.fresh_only_subreddits` only count posts tagged `[FRESH]`. | A wrong name logs an error for that feed and is skipped. Pick subreddits that match your taste. |
 | `ranker` | string | `auto` | `auto`, `groq`, `gemini`, `ollama`, `claude` or `none`. See [Ranker selection](#ranker-selection). | Unknown value: the call fails and the heuristic is used. |
 | `ranker_model` | string | `""` | Model id for the free provider. Empty means the provider default (`llm.providers.<name>.model`). Not used for Claude. | Wrong id: HTTP error, heuristic fallback. |
@@ -303,7 +307,7 @@ The workflows do not pass `GEMINI_API_KEY` or `ANTHROPIC_API_KEY`. To use them i
 
 | Setting | daily finds | nightly sort | ci |
 |---|---|---|---|
-| Trigger | `cron: "30 2 * * *"` (UTC), manual | `cron: "0 18 * * *"` (UTC), manual | push (ignoring `state/**`), pull request |
+| Trigger | 5 overnight `cron` slots (UTC) with `--once-per-day`, manual | `cron: "0 18 * * *"` (UTC), manual | push (ignoring `state/**`), pull request |
 | `timeout-minutes` | 45 | 20 | 10 (`check`) |
 | Python | 3.12 | 3.12 | 3.11 and 3.12 |
 | Install | `pip install -r requirements.txt && pip install --no-deps -e .` | same | `requirements-dev.txt` + `--no-deps -e .` |

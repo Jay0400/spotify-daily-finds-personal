@@ -1,6 +1,7 @@
 # Your settings. Same structure as configs/base.yaml; only list what you change.
 
 finds:
+  timezone: Asia/Kolkata
   playlist_description: made by my own bot ⋆ 50 new + under-the-radar songs, picked fresh every morning
   size: 50
   discovery_tags: 18

@@ -9,7 +9,7 @@ What lives where, where new code goes, how config works, and how changes get mer
 ├── .github/
 │   ├── workflows/
 │   │   ├── ci.yml                   # on push/PR: job "check" (3.11, 3.12): ruff, pytest, --help; job "secrets": gitleaks
-│   │   ├── daily-finds.yml          # cron 02:30 UTC + manual; runs daily-finds; commits state/
+│   │   ├── daily-finds.yml          # 5 overnight crons + manual; daily-finds --once-per-day; commits state/
 │   │   └── nightly-sort.yml         # cron 18:00 UTC + manual; runs nightly-sort; commits state/
 │   ├── CODEOWNERS                   # who must review each path
 │   └── pull_request_template.md     # summary, how tested, config changes, rollback plan

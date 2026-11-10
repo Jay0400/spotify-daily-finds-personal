@@ -19,7 +19,12 @@ finds:
   similar_per_seed: 20             # Last.fm similar artists per seed
   discovery_tags: 14               # your Last.fm genre tags explored per run
   fresh_check_artists: 70          # artists checked for new releases per run
-  deep_cut_artists: 30             # new-to-you artists to pull top tracks from
+  deep_cut_artists: 30             # new-to-you artists to pull top tracks from (per round)
+  niche_pool_size: 240             # new-to-you niche artists to rotate through, a new order each day
+  tag_page_rotation: 3             # Last.fm tag pages read rotate over this many day-pairs (1-2, 3-4, ...)
+  top_up_rounds: 3                 # extra deep-cut rounds while fewer than `size` new songs are left
+  timezone: UTC                    # your time zone (e.g. Asia/Kolkata): defines "today" for history,
+                                   # the playlist date and --once-per-day
   subreddits: [indieheads, hiphopheads, electronicmusic]
   ranker: auto                     # auto | groq | gemini | ollama | claude | none
   ranker_model: ""                 # blank = the provider's default model (llm.providers)

@@ -8,10 +8,10 @@ The public template without personal data is `Jay0400/spotify-daily-finds`.
 
 | Job | Cron (UTC) | Local time (IST) | Result |
 |---|---|---|---|
-| daily finds | `30 2 * * *` | 08:00 | `⋆˚ daily finds ✧` refreshed with 50 songs + phone notification |
+| daily finds | 5 slots `17 19` … `7 1` | 00:47–06:37 (first to start wins) | `⋆˚ daily finds ✧` refreshed with 50 songs + phone notification |
 | nightly sort | `0 18 * * *` | 23:30 | new likes + `⋆ inbox ✉` sorted into the 10 genre playlists + notification |
 
-GitHub can start scheduled runs 5–30 minutes late. The Windows Task Scheduler task
+GitHub has started scheduled runs 3–7 hours late (Nov 2026), hence the overnight slots. The Windows Task Scheduler task
 "Spotify daily finds" is disabled; the cloud runs are the only ones.
 
 ## Where my settings live

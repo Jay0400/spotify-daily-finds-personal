@@ -398,7 +398,7 @@ The default schedules are in UTC:
 
 | Workflow | `cron` | Time |
 |---|---|---|
-| `daily-finds.yml` | `30 2 * * *` | 02:30 UTC |
+| `daily-finds.yml` | 5 slots, `17 19 * * *` ... `7 1 * * *` | overnight; set them after your midnight and set `finds.timezone` |
 | `nightly-sort.yml` | `0 18 * * *` | 18:00 UTC |
 
 To change one, convert your local time to UTC and edit the `cron:` line. Example: 07:00 in UTC+2 is 05:00 UTC, so `cron: "0 5 * * *"`. 07:00 in UTC-5 is 12:00 UTC, so `cron: "0 12 * * *"`. GitHub often starts scheduled runs late, sometimes by more than 30 minutes.

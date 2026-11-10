@@ -11,10 +11,12 @@ import pytest  # noqa: E402
 
 
 @pytest.fixture(autouse=True)
-def _clear_error_list():
-    """Jobs collect errors in a module-level list; start every test with it empty."""
+def _clean_slate(monkeypatch):
+    """Every test starts with no API keys in the env and an empty error list."""
     from dailyfinds import log
 
+    for key in ("GROQ_API_KEY", "GEMINI_API_KEY", "ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "NTFY_TOPIC"):
+        monkeypatch.delenv(key, raising=False)
     log.ERRORS.clear()
     yield
     log.ERRORS.clear()

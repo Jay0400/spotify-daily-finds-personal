@@ -117,3 +117,70 @@ def test_compact_prompt_states_the_configured_limits(cfg):
     assert (
         "Pick 10 songs" in prompt and "at most 4 MAINSTREAM" in prompt and "at most 7 per cluster" in prompt
     )
+
+
+# --- daily rotation, top-ups, once per day ---------------------------------------------
+
+
+def test_daily_order_is_stable_within_a_day_and_changes_between_days():
+    artists = [f"a{i}" for i in range(50)]
+    weight = {a: 1.0 for a in artists}
+    day = date(2026, 11, 10)
+    assert df.daily_order(artists, weight, day) == df.daily_order(artists, weight, day)
+    assert (
+        df.daily_order(artists, weight, day)[:10]
+        != df.daily_order(artists, weight, day + timedelta(days=1))[:10]
+    )
+    assert sorted(df.daily_order(artists, weight, day)) == sorted(artists)  # nothing lost
+
+
+def test_daily_order_favours_closer_matches():
+    artists = ["close"] + [f"far{i}" for i in range(20)]
+    weight = {"close": 50.0, **{f"far{i}": 0.5 for i in range(20)}}
+    firsts = sum(
+        df.daily_order(artists, weight, date(2026, 1, 1) + timedelta(days=n))[0] == "close" for n in range(60)
+    )
+    assert firsts > 40  # usually first, but not always
+
+
+class FakeDiscovery:
+    def __init__(self, spare, per_round):
+        self.spare, self.per_round, self.lfm, self.rounds, self.cands = spare, per_round, object(), 0, []
+
+    def deep_cuts(self, batch):
+        self.rounds += 1
+        new = [
+            cand(f"r{self.rounds}-{i}", f"R{self.rounds}{i}", cluster=f"c{i}") for i in range(self.per_round)
+        ]
+        self.cands += new
+        return len(new)
+
+    def candidates(self):
+        return self.cands
+
+
+def test_top_up_digs_deeper_until_the_playlist_can_be_filled(cfg):
+    cfg.update(size=10, deep_cut_artists=5, top_up_rounds=5)
+    d = FakeDiscovery(spare=[f"s{i}" for i in range(100)], per_round=4)
+    left = df.top_up(d, taste(), {}, cfg, [])
+    assert len(left) >= 10 and d.rounds == 3  # 4 + 4 + 4, then stop
+    assert len(d.spare) == 100 - 3 * 5
+
+
+def test_top_up_stops_when_enough_or_out_of_artists(cfg):
+    cfg.update(size=3, deep_cut_artists=5, top_up_rounds=5)
+    full = [cand(f"u{i}", f"A{i}") for i in range(3)]
+    d = FakeDiscovery(spare=["x"], per_round=1)
+    assert df.top_up(d, taste(), {}, cfg, full) == full and d.rounds == 0
+    d = FakeDiscovery(spare=[], per_round=1)
+    assert df.top_up(d, taste(), {}, cfg, []) == [] and d.rounds == 0
+
+
+def test_once_per_day_exits_before_touching_spotify(monkeypatch, tmp_path):
+    hist = tmp_path / "finds_history.json"
+    hist.write_text('{"runs": [{"date": "%s", "picks": {}}]}' % df.today().isoformat(), encoding="utf-8")
+    monkeypatch.setattr(df, "path", lambda name: hist if name == "history" else tmp_path / name)
+    monkeypatch.setattr(df, "get_spotify", lambda: pytest.fail("should not log in"))
+    monkeypatch.setattr(df, "load_env", lambda: None)  # never read the real .env in tests
+    monkeypatch.setattr(df.sys, "argv", ["daily-finds", "--once-per-day"])
+    assert df.main() == 0

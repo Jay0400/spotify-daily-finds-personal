@@ -16,6 +16,7 @@ dependencies = [
     "ddgs>=9",
     "PyYAML>=6,<7",
     "anthropic>=2.5",
+    "tzdata",  # time zones on Windows (zoneinfo)
 ]
 
 [project.scripts]

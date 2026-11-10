@@ -1,8 +1,15 @@
 name: daily finds
 
 on:
+  # GitHub starts scheduled runs late, sometimes by 6-7 hours, and can skip them. So the playlist is
+  # built overnight with several start times; each run passes --once-per-day, so the first one to
+  # start does the work and the rest stop in seconds. Odd minutes avoid the busiest :00/:30 slots.
   schedule:
-    - cron: "30 2 * * *"      # 02:30 UTC = 08:00 IST (GitHub may start it a little late)
+    - cron: "17 19 * * *"     # 00:47 IST
+    - cron: "47 20 * * *"     # 02:17 IST
+    - cron: "13 22 * * *"     # 03:43 IST
+    - cron: "43 23 * * *"     # 05:13 IST
+    - cron: "7 1 * * *"       # 06:37 IST
   workflow_dispatch:          # "Run workflow" button for a manual refresh
     inputs:
       dry_run:
@@ -13,7 +20,7 @@ on:
 permissions:
   contents: write             # to save state/finds_history.json back to the repo
 
-concurrency: spotify-state    # never overlaps with the nightly sort
+concurrency: daily-finds      # one at a time (a newer waiting run replaces an older waiting one)
 
 jobs:
   run:
@@ -53,7 +60,8 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
-        run: daily-finds $DRY
+          ONCE: ${{ github.event_name == 'schedule' && '--once-per-day' || '' }}
+        run: daily-finds $DRY $ONCE
 
       - name: Save history (so songs aren't repeated and it learns from your saves)
         if: always()

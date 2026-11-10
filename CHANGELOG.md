@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Daily finds explores a different set of artists every day: a weighted daily rotation over a pool of `niche_pool_size` new-to-you artists, and Last.fm tag pages that rotate (`tag_page_rotation`). Before, the same ~80 artists were checked daily, so the 45-day no-repeat history shrank the playlist (50, 19, 7 songs).
+- Top-up rounds (`top_up_rounds`) dig into more of the day's artists until `size` usable songs (max 2 per artist) are left.
+- `finds.timezone` defines "today" (history, playlist date, rotation).
+- Daily finds runs overnight from 5 cron slots with `--once-per-day`: GitHub started the 08:00 run 6-7 hours late. Each workflow has its own concurrency group, so a waiting daily run can't cancel a waiting nightly sort.
+
+### Added
+
+- `daily-finds --once-per-day`.
+- `tzdata` dependency (time zones on Windows).
+- End-to-end discovery test with fake Spotify/Last.fm.
+
 ## [0.2.0] - 2026-11-06
 
 Repository restructure. Behaviour of the jobs is unchanged unless listed. Migration notes are in [ADR 0002](docs/adr/0002-src-layout-yaml-config.md).

@@ -153,7 +153,7 @@ GitHub Actions runs both jobs on a schedule, so your computer can be off. Summar
 
 | Workflow | File | Default schedule | Manual inputs |
 |---|---|---|---|
-| daily finds | `.github/workflows/daily-finds.yml` | `30 2 * * *` (02:30 UTC) | `dry_run` |
+| daily finds | `.github/workflows/daily-finds.yml` | 5 overnight slots; the first to start builds the playlist (`--once-per-day`) | `dry_run` |
 | nightly sort | `.github/workflows/nightly-sort.yml` | `0 18 * * *` (18:00 UTC) | `dry_run`, `backfill_days` |
 | ci | `.github/workflows/ci.yml` | On push and pull request | none |
 

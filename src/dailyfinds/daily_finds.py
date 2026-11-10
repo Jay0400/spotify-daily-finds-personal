@@ -31,12 +31,14 @@ import argparse
 import base64
 import math
 import os
+import random
 import re
 import sys
 import time
 import xml.etree.ElementTree as ET
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -221,7 +223,7 @@ def spotify_find_track(sp, artist: str, title: str) -> dict | None:
 
 def fresh_releases(sp, artist: str, cutoff: date) -> list[dict]:
     """New albums/singles by `artist` released on/after cutoff, as track dicts."""
-    y = date.today().year
+    y = today().year
     q = f'artist:"{artist[:60]}" year:{y - 1}-{y}'
     out = []
     res = sp_cached(
@@ -276,31 +278,54 @@ def subreddit_posts(sub: str) -> list[tuple[str, str]]:
     return pairs
 
 
-def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[dict]:
-    header("2/5 finding candidates")
-    cutoff = date.today() - timedelta(days=cfg["fresh_days"])
-    weights, artist_cluster = taste["weights"], taste["artist_cluster"]
-    cands: dict[str, dict] = {}
-    info_cache: dict[str, dict] = {}
+def today() -> date:
+    """Today in the listener's time zone (finds.timezone), so "once a day" means their day."""
+    return datetime.now(ZoneInfo(S["finds"].get("timezone") or "UTC")).date()
 
-    def artist_info(name):
-        if lfm is None:
+
+def daily_order(artists: list[str], weight: dict[str, float], day: date) -> list[str]:
+    """The artists in a different order every day, closer matches more likely to come first.
+
+    Weighted sampling without replacement (Efraimidis-Spirakis: key = u ** (1 / weight)).
+    The same day always gives the same order, so a re-run on one day picks the same songs.
+    """
+    rng = random.Random(day.toordinal())
+    keyed = [(rng.random() ** (1 / max(weight.get(a, 0.0), 1e-6)), a) for a in artists]
+    return [a for _, a in sorted(keyed, reverse=True)]
+
+
+class Discovery:
+    """Candidate songs found outside Spotify's recommender, plus today's unused artists
+    (`spare`) for top-up rounds when the filters leave too few."""
+
+    def __init__(self, sp, lfm: LastFM | None, taste: dict, cfg: dict):
+        self.sp, self.lfm, self.taste, self.cfg = sp, lfm, taste, cfg
+        self.day = today()
+        self.cutoff = self.day - timedelta(days=cfg["fresh_days"])
+        self.cands: dict[str, dict] = {}
+        self.info_cache: dict[str, dict] = {}
+        self.similar: Counter = Counter()
+        self.via: dict[str, str] = {}
+        self.spare: list[str] = []
+
+    def artist_info(self, name: str) -> dict:
+        if self.lfm is None:
             return {"listeners": None, "tags": []}
-        if name not in info_cache:
+        if name not in self.info_cache:
             try:
-                info_cache[name] = lfm.info(name)
+                self.info_cache[name] = self.lfm.info(name)
             except Exception as exc:
                 record_error(f"Last.fm info for {name!r}", exc)
-                info_cache[name] = {"listeners": None, "tags": []}
-        return info_cache[name]
+                self.info_cache[name] = {"listeners": None, "tags": []}
+        return self.info_cache[name]
 
-    def add(track: dict, kind: str, source: str, cluster: str | None, sim: float = 0.0):
+    def add(self, track: dict, kind: str, source: str, cluster: str | None, sim: float = 0.0) -> bool:
         uri = track.get("uri")
         arts = [a["name"] for a in track.get("artists", [])]
-        if not uri or not arts or uri in cands:
-            return
+        if not uri or not arts or uri in self.cands:
+            return False
         album = track.get("album") or {}
-        cands[uri] = {
+        self.cands[uri] = {
             "uri": uri,
             "name": track.get("name"),
             "artists": arts,
@@ -310,6 +335,46 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
             "cluster": cluster,
             "sim": sim,
         }
+        return True
+
+    def deep_cuts(self, artists: list[str]) -> int:
+        """Best-known tracks of new-to-you artists (2 each, skipping songs you already have)."""
+        n = 0
+        cluster_of = self.taste["artist_cluster"]
+        for a in artists:
+            try:
+                titles = [
+                    t for t in self.lfm.top_tracks(a, 5) if song_key(a, t) not in self.taste["known_keys"]
+                ]
+                for title in titles[:2]:
+                    t = spotify_find_track(self.sp, a, title)
+                    if t and self.add(
+                        t,
+                        "deep cut",
+                        f"same scene as {self.via.get(a, '?')}",
+                        cluster_of.get(self.via.get(a, "")),
+                        sim=self.similar.get(a, 0),
+                    ):
+                        n += 1
+            except RateLimited:
+                break
+            except Exception as exc:
+                record_error(f"deep cuts for {a!r}", exc)
+        return n
+
+    def candidates(self) -> list[dict]:
+        """All candidates, with Last.fm listeners/tags attached."""
+        for c in self.cands.values():
+            if "listeners" not in c:
+                inf = self.artist_info(c["artists"][0])
+                c["listeners"], c["tags"] = inf["listeners"], inf["tags"]
+        return list(self.cands.values())
+
+
+def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> Discovery:
+    header("2/5 finding candidates")
+    d = Discovery(sp, lfm, taste, cfg)
+    weights, artist_cluster = taste["weights"], taste["artist_cluster"]
 
     # seeds: your heaviest artists, plus the top few of every cluster so all genres get a turn
     seeds = [a for a, _ in weights.most_common(cfg["seed_artists"])]
@@ -318,29 +383,27 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
             if a not in seeds:
                 seeds.append(a)
 
-    # Last.fm neighbours of your seeds
-    similar: Counter = Counter()
-    via: dict[str, str] = {}
     if lfm:
+        # Last.fm neighbours of your seeds
         for s in seeds:
             try:
                 for name, match in lfm.similar(s, cfg["similar_per_seed"]):
                     score = match * (1 + math.log1p(weights.get(s, 1)))
-                    if score > similar[name]:
-                        via[name] = s
-                    similar[name] += score
+                    if score > d.similar[name]:
+                        d.via[name] = s
+                    d.similar[name] += score
             except Exception as exc:
                 record_error(f"Last.fm similar for {s!r}", exc)
-        log(f"Last.fm similar: {len(similar)} artists near your top {len(seeds)}", 1)
+        log(f"Last.fm similar: {len(d.similar)} artists near your top {len(seeds)}", 1)
 
-        # Last.fm's similar-artist data has been coming back empty, so also go through genre
-        # tags: your artists' tags -> other artists under the same tags. Artists sharing
-        # several of your tags score higher.
+        # Last.fm's similar-artist data often comes back empty, so also go through genre tags:
+        # your artists' tags -> other artists under the same tags. Deeper pages hold smaller
+        # artists; the pages read rotate by day so each day meets different people.
         tag_w: Counter = Counter()
         tag_seed: dict[str, tuple[float, str]] = {}
         for s in seeds:
             w = 1 + math.log1p(weights.get(s, 1))
-            for i, tag in enumerate(artist_info(s)["tags"][:4]):
+            for i, tag in enumerate(d.artist_info(s)["tags"][:4]):
                 t = tag.casefold().strip()
                 if t in GENERIC_TAGS or len(t) < 3:
                     continue
@@ -348,19 +411,24 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
                 if w > tag_seed.get(t, (0, ""))[0]:
                     tag_seed[t] = (w, s)
         top_tags = tag_w.most_common(cfg["discovery_tags"])
+        first = 1 + 2 * (d.day.toordinal() % max(1, cfg["tag_page_rotation"]))
         if top_tags:
             max_w = top_tags[0][1]
             for tag, w in top_tags:
                 try:
-                    for page in (1, 2):
+                    for page in (first, first + 1):
                         for name in lfm.tag_artists(tag, page):
                             score = w / max_w
-                            if score > similar.get(name, 0) and name not in via:
-                                via[name] = tag_seed[tag][1]
-                            similar[name] += score
+                            if score > d.similar.get(name, 0) and name not in d.via:
+                                d.via[name] = tag_seed[tag][1]
+                            d.similar[name] += score
                 except Exception as exc:
                     record_error(f"Last.fm tag {tag!r}", exc)
-            log(f"Last.fm tags {', '.join(t for t, _ in top_tags[:8])}…: {len(similar)} candidate artists", 1)
+            log(
+                f"Last.fm tags {', '.join(t for t, _ in top_tags[:8])}… (pages {first}-{first + 1}): "
+                f"{len(d.similar)} candidate artists",
+                1,
+            )
     else:
         log(
             "no LASTFM_API_KEY: skipping similar-artist discovery (only your own artists' "
@@ -368,65 +436,48 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
             1,
         )
 
-    new_artists = [a for a, _ in similar.most_common(300) if norm(a) not in taste["known_artists"]]
-    niche_new = []
-    for a in new_artists:
-        if len(niche_new) >= cfg["fresh_check_artists"]:
+    # today's niche artists: new to you, under the mainstream line, in a daily rotating order
+    pool = []
+    for a, _ in d.similar.most_common(cfg["niche_pool_size"] * 3):
+        if len(pool) >= cfg["niche_pool_size"]:
             break
-        inf = artist_info(a)
+        if norm(a) in taste["known_artists"]:
+            continue
+        inf = d.artist_info(a)
         if inf["listeners"] is None or inf["listeners"] <= listener_cap(cfg, inf["tags"]):
-            niche_new.append(a)
+            pool.append(a)
+    order = daily_order(pool, d.similar, d.day)
+    log(f"{len(pool)} new-to-you niche artists in the pool, rotated for {d.day.isoformat()}", 1)
 
-    # fresh releases: your artists + niche neighbours
-    check = list(dict.fromkeys(seeds[: cfg["fresh_check_artists"] // 2] + niche_new))
-    check = check[: cfg["fresh_check_artists"]]
+    # fresh releases: your artists + today's niche artists
+    n_check = cfg["fresh_check_artists"]
+    check = list(dict.fromkeys(seeds[: n_check // 2] + order))[:n_check]
     n_fresh = 0
     for a in check:
         try:
-            for t in fresh_releases(sp, a, cutoff):
+            for t in fresh_releases(sp, a, d.cutoff):
                 known = norm(a) in taste["known_artists"]
-                cl = artist_cluster.get(a) or artist_cluster.get(via.get(a, ""))
+                cl = artist_cluster.get(a) or artist_cluster.get(d.via.get(a, ""))
                 src = (
                     "new release from an artist you play"
                     if known
-                    else f"new release; same scene as {via.get(a, '?')}"
+                    else f"new release; same scene as {d.via.get(a, '?')}"
                 )
-                add(t, "fresh", src, cl, sim=similar.get(a, 2.0))
-                n_fresh += 1
+                n_fresh += d.add(t, "fresh", src, cl, sim=d.similar.get(a, 2.0))
         except RateLimited:
             break
         except Exception as exc:
             record_error(f"new releases for {a!r}", exc)
     log(f"new releases (last {cfg['fresh_days']} days): {n_fresh} tracks from {len(check)} artists", 1)
 
-    # deep cuts: best-known tracks of niche artists you've never played
-    n_deep = 0
+    # deep cuts: best-known tracks of today's first niche artists; the rest wait as spares
+    k = cfg["deep_cut_artists"]
+    d.spare = order[k:]
     if lfm:
-        for a in niche_new[: cfg["deep_cut_artists"]]:
-            try:
-                for title in lfm.top_tracks(a, 3)[:2]:
-                    t = spotify_find_track(sp, a, title)
-                    if t:
-                        add(
-                            t,
-                            "deep cut",
-                            f"same scene as {via.get(a, '?')}",
-                            artist_cluster.get(via.get(a, "")),
-                            sim=similar.get(a, 0),
-                        )
-                        n_deep += 1
-            except RateLimited:
-                break
-            except Exception as exc:
-                record_error(f"deep cuts for {a!r}", exc)
-        log(
-            f"deep cuts: {n_deep} tracks from "
-            f"{min(len(niche_new), cfg['deep_cut_artists'])} new-to-you artists",
-            1,
-        )
+        n_deep = d.deep_cuts(order[:k])
+        log(f"deep cuts: {n_deep} tracks from {min(len(order), k)} new-to-you artists", 1)
 
     # scene drops from subreddits
-    n_scene = 0
     for sub in cfg["subreddits"]:
         if SPOTIFY["limited"]:
             break
@@ -445,25 +496,43 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> list[di
                 record_error(f"Spotify search for {artist} - {song}", exc)
                 continue
             rd = parse_date(((t or {}).get("album") or {}).get("release_date"))
-            if t and rd and rd >= cutoff:
-                add(t, "scene drop", f"posted on r/{sub}", artist_cluster.get(artist))
-                found += 1
-        n_scene += found
+            if t and rd and rd >= d.cutoff:
+                found += d.add(t, "scene drop", f"posted on r/{sub}", artist_cluster.get(artist))
         log(f"r/{sub}: {len(pairs)} song posts, {found} fresh and on Spotify", 1)
         time.sleep(S["rate_limits"]["reddit_gap_s"])  # Reddit rate-limits bursts
     log(f"Spotify searches this run: {SPOTIFY['calls']} (the rest came from the cache)", 1)
-
-    # attach Last.fm listeners/tags to everything
-    for c in cands.values():
-        inf = artist_info(c["artists"][0])
-        c["listeners"], c["tags"] = inf["listeners"], inf["tags"]
-    log(f"{len(cands)} candidates total", 1)
-    return list(cands.values())
+    log(f"{len(d.candidates())} candidates total", 1)
+    return d
 
 
-def filter_candidates(cands: list[dict], taste: dict, history: dict, cfg: dict) -> list[dict]:
-    header("3/5 filtering")
-    recent_cut = (date.today() - timedelta(days=cfg["history_days"])).isoformat()
+PER_ARTIST = 2  # songs per artist in one day's playlist (diversify)
+
+
+def usable(cands: list[dict]) -> int:
+    """How many of these songs can go in the playlist, given the per-artist limit."""
+    per = Counter(norm(c["artists"][0]) for c in cands)
+    return sum(min(PER_ARTIST, n) for n in per.values())
+
+
+def top_up(d: Discovery, taste: dict, history: dict, cfg: dict, left: list[dict]) -> list[dict]:
+    """Too few new songs after filtering: take deep cuts from more of today's artists."""
+    k = cfg["deep_cut_artists"]
+    for i in range(cfg["top_up_rounds"]):
+        if usable(left) >= cfg["size"] or not d.spare or d.lfm is None or SPOTIFY["limited"]:
+            break
+        batch, d.spare = d.spare[:k], d.spare[k:]
+        n = d.deep_cuts(batch)
+        left = filter_candidates(d.candidates(), taste, history, cfg, quiet=True)
+        log(f"top-up {i + 1}: {n} deep cuts from {len(batch)} more artists -> {len(left)} new songs", 1)
+    return left
+
+
+def filter_candidates(
+    cands: list[dict], taste: dict, history: dict, cfg: dict, quiet: bool = False
+) -> list[dict]:
+    if not quiet:
+        header("3/5 filtering")
+    recent_cut = (today() - timedelta(days=cfg["history_days"])).isoformat()
     recent = {u for u, d in history.get("recommended", {}).items() if d >= recent_cut}
     out, seen, why = [], set(), Counter()
     for c in cands:
@@ -484,9 +553,10 @@ def filter_candidates(cands: list[dict], taste: dict, history: dict, cfg: dict) 
         else:
             seen.add(key)
             out.append(c)
-    for reason, n in why.most_common():
-        log(f"dropped {n}: {reason}", 1)
-    log(f"{len(out)} candidates left", 1)
+    if not quiet:
+        for reason, n in why.most_common():
+            log(f"dropped {n}: {reason}", 1)
+        log(f"{len(out)} candidates left", 1)
     return out
 
 
@@ -506,7 +576,7 @@ def heuristic_score(c: dict, taste: dict, cfg: dict) -> float:
     return s
 
 
-def diversify(ranked: list[dict], size: int, cfg: dict, per_artist: int = 2) -> list[dict]:
+def diversify(ranked: list[dict], size: int, cfg: dict, per_artist: int = PER_ARTIST) -> list[dict]:
     """Keep ranking order but cap songs per artist, per genre playlist and mainstream picks.
     A second, looser pass tops the list up if the caps leave it short."""
     out, per_a, per_g, mainstream = [], Counter(), Counter(), 0
@@ -591,7 +661,7 @@ def build_prompt(
         lst = f"{c['listeners']:,}" if c["listeners"] else "?"
         if compact:
             rd = parse_date(c["release_date"])
-            age = f"{(date.today() - rd).days}d old" if rd else "?"
+            age = f"{(today() - rd).days}d old" if rd else "?"
             lst = (
                 f"{c['listeners'] // 1000}k" if (c["listeners"] or 0) >= 1000 else str(c["listeners"] or "?")
             )
@@ -612,7 +682,7 @@ def build_prompt(
             + (" | film song" if FILM.search(c["name"] or "") else "")
         )
     prompt = (
-        f"Today is {date.today().isoformat()}.\n\n"
+        f"Today is {today().isoformat()}.\n\n"
         f"Listener's taste clusters (their own playlists):\n{clusters}\n\n"
         f"Most-played artists lately: {top}\n"
         f"Playing now: {now_line}\n\n"
@@ -738,7 +808,7 @@ def record_feedback(sp, taste: dict, history: dict) -> None:
 def write_playlist(sp, taste: dict, picks: list[dict], cfg: dict, history: dict) -> str:
     header("5/5 writing playlist")
     name = cfg["playlist_name"]
-    desc = f"{cfg['playlist_description']} ⋆ updated {date.today().strftime('%d %b').lower()}"
+    desc = f"{cfg['playlist_description']} ⋆ updated {today().strftime('%d %b').lower()}"
     existing = next(
         (
             p
@@ -784,12 +854,22 @@ def main() -> int:
     )
     ap.add_argument("--dry-run", action="store_true", help="show picks, change nothing")
     ap.add_argument("--no-llm", action="store_true", help="heuristic ranking only")
+    ap.add_argument(
+        "--once-per-day",
+        action="store_true",
+        help="do nothing if today's playlist was already written (scheduled runs use this)",
+    )
     args = ap.parse_args()
 
     cfg = load_config()
     load_env()
     history_path = path("history")
     history = load_json(history_path, {})
+    if args.once_per_day and not args.dry_run:
+        last = ((history.get("runs") or [{}])[-1]).get("date")
+        if last == today().isoformat():
+            log(f"today's playlist was already written ({last}); nothing to do")
+            return 0
     cache = Cache(path("cache"))
     SPOTIFY["cache"] = cache
     lfm_key = os.environ.get("LASTFM_API_KEY")
@@ -803,9 +883,11 @@ def main() -> int:
         taste = read_taste(sp, history, cfg["playlist_name"])
         if not args.dry_run:
             record_feedback(sp, taste, history)
-        cands = gather_candidates(sp, lfm, taste, cfg)
+        found = gather_candidates(sp, lfm, taste, cfg)
         cache.save()
-        cands = filter_candidates(cands, taste, history, cfg)
+        cands = filter_candidates(found.candidates(), taste, history, cfg)
+        cands = top_up(found, taste, history, cfg, cands)
+        cache.save()
         if not cands:
             log("no candidates survived the filters; nothing to write")
             return finish("daily finds")
@@ -813,7 +895,7 @@ def main() -> int:
         print_picks(picks)
 
         save_json(
-            path("logs") / f"{date.today().isoformat()}.json",
+            path("logs") / f"{today().isoformat()}.json",
             {"now": taste["now"], "picks": picks, "candidates": len(cands)},
         )
         if args.dry_run:
@@ -829,14 +911,14 @@ def main() -> int:
             f"Top picks:\n{top}",
             click=S["endpoints"]["spotify_playlist"].format(id=pid),
         )
-        today = date.today().isoformat()
+        day = today().isoformat()
         rec = history.setdefault("recommended", {})
         for c in picks:
-            rec[c["uri"]] = today
-        cut = (date.today() - timedelta(days=cfg["recommended_days_kept"])).isoformat()
+            rec[c["uri"]] = day
+        cut = (today() - timedelta(days=cfg["recommended_days_kept"])).isoformat()
         history["recommended"] = {u: d for u, d in rec.items() if d >= cut}
         history.setdefault("runs", []).append(
-            {"date": today, "picks": {c["uri"]: c["artists"][0] for c in picks}}
+            {"date": day, "picks": {c["uri"]: c["artists"][0] for c in picks}}
         )
         history["runs"] = history["runs"][-max(1, cfg["runs_kept"]) :]
         save_json(history_path, history)
