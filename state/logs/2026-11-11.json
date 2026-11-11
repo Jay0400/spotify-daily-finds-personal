@@ -1,0 +1,1031 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:1GRJFarWkjmh8VTvdOR8bl",
+   "name": "Mero Maya",
+   "artists": [
+    "NAALAYAK"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": 17906,
+   "tags": [
+    "indian rock",
+    "rock",
+    "Hindi",
+    "alternative rock",
+    "india"
+   ],
+   "reason": "fresh 6d; indie rock vibe"
+  },
+  {
+   "uri": "spotify:track:7LjntjLognntHjSRC6B9rc",
+   "name": "Pehli Baarish",
+   "artists": [
+    "Akanksha Bhandari"
+   ],
+   "release_date": "2020-09-16",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 3.013978447462986,
+   "listeners": 9404,
+   "tags": [
+    "bollywood",
+    "Indian"
+   ],
+   "reason": "deep cut; indie ballad"
+  },
+  {
+   "uri": "spotify:track:5on36dq2B35S2RRGvNQCRo",
+   "name": "Gumsum",
+   "artists": [
+    "Akanksha Bhandari"
+   ],
+   "release_date": "2021-10-29",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 3.013978447462986,
+   "listeners": 9404,
+   "tags": [
+    "bollywood",
+    "Indian"
+   ],
+   "reason": "deep cut; mellow indie"
+  },
+  {
+   "uri": "spotify:track:4DLGeMIHcwjMaqiq5Ct6g4",
+   "name": "Tumi Koto Je Dure",
+   "artists": [
+    "Mita Chatterjee",
+    "Sudesh Bhosle"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 334,
+   "tags": [
+    "bangla",
+    "melody",
+    "Rabindra sangeet",
+    "bengali",
+    "adhunik bangla"
+   ],
+   "reason": "fresh 6d; Bengali melody"
+  },
+  {
+   "uri": "spotify:track:36DwegUM4ExV8aNhB6jW5e",
+   "name": "Tu hi hai",
+   "artists": [
+    "Twinkle Aggrwal"
+   ],
+   "release_date": "2025-01-10",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.4257166207282186,
+   "listeners": 2326,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "deep cut; soulful Indian"
+  },
+  {
+   "uri": "spotify:track:4KJUTpVHxRNGEf8UxSdnTz",
+   "name": "Ghum",
+   "artists": [
+    "Twinkle Aggrwal",
+    "Khwaab",
+    "Rahul Shah",
+    "Aaghaz"
+   ],
+   "release_date": "2024-09-27",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.4257166207282186,
+   "listeners": 2326,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "deep cut; experimental Indian"
+  },
+  {
+   "uri": "spotify:track:5pZZ63vOwFfQqJYKgexxxy",
+   "name": "Water Under That Bridge",
+   "artists": [
+    "Tami Hart",
+    "Ted Leo"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 711,
+   "tags": [
+    "riot grrrl",
+    "queercore",
+    "lesbian"
+   ],
+   "reason": "scene drop 1d; riot grrrl energy"
+  },
+  {
+   "uri": "spotify:track:46riCRLdkzp0eiArPu9j0n",
+   "name": "Hey Jagdamba Maiyya",
+   "artists": [
+    "Usha Mangeshkar"
+   ],
+   "release_date": "2026-11-04",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3926,
+   "tags": [
+    "female vocalists",
+    "Hindi",
+    "film",
+    "Indian",
+    "filmi"
+   ],
+   "reason": "fresh 7d; female vocal power"
+  },
+  {
+   "uri": "spotify:track:5pBpxtgkqk265Z8WLIOvJS",
+   "name": "Joy Joy Maa Durga",
+   "artists": [
+    "Usha Mangeshkar"
+   ],
+   "release_date": "2026-10-27",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3926,
+   "tags": [
+    "female vocalists",
+    "Hindi",
+    "film",
+    "Indian",
+    "filmi"
+   ],
+   "reason": "fresh 15d; devotional chant"
+  },
+  {
+   "uri": "spotify:track:49BRvmdtK5UypiqKWisLk6",
+   "name": "Are You Open",
+   "artists": [
+    "Dutch Mustard"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 3028,
+   "tags": [
+    "dream pop",
+    "shoegaze",
+    "indie pop"
+   ],
+   "reason": "scene drop 1d; dreamy shoegaze"
+  },
+  {
+   "uri": "spotify:track:4dcqs03ccLEQEfSgEas78u",
+   "name": "mister magnanimous",
+   "artists": [
+    "ira glass"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 4576,
+   "tags": [
+    "noise rock",
+    "art punk",
+    "punk",
+    "hardcore",
+    "indie rock"
+   ],
+   "reason": "scene drop 1d; noise rock edge"
+  },
+  {
+   "uri": "spotify:track:66s9aISvW3W2Pc4rtabwqV",
+   "name": "2 Step",
+   "artists": [
+    "Waleed Osman"
+   ],
+   "release_date": "2026-01-16",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 1.6644558589622696,
+   "listeners": 2361,
+   "tags": [],
+   "reason": "deep cut; rhythmic step"
+  },
+  {
+   "uri": "spotify:track:4mo05dwngmyEZoRfhWCSz2",
+   "name": "Write Off",
+   "artists": [
+    "Pretty Uglys"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 9224,
+   "tags": [],
+   "reason": "scene drop 5d; indie pop"
+  },
+  {
+   "uri": "spotify:track:42TZ8v1FCmjONt811taDFA",
+   "name": "Somebody Else",
+   "artists": [
+    "Brimheim"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 23691,
+   "tags": [
+    "indie rock",
+    "alternative",
+    "female vocalists",
+    "indie pop",
+    "Faroese"
+   ],
+   "reason": "scene drop 1d; indie rock anthem"
+  },
+  {
+   "uri": "spotify:track:1EGqQIQ2Ltn3ByJTUmbyBZ",
+   "name": "Rinse, Repeat",
+   "artists": [
+    "Blight Town"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 24540,
+   "tags": [
+    "post-hardcore",
+    "experimental",
+    "math rock",
+    "british",
+    "Swancore"
+   ],
+   "reason": "scene drop 5d; post‑hardcore intensity"
+  },
+  {
+   "uri": "spotify:track:2AozCrH4CntvTg2ZMuAtNv",
+   "name": "Until You Are in Tune",
+   "artists": [
+    "MEMORIALS"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 42880,
+   "tags": [
+    "melodic hardcore",
+    "hardcore",
+    "screamo",
+    "modern hardcore",
+    "hardcore punk"
+   ],
+   "reason": "scene drop 1d; melodic hardcore"
+  },
+  {
+   "uri": "spotify:track:7sRuWHzuVQYy8HYuGWJU3F",
+   "name": "Ears as an Organ of Touch",
+   "artists": [
+    "Sex Week"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 50366,
+   "tags": [
+    "indie rock",
+    "shoegaze",
+    "rock",
+    "indie",
+    "indie pop"
+   ],
+   "reason": "scene drop 1d; shoegaze textures"
+  },
+  {
+   "uri": "spotify:track:4TG9Ovn6pIb3v3VLhqLRqN",
+   "name": "ulrika_adjacent_132.exe",
+   "artists": [
+    "Ulrika Spacek"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 105778,
+   "tags": [
+    "Psychedelic Rock",
+    "indie rock",
+    "krautrock",
+    "rock",
+    "psychedelic"
+   ],
+   "reason": "scene drop 1d; psychedelic rock"
+  },
+  {
+   "uri": "spotify:track:4Cti8D5eFnO5WQ2DIev9ZI",
+   "name": "Let Down",
+   "artists": [
+    "Dead By Sunrise"
+   ],
+   "release_date": "2009-09-30",
+   "kind": "deep cut",
+   "source": "same scene as Linkin Park",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 1.9228391100238404,
+   "listeners": 306034,
+   "tags": [
+    "alternative rock",
+    "rock",
+    "Nu Metal",
+    "electronic rock",
+    "metal"
+   ],
+   "reason": "deep cut; Linkin‑style rock"
+  },
+  {
+   "uri": "spotify:track:6eK6eWG03zxQFW8P4OE4Cb",
+   "name": "Crawl Back In",
+   "artists": [
+    "Dead By Sunrise"
+   ],
+   "release_date": "2009-09-30",
+   "kind": "deep cut",
+   "source": "same scene as Linkin Park",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 1.9228391100238404,
+   "listeners": 306034,
+   "tags": [
+    "alternative rock",
+    "rock",
+    "Nu Metal",
+    "electronic rock",
+    "metal"
+   ],
+   "reason": "deep cut; nu‑metal vibe"
+  },
+  {
+   "uri": "spotify:track:6sdFD2tvkP5Pd93y33qaQg",
+   "name": "Lailakame",
+   "artists": [
+    "Haricharan",
+    "Rahul Raj",
+    "B.K. Harinarayanan"
+   ],
+   "release_date": "2017-12-06",
+   "kind": "deep cut",
+   "source": "same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 1.124760547669801,
+   "listeners": 30943,
+   "tags": [
+    "carnatic",
+    "Indian",
+    "india",
+    "bollywood",
+    "tamil"
+   ],
+   "reason": "deep cut; Carnatic crossover"
+  },
+  {
+   "uri": "spotify:track:2ALEhWrcpAdOC7YYJBQIre",
+   "name": "DameLove (feat. Cuco)",
+   "artists": [
+    "Girl Ultra",
+    "Cuco"
+   ],
+   "release_date": "2019-11-22",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.8482927830372747,
+   "listeners": 140060,
+   "tags": [
+    "rnb",
+    "alternative rnb",
+    "mexico",
+    "female vocalists",
+    "mexican"
+   ],
+   "reason": "deep cut; alternative R&B"
+  },
+  {
+   "uri": "spotify:track:3toKX6oQaoHqy9o193sAiA",
+   "name": "Punk",
+   "artists": [
+    "Girl Ultra",
+    "Little Jesus"
+   ],
+   "release_date": "2022-04-29",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.8482927830372747,
+   "listeners": 140060,
+   "tags": [
+    "rnb",
+    "alternative rnb",
+    "mexico",
+    "female vocalists",
+    "mexican"
+   ],
+   "reason": "deep cut; alternative R&B punk"
+  },
+  {
+   "uri": "spotify:track:7GXbdVwzCKUbM3WjHpFbte",
+   "name": "Shree Hanuman Chalisa (From \"Ramayana\")",
+   "artists": [
+    "A.R. Rahman",
+    "Shankar Mahadevan",
+    "Diljit Dosanjh",
+    "Sukhwinder Singh",
+    "Mohit Chauhan",
+    "Kailash Kher"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": 706634,
+   "tags": [
+    "Soundtrack",
+    "Indian",
+    "bollywood",
+    "Hindi",
+    "A R Rahman"
+   ],
+   "reason": "fresh 6d; mainstream film song"
+  },
+  {
+   "uri": "spotify:track:7G25C7sZz4G2ZVeSyQXPoQ",
+   "name": "Manam Pole (From \"Ramayana\")",
+   "artists": [
+    "A.R. Rahman",
+    "Amritha Suressh",
+    "Vinayak Sasikumar"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": 706634,
+   "tags": [
+    "Soundtrack",
+    "Indian",
+    "bollywood",
+    "Hindi",
+    "A R Rahman"
+   ],
+   "reason": "fresh 13d; mainstream film song"
+  },
+  {
+   "uri": "spotify:track:4lzz3Jvh0B78GsIxd9sSP5",
+   "name": "Ghalib",
+   "artists": [
+    "Waleed Osman"
+   ],
+   "release_date": "2026-03-27",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 1.6644558589622696,
+   "listeners": 2361,
+   "tags": [],
+   "reason": "deep cut; poetic ghazal"
+  },
+  {
+   "uri": "spotify:track:1gM4V8wXJwIlpimKVn7P8s",
+   "name": "Janina Kothai",
+   "artists": [
+    "Sudesh Bhosle",
+    "Mita Chatterjee"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 9099,
+   "tags": [
+    "Hindi",
+    "world",
+    "india",
+    "Indian",
+    "bollywood"
+   ],
+   "reason": "fresh 6d; Hindi world fusion"
+  },
+  {
+   "uri": "spotify:track:2dqkD7taKiXoQdevMxU1gg",
+   "name": "Muhayer Jomeche",
+   "artists": [
+    "Sudesh Bhosle",
+    "Mita Chatterjee"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 9099,
+   "tags": [
+    "Hindi",
+    "world",
+    "india",
+    "Indian",
+    "bollywood"
+   ],
+   "reason": "fresh 6d; Hindi world fusion"
+  },
+  {
+   "uri": "spotify:track:3NPKasg2wREc6lgg5GHimZ",
+   "name": "Tere Saaye",
+   "artists": [
+    "Kushagra Agrawal",
+    "Mahesh Chandak"
+   ],
+   "release_date": "2023-07-14",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 147,
+   "tags": [
+    "Indian",
+    "indie",
+    "Hindi",
+    "acoustic",
+    "Soundtrack"
+   ],
+   "reason": "deep cut; indie folk"
+  },
+  {
+   "uri": "spotify:track:1oVB7aEvs7TWpQ0E2NHPtG",
+   "name": "Dastakein",
+   "artists": [
+    "Kushagra Agrawal",
+    "Mahesh Chandak"
+   ],
+   "release_date": "2024-10-11",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 147,
+   "tags": [
+    "Indian",
+    "indie",
+    "Hindi",
+    "acoustic",
+    "Soundtrack"
+   ],
+   "reason": "deep cut; indie folk"
+  },
+  {
+   "uri": "spotify:track:76PM9QOFHrA6ed6gggEV02",
+   "name": "Risen",
+   "artists": [
+    "Raj Kapoor"
+   ],
+   "release_date": "2017-10-08",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.4083922141680845,
+   "listeners": 1822,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "Indian",
+    "soul",
+    "Mukesh"
+   ],
+   "reason": "deep cut; classic Bollywood"
+  },
+  {
+   "uri": "spotify:track:2LFIJMKrkfMJ8uUsGgas6W",
+   "name": "Aahatein (Unplugged)",
+   "artists": [
+    "Samyak Prasana"
+   ],
+   "release_date": "2022-08-14",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 1.2968060577476355,
+   "listeners": 7297,
+   "tags": [],
+   "reason": "deep cut; acoustic vibe"
+  },
+  {
+   "uri": "spotify:track:15WruziiMBbDObB8K0bnWp",
+   "name": "Kya Batayein",
+   "artists": [
+    "Samyak Prasana",
+    "Abhijeet Srivastava"
+   ],
+   "release_date": "2025-04-16",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 1.2968060577476355,
+   "listeners": 7297,
+   "tags": [],
+   "reason": "deep cut; collaborative indie"
+  },
+  {
+   "uri": "spotify:track:3yWAaBy0rR6eCZvZSHGj2K",
+   "name": "Twist - Version",
+   "artists": [
+    "Vanishing Twin"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 158251,
+   "tags": [
+    "psychedelic",
+    "psychedelic pop",
+    "art pop",
+    "experimental",
+    "Neo-Psychedelia"
+   ],
+   "reason": "scene drop 1d; psychedelic pop"
+  },
+  {
+   "uri": "spotify:track:32hSNiuzwzULBFaqyV8ObS",
+   "name": "Pass Christian",
+   "artists": [
+    "Kristin Hersh"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 158552,
+   "tags": [
+    "female vocalists",
+    "singer-songwriter",
+    "indie",
+    "alternative",
+    "4ad"
+   ],
+   "reason": "scene drop 1d; singer‑songwriter depth"
+  },
+  {
+   "uri": "spotify:track:3QhbsDZitnSPoJLJHwDRYb",
+   "name": "Freeze Frame",
+   "artists": [
+    "Lanterns on the Lake"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 214979,
+   "tags": [
+    "dream pop",
+    "indie",
+    "british",
+    "female vocalists",
+    "post-rock"
+   ],
+   "reason": "scene drop 1d; dream pop"
+  },
+  {
+   "uri": "spotify:track:30Uu3CWjWfudnTGTIrw93V",
+   "name": "4runner",
+   "artists": [
+    "Brenn!"
+   ],
+   "release_date": "2024-02-09",
+   "kind": "deep cut",
+   "source": "same scene as sombr",
+   "cluster": null,
+   "sim": 1.842816634026931,
+   "listeners": 289224,
+   "tags": [
+    "singer-songwriter",
+    "folk",
+    "indie",
+    "alternative",
+    "indie folk"
+   ],
+   "reason": "deep cut; folk storytelling"
+  },
+  {
+   "uri": "spotify:track:3pr1kknjt4upS2sDgwxAvn",
+   "name": "Days On End",
+   "artists": [
+    "Brenn!"
+   ],
+   "release_date": "2025-05-23",
+   "kind": "deep cut",
+   "source": "same scene as sombr",
+   "cluster": null,
+   "sim": 1.842816634026931,
+   "listeners": 289224,
+   "tags": [
+    "singer-songwriter",
+    "folk",
+    "indie",
+    "alternative",
+    "indie folk"
+   ],
+   "reason": "deep cut; folk introspection"
+  },
+  {
+   "uri": "spotify:track:0w2oeFlzYXNDlcHwxGT8iH",
+   "name": "Natural Disasters",
+   "artists": [
+    "Palehound"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 241746,
+   "tags": [
+    "indie rock",
+    "female vocalists",
+    "indie",
+    "USA",
+    "indie pop"
+   ],
+   "reason": "scene drop 1d; indie rock female lead"
+  },
+  {
+   "uri": "spotify:track:3tluYXdw0zK3VAaXXH1jwD",
+   "name": "FENIAN - Kelly Lee Owens Remix",
+   "artists": [
+    "KNEECAP",
+    "Kelly Lee Owens"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 286860,
+   "tags": [
+    "irish",
+    "Hip-Hop",
+    "rap",
+    "hip hop",
+    "ireland"
+   ],
+   "reason": "scene drop 1d; remix fusion"
+  },
+  {
+   "uri": "spotify:track:21GMGZQQ0MhG5mTe7cvs2Y",
+   "name": "Winner",
+   "artists": [
+    "Sorry"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 319450,
+   "tags": [
+    "indie rock",
+    "post-punk",
+    "Crank wave",
+    "indie pop",
+    "Grunge"
+   ],
+   "reason": "scene drop 1d; post‑punk drive"
+  },
+  {
+   "uri": "spotify:track:32nxFBF6jGwduAUAIbLfG8",
+   "name": "Ishq Humen Barbad",
+   "artists": [
+    "Suraiya"
+   ],
+   "release_date": "1949-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3174,
+   "tags": [
+    "female vocalists",
+    "Hindi",
+    "Indian",
+    "All",
+    "filmi"
+   ],
+   "reason": "deep cut; vintage Hindi vocals"
+  },
+  {
+   "uri": "spotify:track:4HYoV8vw96Hl5hjrdTL0ha",
+   "name": "Tu Mera Chand",
+   "artists": [
+    "Suraiya",
+    "Shyam"
+   ],
+   "release_date": "1949-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3174,
+   "tags": [
+    "female vocalists",
+    "Hindi",
+    "Indian",
+    "All",
+    "filmi"
+   ],
+   "reason": "deep cut; vintage Hindi duet"
+  },
+  {
+   "uri": "spotify:track:6XHGdm4kC51tydnWaUqtZi",
+   "name": "Kaun Disha Mein Leke Chala",
+   "artists": [
+    "Jaspal Singh",
+    "Hemlata"
+   ],
+   "release_date": "1982-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3767,
+   "tags": [
+    "Soundtrack",
+    "Hindi",
+    "film",
+    "Indian",
+    "filmi"
+   ],
+   "reason": "deep cut; classic soundtrack"
+  },
+  {
+   "uri": "spotify:track:2rAEmhqmE7A6FHdRk9UbMQ",
+   "name": "Jogi Ji Dheere Dheere",
+   "artists": [
+    "Jaspal Singh",
+    "Hemlata",
+    "Chandrani Mukherjee",
+    "Sushil Kumar"
+   ],
+   "release_date": "1982-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3767,
+   "tags": [
+    "Soundtrack",
+    "Hindi",
+    "film",
+    "Indian",
+    "filmi"
+   ],
+   "reason": "deep cut; classic soundtrack"
+  },
+  {
+   "uri": "spotify:track:5Qf2ioU3a8Y0FkYwDFRCa1",
+   "name": "Force One - Nathan Fake Remix",
+   "artists": [
+    "Paradigm Shift",
+    "Nathan Fake"
+   ],
+   "release_date": "2023-11-24",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4329,
+   "tags": [
+    "Progressive rock",
+    "Progressive metal",
+    "Hindi",
+    "jazz",
+    "ethnic"
+   ],
+   "reason": "deep cut; progressive remix"
+  },
+  {
+   "uri": "spotify:track:6XC7LqN6DoLpGNerPyCZHj",
+   "name": "Khwabon Mein Teri",
+   "artists": [
+    "Paradigm Shift"
+   ],
+   "release_date": "2012-04-23",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4329,
+   "tags": [
+    "Progressive rock",
+    "Progressive metal",
+    "Hindi",
+    "jazz",
+    "ethnic"
+   ],
+   "reason": "deep cut; progressive original"
+  },
+  {
+   "uri": "spotify:track:3TcVkpO0Mj7lEow4bvmwDo",
+   "name": "2step Bhangra (feat. so D & Kashif)",
+   "artists": [
+    "The Bilz",
+    "So D",
+    "Kashif"
+   ],
+   "release_date": "2003-11-24",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4355,
+   "tags": [
+    "desi",
+    "Punjabi",
+    "Indian",
+    "Hindi",
+    "urban asian"
+   ],
+   "reason": "deep cut; bhangra fusion"
+  },
+  {
+   "uri": "spotify:track:4M36kNFgfTRfssVd7EsAmA",
+   "name": "Mujh Mein Tu",
+   "artists": [
+    "Keerthi Sagathia"
+   ],
+   "release_date": "2013-01-10",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7699,
+   "tags": [
+    "Hindi"
+   ],
+   "reason": "deep cut; Hindi ballad"
+  },
+  {
+   "uri": "spotify:track:4blcmVDJLkFfPpWjthvLZH",
+   "name": "Satyamev Jayate",
+   "artists": [
+    "Keerthi Sagathia",
+    "Ram Sampath"
+   ],
+   "release_date": "2012-04-18",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7699,
+   "tags": [
+    "Hindi"
+   ],
+   "reason": "deep cut; Hindi anthem"
+  }
+ ],
+ "candidates": 58
+}
