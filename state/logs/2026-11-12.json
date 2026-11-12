@@ -1,0 +1,1042 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:7BqXXWvBBfQHuWah8wwY73",
+   "name": "Onappoothalir",
+   "artists": [
+    "Anjana",
+    "Nikhil Thampy"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": 395,
+   "tags": [],
+   "reason": "fresh indie track; catchy guitar loops"
+  },
+  {
+   "uri": "spotify:track:1jyMEVPKbk4m9JVILgCFZz",
+   "name": "Lo Chali Woh",
+   "artists": [
+    "Akull"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 1.2551198720499859,
+   "listeners": 12645,
+   "tags": [
+    "film music",
+    "pop",
+    "india"
+   ],
+   "reason": "new indie song; melodic vocals"
+  },
+  {
+   "uri": "spotify:track:2aW2POD3c0e4kjI2t8Kt1a",
+   "name": "Kiya Kiya (House Remix) Flipsyd",
+   "artists": [
+    "Anand Raj Anand",
+    "Shweta Pandit",
+    "Flipsyd"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.4489918834899171,
+   "listeners": 34267,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "Soundtrack",
+    "easy listening",
+    "Indian"
+   ],
+   "reason": "fresh indie pop; upbeat chorus"
+  },
+  {
+   "uri": "spotify:track:2rpTgVM2HEvjBZx5sgNDTc",
+   "name": "Hoth Rasiley (DJ Gaurav Chawla X Rimz Music Dance Mix)",
+   "artists": [
+    "Anand Raj Anand",
+    "Shankar Mahadevan",
+    "Shreya Ghoshal",
+    "DJ Gaurav Chawla",
+    "Rimz Music"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.4489918834899171,
+   "listeners": 34267,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "Soundtrack",
+    "easy listening",
+    "Indian"
+   ],
+   "reason": "fresh indie blend; vibrant instrumentation"
+  },
+  {
+   "uri": "spotify:track:1mBn67LVdwiuBDBAfAuJ9d",
+   "name": "Kaise Ho Tum",
+   "artists": [
+    "Agnee",
+    "Mohan Kannan",
+    "Koco"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "fresh",
+   "source": "new release; same scene as NAALAYAK",
+   "cluster": "indie dudududududu",
+   "sim": 0.9678728597999255,
+   "listeners": 12877,
+   "tags": [
+    "indian rock",
+    "jazz-rock",
+    "Desi Rock",
+    "rock",
+    "carnatic"
+   ],
+   "reason": "fresh indie rock; jazzy riffs"
+  },
+  {
+   "uri": "spotify:track:7riDPPn8QAtgk2pMfY58Cn",
+   "name": "Mohobbat",
+   "artists": [
+    "Shivam-Anuj",
+    "Shivam Sengupta",
+    "Anuj Danait",
+    "Aashee Dhiman"
+   ],
+   "release_date": "2024-11-22",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 1.363001465623247,
+   "listeners": 1482,
+   "tags": [],
+   "reason": "deep cut; mellow acoustic vibe"
+  },
+  {
+   "uri": "spotify:track:2rGZSISyI3vW1hXBJNCCrK",
+   "name": "Gulaabiyaan",
+   "artists": [
+    "Shivam-Anuj",
+    "Shivam Sengupta",
+    "Anuj Danait",
+    "Aasa Singh"
+   ],
+   "release_date": "2024-11-22",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 1.363001465623247,
+   "listeners": 1482,
+   "tags": [],
+   "reason": "deep cut; soothing melody"
+  },
+  {
+   "uri": "spotify:track:01JcMZVoGUIWpCacWTiJzb",
+   "name": "Jaadugari",
+   "artists": [
+    "maahi",
+    "Shayra Apoorva"
+   ],
+   "release_date": "2024-05-22",
+   "kind": "deep cut",
+   "source": "same scene as Samad Khan",
+   "cluster": "indie dudududududu",
+   "sim": 1.6936114604461168,
+   "listeners": 5831,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "deep cut; heartfelt indie lyrics"
+  },
+  {
+   "uri": "spotify:track:7pnMiXbLmHR23DlXmC9o1L",
+   "name": "JOY (Shit You Make Me Feel) - Source",
+   "artists": [
+    "Joy Anonymous"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.7204872285739246,
+   "listeners": 111346,
+   "tags": [
+    "House",
+    "electronic",
+    "UK Garage",
+    "techno",
+    "british"
+   ],
+   "reason": "electronic house; fresh 13d release"
+  },
+  {
+   "uri": "spotify:track:0RmhXzlu2OUQcjXeLI86Sk",
+   "name": "I DON'T DANCE",
+   "artists": [
+    "Angrybaby"
+   ],
+   "release_date": "2026-10-23",
+   "kind": "fresh",
+   "source": "new release; same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.142228560712834,
+   "listeners": 156242,
+   "tags": [
+    "House",
+    "electronic",
+    "san francisco",
+    "USA",
+    "stutter house"
+   ],
+   "reason": "electronic house; energetic fresh track"
+  },
+  {
+   "uri": "spotify:track:6Z3cE0ZK0tmj7131PFIOeZ",
+   "name": "Yosemite",
+   "artists": [
+    "KETTAMA",
+    "Interplanetary Criminal"
+   ],
+   "release_date": "2025-10-03",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.286161779983713,
+   "listeners": 293450,
+   "tags": [
+    "House",
+    "electronic",
+    "techno",
+    "detroit techno",
+    "deep house"
+   ],
+   "reason": "electronic house; deep cut groove"
+  },
+  {
+   "uri": "spotify:track:5fEg39wxUxNG9Ig5cFpWlc",
+   "name": "It Gets Better - Forever Mix",
+   "artists": [
+    "KETTAMA"
+   ],
+   "release_date": "2025-10-03",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.286161779983713,
+   "listeners": 293450,
+   "tags": [
+    "House",
+    "electronic",
+    "techno",
+    "detroit techno",
+    "deep house"
+   ],
+   "reason": "electronic house; remix with fresh energy"
+  },
+  {
+   "uri": "spotify:track:2kqKsdnfgTraa9v4adnadN",
+   "name": "PUT IT DOWN",
+   "artists": [
+    "Angrybaby"
+   ],
+   "release_date": "2025-03-28",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.142228560712834,
+   "listeners": 156242,
+   "tags": [
+    "House",
+    "electronic",
+    "san francisco",
+    "USA",
+    "stutter house"
+   ],
+   "reason": "electronic house; classic deep cut"
+  },
+  {
+   "uri": "spotify:track:6s0XiiD5NE5MetCoOVY0yM",
+   "name": "Only Human - MPH Remix",
+   "artists": [
+    "KH",
+    "Four Tet",
+    "Nelly Furtado",
+    "MPH"
+   ],
+   "release_date": "2026-01-23",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9249996240861762,
+   "listeners": 118174,
+   "tags": [
+    "UK Garage",
+    "future garage",
+    "experimental",
+    "electronic",
+    "british"
+   ],
+   "reason": "future garage; smooth remix"
+  },
+  {
+   "uri": "spotify:track:0y6CoVW1ZSBqRmPbyfhFQs",
+   "name": "Looking at Your Pager",
+   "artists": [
+    "KH"
+   ],
+   "release_date": "2022-05-20",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9249996240861762,
+   "listeners": 118174,
+   "tags": [
+    "UK Garage",
+    "future garage",
+    "experimental",
+    "electronic",
+    "british"
+   ],
+   "reason": "future garage; crisp production"
+  },
+  {
+   "uri": "spotify:track:0UOSRkaaoRFgKJCvi0QQan",
+   "name": "Ek Din Pyaar - Tadipaar",
+   "artists": [
+    "MC STAN"
+   ],
+   "release_date": "2020-10-14",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.0521715093892503,
+   "listeners": 22926,
+   "tags": [
+    "Desi Hip-Hop",
+    "Hip-Hop",
+    "Rapper",
+    "Indian",
+    "Desi Hip Hop"
+   ],
+   "reason": "desi hip hop; raw lyrical flow"
+  },
+  {
+   "uri": "spotify:track:3k9PtGmPNnQtt32TKWm6f3",
+   "name": "Basti Ka Hasti",
+   "artists": [
+    "MC STAN"
+   ],
+   "release_date": "2022-02-18",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.0521715093892503,
+   "listeners": 22926,
+   "tags": [
+    "Desi Hip-Hop",
+    "Hip-Hop",
+    "Rapper",
+    "Indian",
+    "Desi Hip Hop"
+   ],
+   "reason": "desi hip hop; gritty storytelling"
+  },
+  {
+   "uri": "spotify:track:4nKc9yiwXWlEByq1oMfHU6",
+   "name": "Dooriyan (feat. Kaprila)",
+   "artists": [
+    "Dino James",
+    "Kaprila"
+   ],
+   "release_date": "2020-01-13",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7387671798685025,
+   "listeners": 14805,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "india"
+   ],
+   "reason": "desi hip hop; reflective verses"
+  },
+  {
+   "uri": "spotify:track:39m83gjG1lNr7Un0dJndFw",
+   "name": "Wishlist (feat. Kaprila)",
+   "artists": [
+    "Dino James",
+    "Kaprila"
+   ],
+   "release_date": "2020-03-20",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7387671798685025,
+   "listeners": 14805,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "india"
+   ],
+   "reason": "desi hip hop; catchy hook"
+  },
+  {
+   "uri": "spotify:track:5Lv5L45PQmp5CTjs5PlQ6e",
+   "name": "Silk & Cologne (EI8HT & Offset) - Spider-Verse Remix",
+   "artists": [
+    "EI8HT",
+    "Offset"
+   ],
+   "release_date": "2023-06-02",
+   "kind": "deep cut",
+   "source": "same scene as Metro Boomin",
+   "cluster": "✦ hip hop",
+   "sim": 1.3026515668658636,
+   "listeners": 238445,
+   "tags": [
+    "House",
+    "rap",
+    "experimental",
+    "electronic",
+    "electro"
+   ],
+   "reason": "hip hop; hard‑hitting collaboration"
+  },
+  {
+   "uri": "spotify:track:4XAwQIjD9acsw9VWPcd7dt",
+   "name": "De Jagare Lagei To Dori",
+   "artists": [
+    "Amit Kumar"
+   ],
+   "release_date": "2026-10-28",
+   "kind": "fresh",
+   "source": "new release; same scene as Sachin-Jigar",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.4489918834899171,
+   "listeners": 30871,
+   "tags": [
+    "bollywood",
+    "india",
+    "Hindi",
+    "Soundtrack",
+    "film"
+   ],
+   "reason": "hindi pop; fresh melodic tune"
+  },
+  {
+   "uri": "spotify:track:6ulrkngFSiLWaq3QKDKkWC",
+   "name": "Dihatu Balkawa Ye Mai",
+   "artists": [
+    "Amit Kumar"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as Sachin-Jigar",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.4489918834899171,
+   "listeners": 30871,
+   "tags": [
+    "bollywood",
+    "india",
+    "Hindi",
+    "Soundtrack",
+    "film"
+   ],
+   "reason": "hindi pop; vibrant fresh release"
+  },
+  {
+   "uri": "spotify:track:20dLgt3WQuNIVvHvUmnar8",
+   "name": "Kaathalae Kaathalae - Version 1",
+   "artists": [
+    "Govind Vasantha",
+    "Chinmayi"
+   ],
+   "release_date": "2018-08-17",
+   "kind": "deep cut",
+   "source": "same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9604021256046094,
+   "listeners": 24702,
+   "tags": [
+    "composer",
+    "Indian",
+    "india",
+    "Malayalam",
+    "tamil"
+   ],
+   "reason": "hindi soundtrack; emotive composition"
+  },
+  {
+   "uri": "spotify:track:4bO0v3NUpBj2Qqy0wUjdZ6",
+   "name": "La La La Remix (From \"Baazaar\")",
+   "artists": [
+    "Neha Kakkar",
+    "Bilal Saeed",
+    "Shabbir Ahmed",
+    "DJ Rink"
+   ],
+   "release_date": "2026-11-07",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.4489918834899171,
+   "listeners": 102557,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Indian",
+    "india",
+    "World Music"
+   ],
+   "reason": "mainstream bollywood; popular fresh remix"
+  },
+  {
+   "uri": "spotify:track:0W5WhPWFpDWo90cP8PlXgy",
+   "name": "Janumada Jodi (From \"Ramayana\")",
+   "artists": [
+    "A.R. Rahman",
+    "Pooja Vaidyanath",
+    "Karthik Saragur"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 1.4489918834899171,
+   "listeners": 706634,
+   "tags": [
+    "Soundtrack",
+    "Indian",
+    "bollywood",
+    "Hindi",
+    "A R Rahman"
+   ],
+   "reason": "mainstream soundtrack; fresh epic theme"
+  },
+  {
+   "uri": "spotify:track:620X69RT0OGkxl90e6OSI0",
+   "name": "Jatha Goode (From \"Ramayana\")",
+   "artists": [
+    "A.R. Rahman",
+    "Sireesha Bhagavatula",
+    "Rakendu Mouli"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 1.4489918834899171,
+   "listeners": 706634,
+   "tags": [
+    "Soundtrack",
+    "Indian",
+    "bollywood",
+    "Hindi",
+    "A R Rahman"
+   ],
+   "reason": "mainstream soundtrack; fresh dramatic piece"
+  },
+  {
+   "uri": "spotify:track:62qBRh2Ua8nT63tCdFxUFv",
+   "name": "PP2",
+   "artists": [
+    "Jeanne River"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 92,
+   "tags": [],
+   "reason": "scene drop; intriguing new artist"
+  },
+  {
+   "uri": "spotify:track:6JJCf4oOhzuaZ8MPe5nsgT",
+   "name": "The Hollow Age - Wendy Eisenberg & David Grubbs Version",
+   "artists": [
+    "Pegg",
+    "Wendy Eisenberg",
+    "David Grubbs"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 1158,
+   "tags": [
+    "art pop",
+    "indie",
+    "indie rock",
+    "indie pop",
+    "art rock"
+   ],
+   "reason": "scene drop; art pop experiment"
+  },
+  {
+   "uri": "spotify:track:4vYGvc05fwmHFM9OrQC99w",
+   "name": "My hands smell like chemistry",
+   "artists": [
+    "Charlie Osborne"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 4710,
+   "tags": [
+    "ambient",
+    "experimental"
+   ],
+   "reason": "ambient experimental; fresh daily release"
+  },
+  {
+   "uri": "spotify:track:7pzhojXeLNfLAEHhDs50iX",
+   "name": "JML",
+   "artists": [
+    "Discus"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 4805,
+   "tags": [
+    "Progressive rock",
+    "Avant-Garde",
+    "indonesian",
+    "rock",
+    "Fusion"
+   ],
+   "reason": "progressive rock; avant‑garde scene drop"
+  },
+  {
+   "uri": "spotify:track:2slVIry8nEjYtzGretJwrG",
+   "name": "qonaqta",
+   "artists": [
+    "dudeontheguitar"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 8095,
+   "tags": [
+    "Kazakhstan",
+    "rap",
+    "indie pop",
+    "alternative",
+    "alt folk"
+   ],
+   "reason": "kazakhstan rap; brand‑new track"
+  },
+  {
+   "uri": "spotify:track:1W2U8xQUlHmQlzG3GvcPdP",
+   "name": "Slow Punctured Air",
+   "artists": [
+    "ladylike"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 14482,
+   "tags": [
+    "indie rock",
+    "power pop",
+    "indie pop",
+    "shoegaze",
+    "arizona"
+   ],
+   "reason": "indie rock power pop; fresh release"
+  },
+  {
+   "uri": "spotify:track:4enhiMk65c2Ea7GFUSCvwv",
+   "name": "It's a Fever",
+   "artists": [
+    "The Sophs"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 15702,
+   "tags": [
+    "rock",
+    "pop",
+    "american",
+    "indie rock",
+    "los angeles"
+   ],
+   "reason": "rock pop; fresh energetic song"
+  },
+  {
+   "uri": "spotify:track:64XKAom5VQJXiFyab14Htw",
+   "name": "Fly 1111",
+   "artists": [
+    "Emma Ogier"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 27441,
+   "tags": [
+    "americana",
+    "folk",
+    "USA"
+   ],
+   "reason": "americana folk; fresh melodic tune"
+  },
+  {
+   "uri": "spotify:track:3dVJzKritJbZArbz4uOLEa",
+   "name": "Swingin' Party",
+   "artists": [
+    "Dean Johnson"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 33518,
+   "tags": [
+    "USA",
+    "country",
+    "saw live"
+   ],
+   "reason": "country swing; fresh lively track"
+  },
+  {
+   "uri": "spotify:track:6DU4Q04DOUkX5vd2ybFALy",
+   "name": "Jee Karda (From \"Singh Is Kinng\")",
+   "artists": [
+    "Pritam",
+    "Labh Janjua",
+    "Suzie Q",
+    "Mayur Puri"
+   ],
+   "release_date": "2026-11-07",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.4489918834899171,
+   "listeners": 326544,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "All",
+    "Indian",
+    "Soundtrack"
+   ],
+   "reason": "mainstream bollywood; chart‑topping fresh track"
+  },
+  {
+   "uri": "spotify:track:6EcAtbP1KA8HYlg0wK1dNy",
+   "name": "Honesty",
+   "artists": [
+    "Reble"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 7524,
+   "tags": [
+    "india",
+    "Hip-Hop",
+    "Desi Hip-Hop"
+   ],
+   "reason": "indian hip‑hop; fresh scene drop"
+  },
+  {
+   "uri": "spotify:track:5ik5k2MhmocJZef5oXpKO1",
+   "name": "Rocks",
+   "artists": [
+    "Naima Bock"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 55530,
+   "tags": [
+    "folk",
+    "indie folk",
+    "female vocalists",
+    "indie pop",
+    "singer-songwriter"
+   ],
+   "reason": "folk indie; fresh uplifting song"
+  },
+  {
+   "uri": "spotify:track:2K5smrOxO4WyZI1c8t5Edp",
+   "name": "clouds",
+   "artists": [
+    "JFDR"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 59223,
+   "tags": [
+    "folk",
+    "icelandic",
+    "experimental",
+    "electronic",
+    "iceland"
+   ],
+   "reason": "folk icelandic; fresh atmospheric track"
+  },
+  {
+   "uri": "spotify:track:1mwvLCZWhXfpgmBDuKJ2CQ",
+   "name": "Irish Goodbye",
+   "artists": [
+    "Bernard Butler"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 81342,
+   "tags": [
+    "britpop",
+    "singer-songwriter",
+    "indie",
+    "british",
+    "90s"
+   ],
+   "reason": "britpop singer‑songwriter; fresh release"
+  },
+  {
+   "uri": "spotify:track:3Gc9pv0qFEZ7HSFPzfsxJe",
+   "name": "id treat u better",
+   "artists": [
+    "Junior Mesa"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 114559,
+   "tags": [
+    "funk",
+    "soul",
+    "psychedelic",
+    "folk",
+    "singer-songwriter"
+   ],
+   "reason": "funk soul; fresh groovy tune"
+  },
+  {
+   "uri": "spotify:track:37GUzBOW6gbF68KIAFnjh6",
+   "name": "Forever",
+   "artists": [
+    "Quiet Light"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 119354,
+   "tags": [
+    "electronic",
+    "folk",
+    "indie folk",
+    "experimental",
+    "dream pop"
+   ],
+   "reason": "electronic folk; fresh blend"
+  },
+  {
+   "uri": "spotify:track:37VSm7OkJYKnGszEqUQm6d",
+   "name": "Great Destroyer",
+   "artists": [
+    "Racing Mount Pleasant"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 195674,
+   "tags": [
+    "chamber pop",
+    "post-rock",
+    "art rock",
+    "indie rock",
+    "chamber folk"
+   ],
+   "reason": "chamber pop post‑rock; fresh expansive piece"
+  },
+  {
+   "uri": "spotify:track:0bSFRKbr6mzWv35E6SXZMy",
+   "name": "big freak",
+   "artists": [
+    "Middle Kids"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 227296,
+   "tags": [
+    "australian",
+    "indie rock",
+    "indie",
+    "rock",
+    "female vocalists"
+   ],
+   "reason": "australian indie rock; fresh catchy track"
+  },
+  {
+   "uri": "spotify:track:7lCfGRfWs41QrLpEBDimCc",
+   "name": "Want to Want to",
+   "artists": [
+    "Runnner"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 245866,
+   "tags": [
+    "folk",
+    "indie folk",
+    "indie rock",
+    "indie",
+    "USA"
+   ],
+   "reason": "folk indie; fresh heartfelt song"
+  },
+  {
+   "uri": "spotify:track:75OSVIdR2KPpEmViMt8MX2",
+   "name": "Pal Pal (with Talwiinder)",
+   "artists": [
+    "Afusic",
+    "Talwiinder",
+    "AliSoomroMusic"
+   ],
+   "release_date": "2025-04-10",
+   "kind": "deep cut",
+   "source": "same scene as Navjot Ahuja",
+   "cluster": "indie dudududududu",
+   "sim": 1.3053750930512247,
+   "listeners": 41366,
+   "tags": [],
+   "reason": "deep cut; indie acoustic vibe"
+  },
+  {
+   "uri": "spotify:track:3gOlVEwSmsrqKt590wbWt3",
+   "name": "Laal Bindi",
+   "artists": [
+    "Akull"
+   ],
+   "release_date": "2018-04-20",
+   "kind": "deep cut",
+   "source": "same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 1.2551198720499859,
+   "listeners": 12645,
+   "tags": [
+    "film music",
+    "pop",
+    "india"
+   ],
+   "reason": "deep cut; nostalgic indie pop"
+  },
+  {
+   "uri": "spotify:track:3vLFA2nTU6usnRbYrmVo6f",
+   "name": "Itna Na Mujhse Tu Pyar Badha",
+   "artists": [
+    "Talat Mahmood",
+    "Lata Mangeshkar",
+    "Salil Chowdhury"
+   ],
+   "release_date": "1961-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.4489918834899171,
+   "listeners": 29811,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Ghazal",
+    "Indian",
+    "old hindi"
+   ],
+   "reason": "deep cut; classic bollywood vocal"
+  },
+  {
+   "uri": "spotify:track:4iq4GlEBuV2dQ6gh5tKUg4",
+   "name": "Sham-E-Gham Ki Qasam",
+   "artists": [
+    "Talat Mahmood"
+   ],
+   "release_date": "2022-11-25",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.4489918834899171,
+   "listeners": 29811,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Ghazal",
+    "Indian",
+    "old hindi"
+   ],
+   "reason": "deep cut; timeless bollywood classic"
+  },
+  {
+   "uri": "spotify:track:0h0gWburhWxIhV9h7kyX3l",
+   "name": "Jogi",
+   "artists": [
+    "Swastik The Band"
+   ],
+   "release_date": "2018-08-05",
+   "kind": "deep cut",
+   "source": "same scene as NAALAYAK",
+   "cluster": "indie dudududududu",
+   "sim": 1.0555876388475254,
+   "listeners": 5674,
+   "tags": [
+    "india",
+    "indian rock"
+   ],
+   "reason": "deep cut; indian rock energy"
+  }
+ ],
+ "candidates": 67
+}
