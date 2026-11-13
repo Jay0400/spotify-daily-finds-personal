@@ -1,0 +1,980 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:0ao1tCvAsTnqriqA2So9Xd",
+   "name": "Akhiyan",
+   "artists": [
+    "Khwaab"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release; same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 5.290728477669104,
+   "listeners": 7340,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "fresh; new release; same scene as Garvit - Priyansh"
+  },
+  {
+   "uri": "spotify:track:3V1hMVmim0TgFJUwfuV44v",
+   "name": "The Broken Promise",
+   "artists": [
+    "ANJANA"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": 367,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:7zhB8PQAoeB2uWI3F1QXF3",
+   "name": "Wildflower Path",
+   "artists": [
+    "JESSE",
+    "GNOD IAD",
+    "Posple"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.1314021114911004,
+   "listeners": 269229,
+   "tags": [
+    "electro",
+    "electronic",
+    "finnish",
+    "synthpop",
+    "punk rock"
+   ],
+   "reason": "fresh; new release; same scene as The Neighbourhood"
+  },
+  {
+   "uri": "spotify:track:3XA92hysnrS6y2nPbcNq43",
+   "name": "Straw Hat Morning",
+   "artists": [
+    "JESSE",
+    "GNOD IAD",
+    "Posple"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.1314021114911004,
+   "listeners": 269229,
+   "tags": [
+    "electro",
+    "electronic",
+    "finnish",
+    "synthpop",
+    "punk rock"
+   ],
+   "reason": "fresh; new release; same scene as The Neighbourhood"
+  },
+  {
+   "uri": "spotify:track:04sAXlM1Lxu1k6Yqr1hTHf",
+   "name": "Idhar Zara Sa Dekh Lo",
+   "artists": [
+    "Shikhar",
+    "Yashika Sikka"
+   ],
+   "release_date": "2026-05-10",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 2.3671982150197053,
+   "listeners": 2363,
+   "tags": [],
+   "reason": "deep cut; same scene as Niyam"
+  },
+  {
+   "uri": "spotify:track:3A8cLBzIsB5iIr8Byu5eqE",
+   "name": "NOT A ROCKSTAR",
+   "artists": [
+    "Shikhar",
+    "Janisht Joshi"
+   ],
+   "release_date": "2026-01-29",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 2.3671982150197053,
+   "listeners": 2363,
+   "tags": [],
+   "reason": "deep cut; same scene as Niyam"
+  },
+  {
+   "uri": "spotify:track:16upbnIMF8DwInFbOTJlkd",
+   "name": "Pillow Talker",
+   "artists": [
+    "Upindapeel"
+   ],
+   "release_date": "2026-11-10",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 135,
+   "tags": [],
+   "reason": "scene drop; posted on r/hiphopheads"
+  },
+  {
+   "uri": "spotify:track:0Wk9XK3vtqKHkyEKGwDTAV",
+   "name": "Tum",
+   "artists": [
+    "Zohaan"
+   ],
+   "release_date": "2026-07-01",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 1.9831967586483348,
+   "listeners": 748,
+   "tags": [],
+   "reason": "deep cut; same scene as Niyam"
+  },
+  {
+   "uri": "spotify:track:3ZwG7qFG4t6YPNB5Ct4rM2",
+   "name": "Haseen",
+   "artists": [
+    "Zohaan"
+   ],
+   "release_date": "2025-11-12",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 1.9831967586483348,
+   "listeners": 748,
+   "tags": [],
+   "reason": "deep cut; same scene as Niyam"
+  },
+  {
+   "uri": "spotify:track:0xm1wgBPTMGXLUZklPLnXH",
+   "name": "I Should Say It More",
+   "artists": [
+    "nimino",
+    "Manta"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.7885557241106425,
+   "listeners": 357999,
+   "tags": [
+    "electronic",
+    "House",
+    "dance",
+    "downtempo",
+    "deep house"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:07IeEDkNuuG2zuXh14Br8g",
+   "name": "Corner",
+   "artists": [
+    "nimino",
+    "Mike Kota"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.7885557241106425,
+   "listeners": 357999,
+   "tags": [
+    "electronic",
+    "House",
+    "dance",
+    "downtempo",
+    "deep house"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:1sB38JTg89Uwf1sWgjHTRH",
+   "name": "bring the blues home",
+   "artists": [
+    "Fool Keal"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 2248,
+   "tags": [],
+   "reason": "scene drop; posted on r/hiphopheads"
+  },
+  {
+   "uri": "spotify:track:63pWyP8pyJphmvnHOFEXYl",
+   "name": "Made Your Sister Look",
+   "artists": [
+    "SickLot",
+    "whysoKai",
+    "vagmak"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.0,
+   "listeners": 2462,
+   "tags": [],
+   "reason": "scene drop; posted on r/IndianHipHopHeads"
+  },
+  {
+   "uri": "spotify:track:3YZcsVcQrOO2OhYYYwwXTd",
+   "name": "BANDIT'S MANIFESTO",
+   "artists": [
+    "JoeJas"
+   ],
+   "release_date": "2026-11-07",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 2985,
+   "tags": [],
+   "reason": "scene drop; posted on r/hiphopheads"
+  },
+  {
+   "uri": "spotify:track:3cE0iE6S5oOxtaqmTO6tQe",
+   "name": "Lo & Behold",
+   "artists": [
+    "Dark Lo"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 5845,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "underground hip-hop",
+    "Philadelphia"
+   ],
+   "reason": "scene drop; posted on r/hiphopheads"
+  },
+  {
+   "uri": "spotify:track:5FTDjvIGEkugdKPrhGaHTu",
+   "name": "Diwanay Dil | Coke Studio Nu.WAV",
+   "artists": [
+    "Talha Anjum",
+    "Talhah Yunus",
+    "Sabaat Batin",
+    "Jokhay"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.3044602365262725,
+   "listeners": 35964,
+   "tags": [
+    "urdu rap",
+    "Desi Hip-Hop",
+    "Anjum",
+    "pakistani",
+    "Desi Hip Hop"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:6tmh34Leirp1XwwxaMRGZY",
+   "name": "Triumphant",
+   "artists": [
+    "Python P",
+    "Ab-Soul"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 6961,
+   "tags": [],
+   "reason": "scene drop; posted on r/hiphopheads"
+  },
+  {
+   "uri": "spotify:track:0aoN9BQostK81IFddJn8Ej",
+   "name": "Chidiya",
+   "artists": [
+    "Vilen"
+   ],
+   "release_date": "2023-04-14",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 2.4127041369919127,
+   "listeners": 30258,
+   "tags": [
+    "rap",
+    "indie",
+    "india",
+    "outsider"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:5trLYW0GIV2xESg4lbJrhY",
+   "name": "Ek Raat",
+   "artists": [
+    "Vilen"
+   ],
+   "release_date": "2023-04-14",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 2.4127041369919127,
+   "listeners": 30258,
+   "tags": [
+    "rap",
+    "indie",
+    "india",
+    "outsider"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:1nlvNXb1PcbQzizD34cz1e",
+   "name": "Sublime (feat. Boldy James)",
+   "artists": [
+    "OT The Real",
+    "Real Bad Man",
+    "Boldy James"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 10877,
+   "tags": [
+    "rap",
+    "hip hop",
+    "underground hip-hop",
+    "Hip-Hop",
+    "Gangsta Rap"
+   ],
+   "reason": "scene drop; posted on r/hiphopheads"
+  },
+  {
+   "uri": "spotify:track:3gm9psvcWJs3MHhzYqCKwH",
+   "name": "Nakkashi",
+   "artists": [
+    "Jatra Collective"
+   ],
+   "release_date": "2022-06-24",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 1.4045098153584066,
+   "listeners": 1962,
+   "tags": [],
+   "reason": "deep cut; same scene as Garvit - Priyansh"
+  },
+  {
+   "uri": "spotify:track:3Ja3X2RJotGI0RB3q35AZb",
+   "name": "La Quinta",
+   "artists": [
+    "Real Bad Man",
+    "Fly Anakin"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 23222,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "jazz rap",
+    "jazz",
+    "jazz hip-hop"
+   ],
+   "reason": "scene drop; posted on r/hiphopheads"
+  },
+  {
+   "uri": "spotify:track:3hx5rxhEbaSIoHY1erGnby",
+   "name": "Friday (Alone Right Now)",
+   "artists": [
+    "ATRIP"
+   ],
+   "release_date": "2024-10-04",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 2.067109732823345,
+   "listeners": 119798,
+   "tags": [
+    "House",
+    "electronic",
+    "british",
+    "breakbeat",
+    "deep house"
+   ],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:23fZaeHn6gxiJGYY2nXOjn",
+   "name": "Jhalak",
+   "artists": [
+    "Naam Sujal",
+    "Aanchal Tyagi",
+    "Hiten"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 9648,
+   "tags": [
+    "dhh",
+    "Hip-Hop",
+    "india",
+    "rap"
+   ],
+   "reason": "scene drop; posted on r/IndianHipHopHeads"
+  },
+  {
+   "uri": "spotify:track:5bBdCTvhR3EBZJrs5AAPky",
+   "name": "Lovers",
+   "artists": [
+    "Rocketship"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "fresh",
+   "source": "new release; same scene as Cigarettes After Sex",
+   "cluster": null,
+   "sim": 0.4659465416853035,
+   "listeners": 258924,
+   "tags": [
+    "indie pop",
+    "shoegaze",
+    "dream pop",
+    "twee",
+    "indie"
+   ],
+   "reason": "fresh; new release; same scene as Cigarettes After Sex"
+  },
+  {
+   "uri": "spotify:track:5CaUUACiQFEf4zR5WoeIrp",
+   "name": "If U Need It",
+   "artists": [
+    "Sammy Virji"
+   ],
+   "release_date": "2023-11-03",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.4501340289474844,
+   "listeners": 357630,
+   "tags": [
+    "UK Garage",
+    "electronic",
+    "speed garage",
+    "garage",
+    "bassline"
+   ],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:5pa2ZyJ3dIEmxRDW74msQi",
+   "name": "Cops & Robbers",
+   "artists": [
+    "Sammy Virji",
+    "Skepta"
+   ],
+   "release_date": "2025-05-29",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.4501340289474844,
+   "listeners": 357630,
+   "tags": [
+    "UK Garage",
+    "electronic",
+    "speed garage",
+    "garage",
+    "bassline"
+   ],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:75rGONmoi48LLYBFaGiYsv",
+   "name": "Both Of Us - Edit",
+   "artists": [
+    "Jayda G"
+   ],
+   "release_date": "2020-05-26",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.2894673927820754,
+   "listeners": 242408,
+   "tags": [
+    "House",
+    "electronic",
+    "Canadian",
+    "techno",
+    "deep house"
+   ],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:1a6jJSAUgRwpUB7IrwxYOS",
+   "name": "Devil's Kind",
+   "artists": [
+    "The Longshot"
+   ],
+   "release_date": "2018-04-24",
+   "kind": "deep cut",
+   "source": "same scene as Green Day",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 0.8079444373554976,
+   "listeners": 56299,
+   "tags": [
+    "pop punk",
+    "rock",
+    "USA",
+    "punk",
+    "Pop-punk"
+   ],
+   "reason": "deep cut; same scene as Green Day"
+  },
+  {
+   "uri": "spotify:track:1AjBrPjcQYvqjnFswwToga",
+   "name": "Love is for Losers",
+   "artists": [
+    "The Longshot"
+   ],
+   "release_date": "2018-04-20",
+   "kind": "deep cut",
+   "source": "same scene as Green Day",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 0.8079444373554976,
+   "listeners": 56299,
+   "tags": [
+    "pop punk",
+    "rock",
+    "USA",
+    "punk",
+    "Pop-punk"
+   ],
+   "reason": "deep cut; same scene as Green Day"
+  },
+  {
+   "uri": "spotify:track:2wGRIasMJFkp2NLAISSZov",
+   "name": "Just What I Said (Everything In Its Right Place)",
+   "artists": [
+    "High Beam"
+   ],
+   "release_date": "2025-02-14",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.7668890405871468,
+   "listeners": 93867,
+   "tags": [
+    "dance",
+    "electronic"
+   ],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:4i7dFjapZCTIwCC2ZqWZVv",
+   "name": "Lost and Found",
+   "artists": [
+    "High Beam"
+   ],
+   "release_date": "2024-03-15",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.7668890405871468,
+   "listeners": 93867,
+   "tags": [
+    "dance",
+    "electronic"
+   ],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:0tJSbA5bySTVF1Efyp4JpR",
+   "name": "How It Was Supposed To Be",
+   "artists": [
+    "Ryan Leslie"
+   ],
+   "release_date": "2009-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 398719,
+   "tags": [
+    "rnb",
+    "soul",
+    "hip hop",
+    "Hip-Hop",
+    "urban"
+   ],
+   "reason": "deep cut; same scene as Frank Ocean"
+  },
+  {
+   "uri": "spotify:track:5ulmd4AGorFsAjDMvn1Rxw",
+   "name": "You're Not My Girl",
+   "artists": [
+    "Ryan Leslie"
+   ],
+   "release_date": "2009-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 398719,
+   "tags": [
+    "rnb",
+    "soul",
+    "hip hop",
+    "Hip-Hop",
+    "urban"
+   ],
+   "reason": "deep cut; same scene as Frank Ocean"
+  },
+  {
+   "uri": "spotify:track:1OSzB7QkZHJZnmQnu61vE8",
+   "name": "BOBOMENSOTONTO",
+   "artists": [
+    "Nsqk",
+    "Easykid"
+   ],
+   "release_date": "2024-08-14",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.6092212258992871,
+   "listeners": 121018,
+   "tags": [
+    "trap",
+    "electronic",
+    "mexico",
+    "electropop",
+    "alternative rnb"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:0QYSECtjVCysOVy77g31eS",
+   "name": "Si En Tu Mente Estuve",
+   "artists": [
+    "Nsqk"
+   ],
+   "release_date": "2022-11-23",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.6092212258992871,
+   "listeners": 121018,
+   "tags": [
+    "trap",
+    "electronic",
+    "mexico",
+    "electropop",
+    "alternative rnb"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:4ttU890L3mVVLzM9u7gMvr",
+   "name": "Shouldn't Be",
+   "artists": [
+    "Luke Chiang"
+   ],
+   "release_date": "2019-05-01",
+   "kind": "deep cut",
+   "source": "same scene as Joji",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6994705007066101,
+   "listeners": 365199,
+   "tags": [
+    "soul",
+    "rnb",
+    "pop",
+    "taiwanese"
+   ],
+   "reason": "deep cut; same scene as Joji"
+  },
+  {
+   "uri": "spotify:track:2pnEhr6QsJ3gSvnql8sDtj",
+   "name": "Used to Me",
+   "artists": [
+    "Luke Chiang"
+   ],
+   "release_date": "2019-06-11",
+   "kind": "deep cut",
+   "source": "same scene as Joji",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6994705007066101,
+   "listeners": 365199,
+   "tags": [
+    "soul",
+    "rnb",
+    "pop",
+    "taiwanese"
+   ],
+   "reason": "deep cut; same scene as Joji"
+  },
+  {
+   "uri": "spotify:track:0r1veUx7ezhSwTZESVYEIt",
+   "name": "Dreamer",
+   "artists": [
+    "Livin' Joy"
+   ],
+   "release_date": "1997-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.5874561787805852,
+   "listeners": 263904,
+   "tags": [
+    "House",
+    "dance",
+    "90s",
+    "eurodance",
+    "female vocalists"
+   ],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:4oqEdOFheFvWfqg4MTu9nM",
+   "name": "Tu Chal Ganga",
+   "artists": [
+    "Jatra Collective"
+   ],
+   "release_date": "2022-05-25",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 1.4045098153584066,
+   "listeners": 1962,
+   "tags": [],
+   "reason": "deep cut; same scene as Garvit - Priyansh"
+  },
+  {
+   "uri": "spotify:track:6aAErRI3dI6OXGb9RF2r2F",
+   "name": "Raghupati Raghav Raja Ram",
+   "artists": [
+    "Suresh Wadkar",
+    "Sanjeev Chaturvedi"
+   ],
+   "release_date": "2026-11-04",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 35322,
+   "tags": [
+    "Indian",
+    "mantra",
+    "Hindi",
+    "Soundtrack",
+    "india"
+   ],
+   "reason": "fresh; new release; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:0wj0UQuHJ8K3hxoTsAavnk",
+   "name": "Sorry",
+   "artists": [
+    "maahi",
+    "Vasudev Gandharv"
+   ],
+   "release_date": "2024-02-01",
+   "kind": "deep cut",
+   "source": "same scene as Samad Khan",
+   "cluster": "indie dudududududu",
+   "sim": 1.7098648026816539,
+   "listeners": 5831,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Samad Khan"
+  },
+  {
+   "uri": "spotify:track:0JIq88WXRDODWrBf3594Rj",
+   "name": "Ek Pal Ka Jeena - Afro House Remix",
+   "artists": [
+    "Priyank",
+    "Deepanshu Ruhela",
+    "Rajesh Roshan"
+   ],
+   "release_date": "2025-01-21",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 773,
+   "tags": [],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:0Pa0xSCRVO8ZIxs29XgBvv",
+   "name": "Musafir",
+   "artists": [
+    "Arijit Anand"
+   ],
+   "release_date": "2020-08-21",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 1.4604911663232105,
+   "listeners": 5786,
+   "tags": [
+    "acoustic",
+    "indie",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Ronit Vinta"
+  },
+  {
+   "uri": "spotify:track:7fY8qVujvm5lZBrt5Y1sIJ",
+   "name": "Khayaal",
+   "artists": [
+    "Arijit Anand",
+    "Ankita Barwad"
+   ],
+   "release_date": "2022-02-11",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 1.4604911663232105,
+   "listeners": 5786,
+   "tags": [
+    "acoustic",
+    "indie",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Ronit Vinta"
+  },
+  {
+   "uri": "spotify:track:4f2GYHSilWEaPkbLz1JrQH",
+   "name": "Passing Clouds",
+   "artists": [
+    "Rocketship"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "fresh",
+   "source": "new release; same scene as Cigarettes After Sex",
+   "cluster": null,
+   "sim": 0.4659465416853035,
+   "listeners": 258924,
+   "tags": [
+    "indie pop",
+    "shoegaze",
+    "dream pop",
+    "twee",
+    "indie"
+   ],
+   "reason": "fresh; new release; same scene as Cigarettes After Sex"
+  },
+  {
+   "uri": "spotify:track:09v6LIcgaPm6GHWQS6KuWJ",
+   "name": "Dil Ne Dil Ko Pukara",
+   "artists": [
+    "Babul Supriyo"
+   ],
+   "release_date": "2000-01-14",
+   "kind": "deep cut",
+   "source": "same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 1.3120763486920677,
+   "listeners": 11273,
+   "tags": [
+    "Hindi",
+    "pop",
+    "india",
+    "Indian",
+    "Indipop"
+   ],
+   "reason": "deep cut; same scene as Abhijeet Srivastava"
+  },
+  {
+   "uri": "spotify:track:5UivuAWteghGcxElCwX7Pk",
+   "name": "Sochta Hun Uska Dil",
+   "artists": [
+    "Babul Supriyo"
+   ],
+   "release_date": "2003-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 1.3120763486920677,
+   "listeners": 11273,
+   "tags": [
+    "Hindi",
+    "pop",
+    "india",
+    "Indian",
+    "Indipop"
+   ],
+   "reason": "deep cut; same scene as Abhijeet Srivastava"
+  },
+  {
+   "uri": "spotify:track:5IIoQg5A7agXCksmdRLX7i",
+   "name": "Aga Bai",
+   "artists": [
+    "Shalmali Kholgade",
+    "Monali Thakur",
+    "Amit Trivedi",
+    "Amitabh Bhattacharya"
+   ],
+   "release_date": "2012-09-21",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.3836558125373846,
+   "listeners": 19411,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Indian",
+    "All",
+    "Mumbai"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:2BVBNGHaqPgMWH26BOgXvO",
+   "name": "Keh Do Na",
+   "artists": [
+    "Swastik The Band"
+   ],
+   "release_date": "2022-11-29",
+   "kind": "deep cut",
+   "source": "same scene as NAALAYAK",
+   "cluster": "indie dudududududu",
+   "sim": 1.0807359662400084,
+   "listeners": 5674,
+   "tags": [
+    "india",
+    "indian rock"
+   ],
+   "reason": "deep cut; same scene as NAALAYAK"
+  }
+ ],
+ "candidates": 78
+}
