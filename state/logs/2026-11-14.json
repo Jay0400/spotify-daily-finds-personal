@@ -1,0 +1,1037 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:3Ili1WG4PXFu3DIIXtxP2O",
+   "name": "Ghar Aaja - Unplugged",
+   "artists": [
+    "Vilen",
+    "GARVV"
+   ],
+   "release_date": "2026-11-14",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 2.4127041369919127,
+   "listeners": 30258,
+   "tags": [
+    "rap",
+    "indie",
+    "india",
+    "outsider"
+   ],
+   "reason": "0d old; indie rap vibe matches dudududududu cluster"
+  },
+  {
+   "uri": "spotify:track:25j4GI8M8ZYksEb45QykyR",
+   "name": "The Porch (feat. J. Alphonse Nicholson)",
+   "artists": [
+    "Lil' Murda",
+    "Big K.R.I.T.",
+    "Method Man",
+    "J. Alphonse Nicholson"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 372,
+   "tags": [
+    "Southern Hip Hop",
+    "Cashville"
+   ],
+   "reason": "1d scene drop; fresh southern hip hop"
+  },
+  {
+   "uri": "spotify:track:70mA7DPs4PDYXpNkWzta0p",
+   "name": "Rahbar",
+   "artists": [
+    "Raj Srivastava"
+   ],
+   "release_date": "2023-12-12",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 6,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "bollywood",
+    "indian pop"
+   ],
+   "reason": "deep cut; Hindi indie fits dudududududu"
+  },
+  {
+   "uri": "spotify:track:33gHKiIiw0Sr4an0pSMlp0",
+   "name": "Mere Paas Ho",
+   "artists": [
+    "Raj Srivastava"
+   ],
+   "release_date": "2023-10-02",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 6,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "bollywood",
+    "indian pop"
+   ],
+   "reason": "deep cut; Hindi indie fits dudududududu"
+  },
+  {
+   "uri": "spotify:track:77rxumHURb9T4R78pUfC5p",
+   "name": "Eat Me Better",
+   "artists": [
+    "nimino"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.7885557241106425,
+   "listeners": 357999,
+   "tags": [
+    "electronic",
+    "House",
+    "dance",
+    "downtempo",
+    "deep house"
+   ],
+   "reason": "2d fresh; electronic house from nimino"
+  },
+  {
+   "uri": "spotify:track:0jhteVaVClH9nCq2l7VIrD",
+   "name": "Corner",
+   "artists": [
+    "nimino",
+    "Mike Kota"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.7885557241106425,
+   "listeners": 357999,
+   "tags": [
+    "electronic",
+    "House",
+    "dance",
+    "downtempo",
+    "deep house"
+   ],
+   "reason": "2d fresh; nimino collab expands electronic range"
+  },
+  {
+   "uri": "spotify:track:0PGU5mcLncBYE8yuVpSwqA",
+   "name": "Bye",
+   "artists": [
+    "Aditya Bhardwaj"
+   ],
+   "release_date": "2022-12-02",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 2.6291457505173046,
+   "listeners": 19178,
+   "tags": [
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; indie Indian vibe"
+  },
+  {
+   "uri": "spotify:track:5I8LXURY4AJdZHtsUfxGlx",
+   "name": "Melt",
+   "artists": [
+    "Aditya Bhardwaj"
+   ],
+   "release_date": "2023-08-24",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 2.6291457505173046,
+   "listeners": 19178,
+   "tags": [
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; indie Indian vibe"
+  },
+  {
+   "uri": "spotify:track:0zueOHqiZDC3vfp8AL3MTW",
+   "name": "Saints in the Wethouse",
+   "artists": [
+    "Blackhaine"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 19955,
+   "tags": [
+    "experimental hip hop",
+    "spoken word",
+    "Avant-Garde",
+    "noise",
+    "experimental hip-hop"
+   ],
+   "reason": "1d scene drop; experimental hip hop novelty"
+  },
+  {
+   "uri": "spotify:track:0q5g2VE7wU2TjueBk4RTQj",
+   "name": "Zendo",
+   "artists": [
+    "Reble"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 7524,
+   "tags": [
+    "india",
+    "Hip-Hop",
+    "Desi Hip-Hop"
+   ],
+   "reason": "3d scene drop; emerging Indian hip‑hop"
+  },
+  {
+   "uri": "spotify:track:6nWs4Y03MpFsXFMl0yKyLK",
+   "name": "Bonnet (feat. Summer Walker & Wale)",
+   "artists": [
+    "Belly Gang Kushington",
+    "Summer Walker",
+    "Wale"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 47841,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "trap music",
+    "atlanta"
+   ],
+   "reason": "2d scene drop; summer walker crossover"
+  },
+  {
+   "uri": "spotify:track:1WXLlS4NR1Fzg44gF54ESK",
+   "name": "Sukoon",
+   "artists": [
+    "gini"
+   ],
+   "release_date": "2024-07-10",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.7532315905706306,
+   "listeners": 11382,
+   "tags": [
+    "acoustic",
+    "indie",
+    "Indian",
+    "german",
+    "indie acoustic"
+   ],
+   "reason": "deep cut; acoustic indie mood"
+  },
+  {
+   "uri": "spotify:track:0KtpHwKA3UylFJyaJcdBxv",
+   "name": "Feeka",
+   "artists": [
+    "gini",
+    "NEVERSOBER"
+   ],
+   "release_date": "2026-02-04",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.7532315905706306,
+   "listeners": 11382,
+   "tags": [
+    "acoustic",
+    "indie",
+    "Indian",
+    "german",
+    "indie acoustic"
+   ],
+   "reason": "deep cut; acoustic indie duet"
+  },
+  {
+   "uri": "spotify:track:0i2ctQn59viXQNLGnMsQUQ",
+   "name": "Ravan Ravan Hoon Main",
+   "artists": [
+    "Rock D"
+   ],
+   "release_date": "2020-05-09",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 1290,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "indian pop",
+    "india",
+    "Hindu"
+   ],
+   "reason": "deep cut; classic Hindi indie"
+  },
+  {
+   "uri": "spotify:track:3X7NiKOMUGq7m667fmJmW3",
+   "name": "Ddt - Radio Edit",
+   "artists": [
+    "Rock D",
+    "Big Boi"
+   ],
+   "release_date": "2008-06-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 1290,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "indian pop",
+    "india",
+    "Hindu"
+   ],
+   "reason": "deep cut; Hindi rap remix novelty"
+  },
+  {
+   "uri": "spotify:track:2B4UgX0gZrp6y6k6ox2KX7",
+   "name": "guillermoandrade",
+   "artists": [
+    "Veeze"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 280225,
+   "tags": [
+    "rap",
+    "hip hop",
+    "detroit",
+    "Hip-Hop",
+    "Michigan"
+   ],
+   "reason": "1d scene drop; rap energy"
+  },
+  {
+   "uri": "spotify:track:7aLY6B54haJSNbcu5vM8r1",
+   "name": "Sodus",
+   "artists": [
+    "Cemeteries"
+   ],
+   "release_date": "2015-07-26",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": null,
+   "sim": 1.7496303177691672,
+   "listeners": 385274,
+   "tags": [
+    "dream pop",
+    "ambient",
+    "indie",
+    "shoegaze",
+    "ethereal"
+   ],
+   "reason": "deep cut; dream pop ambience"
+  },
+  {
+   "uri": "spotify:track:2lnvyh4RtkI5XmYCK9bkaz",
+   "name": "What Did You See?",
+   "artists": [
+    "Cemeteries"
+   ],
+   "release_date": "2012-10-23",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": null,
+   "sim": 1.7496303177691672,
+   "listeners": 385274,
+   "tags": [
+    "dream pop",
+    "ambient",
+    "indie",
+    "shoegaze",
+    "ethereal"
+   ],
+   "reason": "deep cut; ambient texture"
+  },
+  {
+   "uri": "spotify:track:5SAgi6ZXqpCWQADP8XyRDY",
+   "name": "Aaina",
+   "artists": [
+    "AFKAP"
+   ],
+   "release_date": "2021-03-08",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.3348551310583576,
+   "listeners": 10746,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "chill",
+    "Indian",
+    "Desi Hip Hop"
+   ],
+   "reason": "deep cut; desi hip hop authenticity"
+  },
+  {
+   "uri": "spotify:track:47I3fpVKJ3qRQuFgiKel0U",
+   "name": "Waapsi",
+   "artists": [
+    "AFKAP"
+   ],
+   "release_date": "2023-12-14",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.3348551310583576,
+   "listeners": 10746,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "chill",
+    "Indian",
+    "Desi Hip Hop"
+   ],
+   "reason": "deep cut; desi hip hop authenticity"
+  },
+  {
+   "uri": "spotify:track:5QZKcQDp0tCcvMdyqEciBV",
+   "name": "Tommy Lee (feat. Post Malone)",
+   "artists": [
+    "Tyla Yaweh",
+    "Post Malone"
+   ],
+   "release_date": "2020-06-12",
+   "kind": "deep cut",
+   "source": "same scene as Post Malone",
+   "cluster": "✦ hip hop",
+   "sim": 1.709676482511156,
+   "listeners": 379012,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "trap",
+    "rnb",
+    "pop rap"
+   ],
+   "reason": "deep cut; post malone feature adds mainstream appeal"
+  },
+  {
+   "uri": "spotify:track:5DPASDOoVakOcD8EIhb46T",
+   "name": "High Right Now (feat. Wiz Khalifa) - Remix",
+   "artists": [
+    "Tyla Yaweh",
+    "Wiz Khalifa"
+   ],
+   "release_date": "2020-01-31",
+   "kind": "deep cut",
+   "source": "same scene as Post Malone",
+   "cluster": "✦ hip hop",
+   "sim": 1.709676482511156,
+   "listeners": 379012,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "trap",
+    "rnb",
+    "pop rap"
+   ],
+   "reason": "deep cut; remix offers fresh take"
+  },
+  {
+   "uri": "spotify:track:0Sjz8pTu8vcVvGP5rtyh3Q",
+   "name": "Tonight You Are Mine",
+   "artists": [
+    "The Technicolors"
+   ],
+   "release_date": "2015-10-16",
+   "kind": "deep cut",
+   "source": "same scene as sombr",
+   "cluster": null,
+   "sim": 1.5244304451355013,
+   "listeners": 392023,
+   "tags": [
+    "rock",
+    "alternative",
+    "indie rock",
+    "indie",
+    "my top songs"
+   ],
+   "reason": "deep cut; rock alternative vibe"
+  },
+  {
+   "uri": "spotify:track:0s1PsjRpN9v3gveUOM6Iux",
+   "name": "Neon Roses",
+   "artists": [
+    "The Technicolors"
+   ],
+   "release_date": "2017-07-27",
+   "kind": "deep cut",
+   "source": "same scene as sombr",
+   "cluster": null,
+   "sim": 1.5244304451355013,
+   "listeners": 392023,
+   "tags": [
+    "rock",
+    "alternative",
+    "indie rock",
+    "indie",
+    "my top songs"
+   ],
+   "reason": "deep cut; rock alternative vibe"
+  },
+  {
+   "uri": "spotify:track:6yl6TMw87Nq0mWBQtw9muQ",
+   "name": "Whatever You Want",
+   "artists": [
+    "Tony! Toni! Toné!"
+   ],
+   "release_date": "1990-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 1.1464550379776695,
+   "listeners": 143065,
+   "tags": [
+    "soul",
+    "rnb",
+    "new jack swing",
+    "Neo-Soul",
+    "Neo Soul"
+   ],
+   "reason": "deep cut; classic soul rnb"
+  },
+  {
+   "uri": "spotify:track:6PViGgcsQhLPSkMxgoRWLl",
+   "name": "Anniversary",
+   "artists": [
+    "Tony! Toni! Toné!"
+   ],
+   "release_date": "1997-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 1.1464550379776695,
+   "listeners": 143065,
+   "tags": [
+    "soul",
+    "rnb",
+    "new jack swing",
+    "Neo-Soul",
+    "Neo Soul"
+   ],
+   "reason": "deep cut; classic soul rnb"
+  },
+  {
+   "uri": "spotify:track:5nTCBh0P4Glm3iTsnuqWUi",
+   "name": "LET'S DO IT AGAIN",
+   "artists": [
+    "Angrybaby"
+   ],
+   "release_date": "2025-08-22",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.142228560712834,
+   "listeners": 156242,
+   "tags": [
+    "House",
+    "electronic",
+    "san francisco",
+    "USA",
+    "stutter house"
+   ],
+   "reason": "deep cut; house electronic groove"
+  },
+  {
+   "uri": "spotify:track:6gPYtGm8rj1BmBd2x7EYIK",
+   "name": "ICE BOY",
+   "artists": [
+    "Corbin"
+   ],
+   "release_date": "2017-09-05",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 228253,
+   "tags": [
+    "cloud rap",
+    "rnb",
+    "alternative rnb",
+    "ambient pop",
+    "minimal wave"
+   ],
+   "reason": "deep cut; cloud rap smoothness"
+  },
+  {
+   "uri": "spotify:track:5yhDBpiZpnGDT7DdaYws0e",
+   "name": "Mourn",
+   "artists": [
+    "Corbin"
+   ],
+   "release_date": "2017-09-05",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 228253,
+   "tags": [
+    "cloud rap",
+    "rnb",
+    "alternative rnb",
+    "ambient pop",
+    "minimal wave"
+   ],
+   "reason": "deep cut; cloud rap smoothness"
+  },
+  {
+   "uri": "spotify:track:7haQE5nOcxwk0HXahP0aV3",
+   "name": "Colour",
+   "artists": [
+    "MNEK",
+    "Hailee Steinfeld"
+   ],
+   "release_date": "2018-06-01",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 233110,
+   "tags": [
+    "rnb",
+    "pop",
+    "electronic",
+    "soul",
+    "british"
+   ],
+   "reason": "deep cut; rnb pop duet"
+  },
+  {
+   "uri": "spotify:track:2vviILENNzWi9CDYSlmHBX",
+   "name": "Treat Me Like Somebody",
+   "artists": [
+    "Tink"
+   ],
+   "release_date": "2014-01-10",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 286313,
+   "tags": [
+    "rnb",
+    "Hip-Hop",
+    "rap",
+    "chicago",
+    "r&b"
+   ],
+   "reason": "deep cut; rnb hip‑hop vibe"
+  },
+  {
+   "uri": "spotify:track:1Ktsil4bC4hYRWlqMG4qK3",
+   "name": "Million",
+   "artists": [
+    "Tink"
+   ],
+   "release_date": "2015-05-11",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 286313,
+   "tags": [
+    "rnb",
+    "Hip-Hop",
+    "rap",
+    "chicago",
+    "r&b"
+   ],
+   "reason": "deep cut; rnb hip‑hop vibe"
+  },
+  {
+   "uri": "spotify:track:1NlWBpNYAnFT7gMGyC0Y1M",
+   "name": "Sandstorm (feat. JID)",
+   "artists": [
+    "Mereba",
+    "JID"
+   ],
+   "release_date": "2019-02-27",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 317984,
+   "tags": [
+    "rnb",
+    "soul",
+    "ethiopia",
+    "pop",
+    "ethiopian"
+   ],
+   "reason": "deep cut; rnb soul collaboration"
+  },
+  {
+   "uri": "spotify:track:7BUnSvQPU5m830Et7fLAZt",
+   "name": "Rider",
+   "artists": [
+    "Mereba"
+   ],
+   "release_date": "2021-05-26",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 317984,
+   "tags": [
+    "rnb",
+    "soul",
+    "ethiopia",
+    "pop",
+    "ethiopian"
+   ],
+   "reason": "deep cut; rnb soul solo"
+  },
+  {
+   "uri": "spotify:track:5thheALMKZqEl479BxqAnL",
+   "name": "Dil Laga Liya Maine",
+   "artists": [
+    "Nadeem Shravan",
+    "Alka Yagnik",
+    "Udit Narayan",
+    "Sameer Anjaan"
+   ],
+   "release_date": "2002-09-06",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7433,
+   "tags": [],
+   "reason": "deep cut; classic Bollywood duet"
+  },
+  {
+   "uri": "spotify:track:6Rkl10M1hGj0bvN3TlQ3KI",
+   "name": "Kasam Khake Kaho",
+   "artists": [
+    "Nadeem Shravan",
+    "Alka Yagnik",
+    "Kumar Sanu",
+    "Sameer Anjaan"
+   ],
+   "release_date": "2002-09-06",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7433,
+   "tags": [],
+   "reason": "deep cut; classic Bollywood duet"
+  },
+  {
+   "uri": "spotify:track:1BdrotNMBewQVpoWaAHUqZ",
+   "name": "Yeh Dooriyaan (Remix By Hanif Shaikh)",
+   "artists": [
+    "Hanif Shaikh"
+   ],
+   "release_date": "2007-04-26",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 2113,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "bollywood"
+   ],
+   "reason": "deep cut; Hindi remix rarity"
+  },
+  {
+   "uri": "spotify:track:1tWal0LdqC7PAYRsjAwvvg",
+   "name": "Qismat Ki Hawa Kabhi Naram",
+   "artists": [
+    "C. Ramchandra"
+   ],
+   "release_date": "1951-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 2281,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "male vocalists",
+    "bollywood",
+    "filmi"
+   ],
+   "reason": "deep cut; vintage Hindi composition"
+  },
+  {
+   "uri": "spotify:track:1s3MPs2lEBgIDMyxwMHF2L",
+   "name": "Dheere Se Aaja Ri Ankhiyan Mein",
+   "artists": [
+    "C. Ramchandra",
+    "Lata Mangeshkar"
+   ],
+   "release_date": "1951-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 2281,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "male vocalists",
+    "bollywood",
+    "filmi"
+   ],
+   "reason": "deep cut; vintage Hindi duet"
+  },
+  {
+   "uri": "spotify:track:1azBh5Mmv7p01LNM3iZhn9",
+   "name": "Mann Kasturi",
+   "artists": [
+    "Rahul Ram",
+    "Amit Kilam",
+    "Himanshu Joshi"
+   ],
+   "release_date": "2015-06-07",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3322,
+   "tags": [
+    "Hindi"
+   ],
+   "reason": "deep cut; Hindi folk indie"
+  },
+  {
+   "uri": "spotify:track:7kCe9xMZ9kdAIWHRgWfPjt",
+   "name": "Do Din Ka Ye Mela",
+   "artists": [
+    "Rahul Ram"
+   ],
+   "release_date": "2020-05-27",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3322,
+   "tags": [
+    "Hindi"
+   ],
+   "reason": "deep cut; Hindi folk indie"
+  },
+  {
+   "uri": "spotify:track:1uHd2tBRzotyWUS3iQeDN7",
+   "name": "Apun Bola",
+   "artists": [
+    "Shah Rukh Khan",
+    "Hema Sardesai"
+   ],
+   "release_date": "2000-04-15",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7652,
+   "tags": [
+    "movie score",
+    "Soundtrack",
+    "film music",
+    "Hindi",
+    "film"
+   ],
+   "reason": "deep cut; Bollywood soundtrack rarity"
+  },
+  {
+   "uri": "spotify:track:60zeMyKUt73yZDRY6Ngrj3",
+   "name": "Aa Raha Hoon Palat Ke",
+   "artists": [
+    "Shah Rukh Khan"
+   ],
+   "release_date": "2011-11-16",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7652,
+   "tags": [
+    "movie score",
+    "Soundtrack",
+    "film music",
+    "Hindi",
+    "film"
+   ],
+   "reason": "deep cut; Bollywood soundtrack rarity"
+  },
+  {
+   "uri": "spotify:track:1RQSFVfiCI45fVj49MA0SD",
+   "name": "GOBHIR RAAT",
+   "artists": [
+    "yng.zian",
+    "in3saan"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "2d scene drop; experimental Indian collab"
+  },
+  {
+   "uri": "spotify:track:62kgwMyl2b6A9rJq38PbJ3",
+   "name": "Mora Piya",
+   "artists": [
+    "Aadesh Shrivastava",
+    "Shashi",
+    "Rosalie Nicholson"
+   ],
+   "release_date": "2010-05-12",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 24695,
+   "tags": [
+    "composer",
+    "Classical",
+    "Indian",
+    "Hindi",
+    "india"
+   ],
+   "reason": "deep cut; classical Indian composer"
+  },
+  {
+   "uri": "spotify:track:6wfb4nI2Vih263JqC8WSoW",
+   "name": "M.",
+   "artists": [
+    "Anıl Emre Daldal"
+   ],
+   "release_date": "2020-12-04",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": null,
+   "sim": 0.8955657554593544,
+   "listeners": 238757,
+   "tags": [
+    "turkish"
+   ],
+   "reason": "deep cut; Turkish indie flavor"
+  },
+  {
+   "uri": "spotify:track:218EsnPhF2Fk5jA9fDqKSj",
+   "name": "radar",
+   "artists": [
+    "lil hero"
+   ],
+   "release_date": "2023-07-28",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 333842,
+   "tags": [
+    "rnb",
+    "electronic",
+    "dance-pop",
+    "pop",
+    "USA"
+   ],
+   "reason": "deep cut; rnb electronic blend"
+  },
+  {
+   "uri": "spotify:track:6BCRlRKqMEOydKLv1VZBdO",
+   "name": "gun show",
+   "artists": [
+    "lil hero"
+   ],
+   "release_date": "2023-07-28",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 333842,
+   "tags": [
+    "rnb",
+    "electronic",
+    "dance-pop",
+    "pop",
+    "USA"
+   ],
+   "reason": "deep cut; rnb electronic blend"
+  },
+  {
+   "uri": "spotify:track:2ZfVt2skRwfEq1Wb3D7GmP",
+   "name": "Hu Man",
+   "artists": [
+    "Greentea Peng"
+   ],
+   "release_date": "2020-08-04",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 359387,
+   "tags": [
+    "rnb",
+    "soul",
+    "female vocalists",
+    "british",
+    "Neo-Soul"
+   ],
+   "reason": "deep cut; rnb soul vibe"
+  },
+  {
+   "uri": "spotify:track:2Qrd7OU3sCUHfVWQn1RcqW",
+   "name": "Stuck In The Middle",
+   "artists": [
+    "Greentea Peng"
+   ],
+   "release_date": "2022-09-09",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.8854189207964132,
+   "listeners": 359387,
+   "tags": [
+    "rnb",
+    "soul",
+    "female vocalists",
+    "british",
+    "Neo-Soul"
+   ],
+   "reason": "deep cut; rnb soul vibe"
+  }
+ ],
+ "candidates": 54
+}
