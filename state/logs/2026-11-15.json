@@ -1,0 +1,993 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:0sfGeb11ou2BUzctbJaJgG",
+   "name": "Lay Jaa",
+   "artists": [
+    "Keshav Tyohar"
+   ],
+   "release_date": "2025-06-18",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 3.6324054586823085,
+   "listeners": 6487,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "fresh indie vibe; mellow guitar"
+  },
+  {
+   "uri": "spotify:track:2ajT4qcuKNKT9yBwtgVU3o",
+   "name": "Manmarziyaan",
+   "artists": [
+    "Keshav Tyohar"
+   ],
+   "release_date": "2023-03-17",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 3.6324054586823085,
+   "listeners": 6487,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "catchy indie rhythm; recent release"
+  },
+  {
+   "uri": "spotify:track:7280HwHnArYG4X6O8QMLn0",
+   "name": "Toota Rahunga",
+   "artists": [
+    "Garvit - Priyansh",
+    "Garvit Soni",
+    "Priyansh Srivastava",
+    "Aniket Shukla"
+   ],
+   "release_date": "2026-07-21",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.9969653198555974,
+   "listeners": 11577,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "garvit indie drop; 117 days old"
+  },
+  {
+   "uri": "spotify:track:1UEff8xgE38s8QqydL2nZQ",
+   "name": "Saawan Bhi Thehra",
+   "artists": [
+    "Garvit - Priyansh",
+    "Garvit Soni",
+    "Priyansh Srivastava",
+    "Aniket Shukla"
+   ],
+   "release_date": "2026-04-23",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 2.9969653198555974,
+   "listeners": 11577,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "garvit soulful track; 206 days"
+  },
+  {
+   "uri": "spotify:track:1Y7FQSN29oNXHZBGMkADeH",
+   "name": "Shaayar",
+   "artists": [
+    "Bharat Chauhan",
+    "Seedhe Maut"
+   ],
+   "release_date": "2024-02-03",
+   "kind": "deep cut",
+   "source": "same scene as Taba Chake",
+   "cluster": null,
+   "sim": 2.944185053766338,
+   "listeners": 17762,
+   "tags": [
+    "Indian",
+    "Hindie"
+   ],
+   "reason": "seedhe maut collab; deep lyrical flow"
+  },
+  {
+   "uri": "spotify:track:05K0BM1pzyeK1Fj21jwjTI",
+   "name": "Manas Vachche",
+   "artists": [
+    "Manhar Udhas"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 0.9873294416061585,
+   "listeners": 6632,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "Soundtrack",
+    "world",
+    "World Music"
+   ],
+   "reason": "new hindi folk; 16 days old"
+  },
+  {
+   "uri": "spotify:track:7p3r0r1YSTrN8hpoXJXVgq",
+   "name": "Kiya Kiya (Afro House Remix)",
+   "artists": [
+    "Anand Raj Anand",
+    "Shweta Pandit",
+    "DJ Raul"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.3661241207676513,
+   "listeners": 34267,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "Soundtrack",
+    "easy listening",
+    "Indian"
+   ],
+   "reason": "afro house remix; 10 days"
+  },
+  {
+   "uri": "spotify:track:73LGjTogn2aO9sdmlsi9x9",
+   "name": "Hoth Rasiley (DJ Montz Remix)",
+   "artists": [
+    "Anand Raj Anand",
+    "Shankar Mahadevan",
+    "Shreya Ghoshal",
+    "DJ Montz"
+   ],
+   "release_date": "2026-11-04",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.3661241207676513,
+   "listeners": 34267,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "Soundtrack",
+    "easy listening",
+    "Indian"
+   ],
+   "reason": "dj montz remix; 11 days"
+  },
+  {
+   "uri": "spotify:track:0DWg0Eb6oD92wmAvIxKfMu",
+   "name": "Mahalakshmi Ashtakam",
+   "artists": [
+    "Vaishali Samant",
+    "Ketan Patwardhan"
+   ],
+   "release_date": "2026-11-07",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 0.9873294416061585,
+   "listeners": 10636,
+   "tags": [
+    "lesser known yet streamable artists",
+    "Hindi",
+    "marathi",
+    "All",
+    "Indian"
+   ],
+   "reason": "vaishali samant devotional; 8 days"
+  },
+  {
+   "uri": "spotify:track:1LT0NUK3VIQrJIuHiqYPi4",
+   "name": "I Should Say It More",
+   "artists": [
+    "nimino",
+    "Manta"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.9360153519190693,
+   "listeners": 358576,
+   "tags": [
+    "electronic",
+    "House",
+    "dance",
+    "downtempo",
+    "deep house"
+   ],
+   "reason": "nimino house groove; 3 days"
+  },
+  {
+   "uri": "spotify:track:3s1H8GOwZCmGeoO0Zdpdoz",
+   "name": "Eat Me Better",
+   "artists": [
+    "nimino"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.9360153519190693,
+   "listeners": 358576,
+   "tags": [
+    "electronic",
+    "House",
+    "dance",
+    "downtempo",
+    "deep house"
+   ],
+   "reason": "nimino upbeat track; 3 days"
+  },
+  {
+   "uri": "spotify:track:0FRhp8czW9og1Y4hs2AMkx",
+   "name": "Smoke & Lazers",
+   "artists": [
+    "Lavern",
+    "EV",
+    "Izzy Bizu"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release; same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9155664318695631,
+   "listeners": 325790,
+   "tags": [
+    "House",
+    "dutch",
+    "EDM",
+    "electronic",
+    "deep house"
+   ],
+   "reason": "lavern fresh house; 2 days"
+  },
+  {
+   "uri": "spotify:track:1uBWrZNqfFwrj1p2IZ3bdh",
+   "name": "Hold On",
+   "artists": [
+    "Lavern"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release; same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9155664318695631,
+   "listeners": 325790,
+   "tags": [
+    "House",
+    "dutch",
+    "EDM",
+    "electronic",
+    "deep house"
+   ],
+   "reason": "lavern energetic drop; 2 days"
+  },
+  {
+   "uri": "spotify:track:3wRRccJI9TWamHC8jlMHlA",
+   "name": "Catching Eyes",
+   "artists": [
+    "49th & Main"
+   ],
+   "release_date": "2020-04-24",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9539357373917692,
+   "listeners": 219323,
+   "tags": [
+    "House",
+    "electronic",
+    "dance",
+    "electropop",
+    "dance pop"
+   ],
+   "reason": "49th & Main deep house; 2 days"
+  },
+  {
+   "uri": "spotify:track:0F7HVf7YOwQPj2erG8URiA",
+   "name": "Self Sabotage",
+   "artists": [
+    "49th & Main"
+   ],
+   "release_date": "2025-06-13",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9539357373917692,
+   "listeners": 219323,
+   "tags": [
+    "House",
+    "electronic",
+    "dance",
+    "electropop",
+    "dance pop"
+   ],
+   "reason": "49th & Main self sabotage; 2 days"
+  },
+  {
+   "uri": "spotify:track:7DCQIOmpGV4nkHx7DQckJS",
+   "name": "Bloom Later",
+   "artists": [
+    "Jesse®"
+   ],
+   "release_date": "2017-11-10",
+   "kind": "deep cut",
+   "source": "same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.1314021114911004,
+   "listeners": 252413,
+   "tags": [
+    "indie",
+    "pop",
+    "alternative",
+    "hip hop",
+    "american"
+   ],
+   "reason": "jesse bedroom pop mellow"
+  },
+  {
+   "uri": "spotify:track:4tpguuBe7cTThXmDCYSJZq",
+   "name": "Rainbow",
+   "artists": [
+    "Jesse®"
+   ],
+   "release_date": "2023-03-28",
+   "kind": "deep cut",
+   "source": "same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.1314021114911004,
+   "listeners": 252413,
+   "tags": [
+    "indie",
+    "pop",
+    "alternative",
+    "hip hop",
+    "american"
+   ],
+   "reason": "jesse dreamy bedroom pop"
+  },
+  {
+   "uri": "spotify:track:3tpI98Yae25hSvhh6mitA9",
+   "name": "ICU",
+   "artists": [
+    "Coco Jones"
+   ],
+   "release_date": "2023-01-20",
+   "kind": "deep cut",
+   "source": "same scene as SZA",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.6158314925132633,
+   "listeners": 371096,
+   "tags": [
+    "pop",
+    "rnb",
+    "soul",
+    "Disney",
+    "r&b"
+   ],
+   "reason": "coco jones r&b smooth"
+  },
+  {
+   "uri": "spotify:track:5ShqaLCQm38x3Y1K4kQDqm",
+   "name": "Here We Go (Uh Oh)",
+   "artists": [
+    "Coco Jones"
+   ],
+   "release_date": "2025-04-25",
+   "kind": "deep cut",
+   "source": "same scene as SZA",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.6158314925132633,
+   "listeners": 371096,
+   "tags": [
+    "pop",
+    "rnb",
+    "soul",
+    "Disney",
+    "r&b"
+   ],
+   "reason": "coco jones upbeat r&b"
+  },
+  {
+   "uri": "spotify:track:1FhpKRqEbcZDIbUhGeI8mB",
+   "name": "Justified",
+   "artists": [
+    "Lil Skag",
+    "Kibo"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 2267,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "irish",
+    "ireland",
+    "wexford"
+   ],
+   "reason": "skag rap flow; 2 days"
+  },
+  {
+   "uri": "spotify:track:7rKZ0sqoaUC5zedtdZiZrp",
+   "name": "Cemetery Full",
+   "artists": [
+    "Vinnie Paz"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 177732,
+   "tags": [
+    "Hip-Hop",
+    "underground hip-hop",
+    "rap",
+    "hardcore rap",
+    "underground rap"
+   ],
+   "reason": "vinnie paz underground hip hop; 2 days"
+  },
+  {
+   "uri": "spotify:track:1O2Lo7DdruGQmjEqWWnq9z",
+   "name": "Charkha",
+   "artists": [
+    "Shashwat Bulusu"
+   ],
+   "release_date": "2022-06-17",
+   "kind": "deep cut",
+   "source": "same scene as Taba Chake",
+   "cluster": null,
+   "sim": 2.557335865444302,
+   "listeners": 6996,
+   "tags": [
+    "acoustic",
+    "folk",
+    "Indian",
+    "singer-songwriter",
+    "india"
+   ],
+   "reason": "shashwat folk acoustic"
+  },
+  {
+   "uri": "spotify:track:0byRTi3hOknxvIP8aXUNum",
+   "name": "Aabad",
+   "artists": [
+    "Shashwat Bulusu"
+   ],
+   "release_date": "2022-06-17",
+   "kind": "deep cut",
+   "source": "same scene as Taba Chake",
+   "cluster": null,
+   "sim": 2.557335865444302,
+   "listeners": 6996,
+   "tags": [
+    "acoustic",
+    "folk",
+    "Indian",
+    "singer-songwriter",
+    "india"
+   ],
+   "reason": "shashwat acoustic vibe"
+  },
+  {
+   "uri": "spotify:track:1EuQFujqMzy76oZZ7R2xNO",
+   "name": "Pahadon Mein",
+   "artists": [
+    "Salman Elahi"
+   ],
+   "release_date": "2020-01-23",
+   "kind": "deep cut",
+   "source": "same scene as Samad Khan",
+   "cluster": "indie dudududududu",
+   "sim": 2.029417162497372,
+   "listeners": 8769,
+   "tags": [
+    "indie",
+    "singer songwriter",
+    "india"
+   ],
+   "reason": "salman indie singer-songwriter"
+  },
+  {
+   "uri": "spotify:track:4kXkT9HF9ZfDjuv3LIKcwJ",
+   "name": "Dil Beparvah - The Dewarists, Season 5",
+   "artists": [
+    "Ankur Tewari",
+    "Prateek Kuhad",
+    "Dhruv Bhola",
+    "Nikhil Vasudevan"
+   ],
+   "release_date": "2016-11-17",
+   "kind": "deep cut",
+   "source": "same scene as Taba Chake",
+   "cluster": null,
+   "sim": 0.9410679418243991,
+   "listeners": 27183,
+   "tags": [
+    "india",
+    "Hindie"
+   ],
+   "reason": "ankur tewari indie folk"
+  },
+  {
+   "uri": "spotify:track:5fdhNvwWmlqnzICxp25b1G",
+   "name": "Bhool Gaye",
+   "artists": [
+    "Ankur Tewari"
+   ],
+   "release_date": "2022-09-26",
+   "kind": "deep cut",
+   "source": "same scene as Taba Chake",
+   "cluster": null,
+   "sim": 0.9410679418243991,
+   "listeners": 27183,
+   "tags": [
+    "india",
+    "Hindie"
+   ],
+   "reason": "ankur tewari acoustic indie"
+  },
+  {
+   "uri": "spotify:track:3RSjcWnpAk6OPfFIpGGtWu",
+   "name": "Fusion Dance",
+   "artists": [
+    "Rapdas",
+    "fatpicric",
+    "Tronk"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 73,
+   "tags": [],
+   "reason": "rapdas experimental fusion; 2 days"
+  },
+  {
+   "uri": "spotify:track:3BvtIOi8pX5CXibhth4tIs",
+   "name": "WOOFER",
+   "artists": [
+    "vinayvvs",
+    "YUNG WOO",
+    "svndown"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 242,
+   "tags": [],
+   "reason": "vinayvvs yung woo energetic drop"
+  },
+  {
+   "uri": "spotify:track:4noL3iIcr1vyWXEv1klyst",
+   "name": "Mukhatib",
+   "artists": [
+    "Salman Elahi"
+   ],
+   "release_date": "2025-02-21",
+   "kind": "deep cut",
+   "source": "same scene as Samad Khan",
+   "cluster": "indie dudududududu",
+   "sim": 2.029417162497372,
+   "listeners": 8769,
+   "tags": [
+    "indie",
+    "singer songwriter",
+    "india"
+   ],
+   "reason": "salman indie ballad"
+  },
+  {
+   "uri": "spotify:track:2jfLNlyUpxhFkoo1lJjiL3",
+   "name": "City Life",
+   "artists": [
+    "Raghav Meattle"
+   ],
+   "release_date": "2020-04-07",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 1.0315345408260765,
+   "listeners": 9725,
+   "tags": [
+    "Indian Singer-Songwriter",
+    "india"
+   ],
+   "reason": "raghav indie singer-songwriter"
+  },
+  {
+   "uri": "spotify:track:1wuU4H1c2FbQTX8Td2kGnq",
+   "name": "Cold Cold Night",
+   "artists": [
+    "Raghav Meattle"
+   ],
+   "release_date": "2021-10-15",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 1.0315345408260765,
+   "listeners": 9725,
+   "tags": [
+    "Indian Singer-Songwriter",
+    "india"
+   ],
+   "reason": "raghav chill indie"
+  },
+  {
+   "uri": "spotify:track:13bxvI8AveCg4FOJTCULnb",
+   "name": "Wajah",
+   "artists": [
+    "Piyush Bhisekar"
+   ],
+   "release_date": "2018-12-25",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.8974372966588908,
+   "listeners": 5956,
+   "tags": [
+    "acoustic",
+    "indie",
+    "Indian",
+    "Hindi",
+    "india"
+   ],
+   "reason": "piyush acoustic indie"
+  },
+  {
+   "uri": "spotify:track:7zep4BfQRkfASc8qhX0cct",
+   "name": "Tu Hai Wajah",
+   "artists": [
+    "Piyush Bhisekar"
+   ],
+   "release_date": "2018-12-25",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.8974372966588908,
+   "listeners": 5956,
+   "tags": [
+    "acoustic",
+    "indie",
+    "Indian",
+    "Hindi",
+    "india"
+   ],
+   "reason": "piyush acoustic love"
+  },
+  {
+   "uri": "spotify:track:64qrs0wBAzEw6BRpuUG54U",
+   "name": "Aika Dajiba",
+   "artists": [
+    "Vaishali Samant"
+   ],
+   "release_date": "2018-05-28",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 0.9873294416061585,
+   "listeners": 10636,
+   "tags": [
+    "lesser known yet streamable artists",
+    "Hindi",
+    "marathi",
+    "All",
+    "Indian"
+   ],
+   "reason": "vaishali folk track"
+  },
+  {
+   "uri": "spotify:track:33P9R5W3TYnG7ewAZHQvMS",
+   "name": "Bairiyaa Re",
+   "artists": [
+    "Akashdeep Sengupta",
+    "Vishal Mishra",
+    "Siddhesh Patole"
+   ],
+   "release_date": "2024-01-15",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.9483792216948648,
+   "listeners": 9676,
+   "tags": [
+    "Indian",
+    "Hindi"
+   ],
+   "reason": "akashdeep hindi indie"
+  },
+  {
+   "uri": "spotify:track:5Wf61wso1rDW8lvhX6Ccry",
+   "name": "Ratiyaan",
+   "artists": [
+    "Hansika Pareek",
+    "Sagnik Kolay",
+    "Soham Majumdar"
+   ],
+   "release_date": "2024-07-23",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 0.8424679301686474,
+   "listeners": 8667,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "hansika indie soft"
+  },
+  {
+   "uri": "spotify:track:4ByPoS1tU7Gvbimkj29GQu",
+   "name": "Laut Aao Na",
+   "artists": [
+    "Hansika Pareek"
+   ],
+   "release_date": "2024-02-10",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 0.8424679301686474,
+   "listeners": 8667,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "hansika indie ballad"
+  },
+  {
+   "uri": "spotify:track:1PZZtXR7nsNIyRcqd7UeiF",
+   "name": "Aarambh",
+   "artists": [
+    "Piyush Mishra"
+   ],
+   "release_date": "2009-02-27",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 0.9873294416061585,
+   "listeners": 18764,
+   "tags": [
+    "folk",
+    "Hindi",
+    "bollywood",
+    "india",
+    "Indian Fusion"
+   ],
+   "reason": "piyush mishra folk depth"
+  },
+  {
+   "uri": "spotify:track:4OOXIr4Wce7TuLUu65v653",
+   "name": "Ik Bagal",
+   "artists": [
+    "Piyush Mishra"
+   ],
+   "release_date": "2012-05-23",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 0.9873294416061585,
+   "listeners": 18764,
+   "tags": [
+    "folk",
+    "Hindi",
+    "bollywood",
+    "india",
+    "Indian Fusion"
+   ],
+   "reason": "piyush mishra folk vibe"
+  },
+  {
+   "uri": "spotify:track:1rsHGOqu5MSWTc4Ios6LwD",
+   "name": "Saawariya Reprise",
+   "artists": [
+    "Monty Sharma",
+    "Shail Hada"
+   ],
+   "release_date": "2007-09-14",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 0.9873294416061585,
+   "listeners": 35239,
+   "tags": [
+    "bollywood",
+    "All",
+    "Indian",
+    "Hindi"
+   ],
+   "reason": "monty sharma bollywood reprise"
+  },
+  {
+   "uri": "spotify:track:51HJdKIkgNLKYopCKAJHPJ",
+   "name": "Don't Cry Later",
+   "artists": [
+    "6ixbuzz",
+    "Burna Bandz",
+    "Why G"
+   ],
+   "release_date": "2026-11-05",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 14168,
+   "tags": [],
+   "reason": "6ixbuzz burna bandz trap; 10 days"
+  },
+  {
+   "uri": "spotify:track:2wiZGrGw56uBVwUH0JT3wK",
+   "name": "DIE THUGGIN",
+   "artists": [
+    "BabyBartier"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 19600,
+   "tags": [
+    "Countin Commas"
+   ],
+   "reason": "babyrbartier thuggish vibe; 2 days"
+  },
+  {
+   "uri": "spotify:track:28xPDalJFpMPJxAzg7cbZl",
+   "name": "Fitoor",
+   "artists": [
+    "Arya",
+    "Aceonabeat"
+   ],
+   "release_date": "2026-11-14",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 98305,
+   "tags": [
+    "metal",
+    "Female fronted metal",
+    "symphonic metal",
+    "Power metal",
+    "german"
+   ],
+   "reason": "arya metal female fronted"
+  },
+  {
+   "uri": "spotify:track:00AOxFmaoLC1ZCVm3GGx9z",
+   "name": "YES",
+   "artists": [
+    "Internet Girl"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 290966,
+   "tags": [
+    "south african",
+    "indie",
+    "south africa",
+    "hyperpop",
+    "african"
+   ],
+   "reason": "internet girl indie south african"
+  },
+  {
+   "uri": "spotify:track:3zZ4VnqnGURgm5fYRLy4JV",
+   "name": "Ghar",
+   "artists": [
+    "Bharat Chauhan"
+   ],
+   "release_date": "2018-03-21",
+   "kind": "deep cut",
+   "source": "same scene as Taba Chake",
+   "cluster": null,
+   "sim": 2.944185053766338,
+   "listeners": 17762,
+   "tags": [
+    "Indian",
+    "Hindie"
+   ],
+   "reason": "deep cut; same scene as Taba Chake"
+  },
+  {
+   "uri": "spotify:track:1ouPVtxlolKZGedxSTrgD5",
+   "name": "Aankhon Mein Doob Jaane Ko",
+   "artists": [
+    "THE 9TEEN",
+    "Sandesh Shandilya"
+   ],
+   "release_date": "2024-08-18",
+   "kind": "deep cut",
+   "source": "same scene as Samad Khan",
+   "cluster": "indie dudududududu",
+   "sim": 1.691362551167533,
+   "listeners": 6812,
+   "tags": [],
+   "reason": "deep cut; same scene as Samad Khan"
+  },
+  {
+   "uri": "spotify:track:2ifXihxjjouUg9bUAL0sxR",
+   "name": "Pyaar Ka Jua",
+   "artists": [
+    "THE 9TEEN"
+   ],
+   "release_date": "2026-02-15",
+   "kind": "deep cut",
+   "source": "same scene as Samad Khan",
+   "cluster": "indie dudududududu",
+   "sim": 1.691362551167533,
+   "listeners": 6812,
+   "tags": [],
+   "reason": "deep cut; same scene as Samad Khan"
+  },
+  {
+   "uri": "spotify:track:6hhjmN8M9N1RsE6IAGIORU",
+   "name": "Grunge",
+   "artists": [
+    "Avinish Bhaskar",
+    "SARBAN"
+   ],
+   "release_date": "2026-03-12",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.8662207628818263,
+   "listeners": 1713,
+   "tags": [],
+   "reason": "deep cut; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:5zPuk4I3tXL2WOUwzS1tDT",
+   "name": "Paradox",
+   "artists": [
+    "Avinish Bhaskar",
+    "SARBAN"
+   ],
+   "release_date": "2025-05-30",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.8662207628818263,
+   "listeners": 1713,
+   "tags": [],
+   "reason": "deep cut; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:3JpCEsowGqogUvTAKA4JuW",
+   "name": "I Love You",
+   "artists": [
+    "Akull"
+   ],
+   "release_date": "2019-07-31",
+   "kind": "deep cut",
+   "source": "same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 1.2123773201432066,
+   "listeners": 12645,
+   "tags": [
+    "film music",
+    "pop",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Abhijeet Srivastava"
+  }
+ ],
+ "candidates": 65
+}
