@@ -2,9 +2,16 @@
  "learned_artists": {
   "dream relic": "‧₊˚ electronic",
   "grey daze": "⋆˚✧ rock & metal",
-  "łaszewo": "‧₊˚ electronic"
+  "łaszewo": "‧₊˚ electronic",
+  "kiss": "⋆˚✧ rock & metal",
+  "mötley crüe": "⋆˚✧ rock & metal",
+  "audioslave": "⋆˚✧ rock & metal",
+  "avenged sevenfold": "⋆˚✧ rock & metal",
+  "cigarettes after sex": "˚ʚ bedroom pop ɞ˚",
+  "ozzy osbourne": "⋆˚✧ rock & metal",
+  "the strokes": "⋆˚✧ rock & metal"
  },
- "last_liked_at": "2026-11-11T03:16:30Z",
+ "last_liked_at": "2026-11-15T13:26:42Z",
  "runs": [
   {
    "at": "2026-11-06T22:27:18+00:00",
@@ -58,6 +65,29 @@
    "at": "2026-11-14T21:42:08+00:00",
    "sorted": {},
    "unsure": []
+  },
+  {
+   "at": "2026-11-15T22:08:33+00:00",
+   "sorted": {
+    "Lynyrd Skynyrd - Free Bird": "⋆˚✧ rock & metal",
+    "Gorillaz - On Melancholy Hill": "⋆˚✧ rock & metal",
+    "Limp Bizkit - Break Stuff": "⋆˚✧ rock & metal",
+    "Creed - My Own Prison": "⋆˚✧ rock & metal",
+    "Black Sabbath - War Pigs - 2009 Remaster": "⋆˚✧ rock & metal",
+    "TOOL - Forty Six & 2": "⋆˚✧ rock & metal",
+    "Guns N' Roses - Civil War": "⋆˚✧ rock & metal",
+    "KISS - I Was Made For Lovin' You": "⋆˚✧ rock & metal",
+    "Mötley Crüe - Kickstart My Heart": "⋆˚✧ rock & metal",
+    "Audioslave - Show Me How to Live": "⋆˚✧ rock & metal",
+    "Avenged Sevenfold - Hail to the King": "⋆˚✧ rock & metal",
+    "Cigarettes After Sex - John Wayne": "˚ʚ bedroom pop ɞ˚",
+    "Ozzy Osbourne - No More Tears": "⋆˚✧ rock & metal",
+    "Ozzy Osbourne - Mama, I'm Coming Home": "⋆˚✧ rock & metal",
+    "The Strokes - Ode To The Mets": "⋆˚✧ rock & metal"
+   },
+   "unsure": [
+    "Slowdive - Sugar for the Pill"
+   ]
   }
  ]
 }
