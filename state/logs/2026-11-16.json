@@ -1,0 +1,1025 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:1nSxGjM9PLfvNVA3aipGHM",
+   "name": "Halcyon",
+   "artists": [
+    "Mystery Girlfriend"
+   ],
+   "release_date": "2026-11-14",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 48,
+   "tags": [],
+   "reason": "scene drop; fresh synth vibe"
+  },
+  {
+   "uri": "spotify:track:6AIXUR13EoegVlAapxpWQB",
+   "name": "Rotten Fruit",
+   "artists": [
+    "Jackie Giroux"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 577,
+   "tags": [],
+   "reason": "scene drop; experimental pop"
+  },
+  {
+   "uri": "spotify:track:6az9TVsWbHy21XDwCfMGL4",
+   "name": "19k appeals to \"Clout Rock\"",
+   "artists": [
+    "Marcy the Baptist"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 1124,
+   "tags": [
+    "cloud rock",
+    "alternative",
+    "twee",
+    "noise rock",
+    "noise pop"
+   ],
+   "reason": "scene drop; clout rock edge"
+  },
+  {
+   "uri": "spotify:track:7cqPIvnK7y3g1Pc1B6Tmv1",
+   "name": "Take It",
+   "artists": [
+    "THE WAR WITHIN ME"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 1527,
+   "tags": [
+    "rock",
+    "alternative",
+    "pop rock",
+    "alternative rock",
+    "rock alternative"
+   ],
+   "reason": "scene drop; alt rock punch"
+  },
+  {
+   "uri": "spotify:track:0LDe6P36Fyu8pIc4AfyNvS",
+   "name": "Like a Loser",
+   "artists": [
+    "Jake Elijah"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 2725,
+   "tags": [],
+   "reason": "scene drop; indie grit"
+  },
+  {
+   "uri": "spotify:track:048KescEbzhnWxT8KR2bhZ",
+   "name": "THRIVING",
+   "artists": [
+    "Love Sex Machine"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 11975,
+   "tags": [
+    "Sludge",
+    "Post-Metal",
+    "doom metal",
+    "sludge metal",
+    "math metal"
+   ],
+   "reason": "scene drop; heavy sludge riff"
+  },
+  {
+   "uri": "spotify:track:0noyTky8SB4OF9NQbWVqhd",
+   "name": "No Mercy",
+   "artists": [
+    "IST IST"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 33874,
+   "tags": [
+    "post-punk",
+    "new wave",
+    "english",
+    "UK",
+    "Manchester"
+   ],
+   "reason": "scene drop; post‑punk swagger"
+  },
+  {
+   "uri": "spotify:track:3lXgJubDsFqljfmYtG6ekc",
+   "name": "Alas Time Has Passed",
+   "artists": [
+    "Fine Food Market"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 35071,
+   "tags": [
+    "indie pop",
+    "electronic",
+    "canada",
+    "synth pop",
+    "art pop"
+   ],
+   "reason": "scene drop; indie‑electro blend"
+  },
+  {
+   "uri": "spotify:track:43QcY6QM8NxPERJA1uzaKk",
+   "name": "Fool",
+   "artists": [
+    "Mouth Culture"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 38251,
+   "tags": [
+    "alternative rock",
+    "indie",
+    "british",
+    "mexico",
+    "Bands seen Live"
+   ],
+   "reason": "scene drop; alt rock anthem"
+  },
+  {
+   "uri": "spotify:track:66e9f1jgf7Pnr88SGTPSvZ",
+   "name": "Meadow Breeze",
+   "artists": [
+    "JESSE",
+    "GNOD IAD",
+    "Posple"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.0986122886681096,
+   "listeners": 269336,
+   "tags": [
+    "electro",
+    "electronic",
+    "finnish",
+    "synthpop",
+    "punk rock"
+   ],
+   "reason": "fresh 17d; bedroom pop electronica"
+  },
+  {
+   "uri": "spotify:track:59y79eLNgcc844i2dRGqsL",
+   "name": "Fading Summer - Forest Stream Version",
+   "artists": [
+    "JESSE",
+    "GNOD IAD",
+    "Posple"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.0986122886681096,
+   "listeners": 269336,
+   "tags": [
+    "electro",
+    "electronic",
+    "finnish",
+    "synthpop",
+    "punk rock"
+   ],
+   "reason": "fresh 10d; mellow bedroom remix"
+  },
+  {
+   "uri": "spotify:track:3guZtDkTLXvu3U21S8NUfJ",
+   "name": "Paighaam",
+   "artists": [
+    "JalRaj"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 11223,
+   "tags": [
+    "Hindi",
+    "indie",
+    "All"
+   ],
+   "reason": "fresh 17d; hindi indie vibe"
+  },
+  {
+   "uri": "spotify:track:4rbKtilX985FyoAnHrzCdH",
+   "name": "Breather",
+   "artists": [
+    "Chapterhouse"
+   ],
+   "release_date": "1990",
+   "kind": "deep cut",
+   "source": "same scene as Slowdive",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.528234939845035,
+   "listeners": 378718,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "indie",
+    "space rock",
+    "british"
+   ],
+   "reason": "shoegaze classic; dreamy textures"
+  },
+  {
+   "uri": "spotify:track:7FapX1px1HQt88qhXKt3Qv",
+   "name": "Mesmerise",
+   "artists": [
+    "Chapterhouse"
+   ],
+   "release_date": "1989",
+   "kind": "deep cut",
+   "source": "same scene as Slowdive",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.528234939845035,
+   "listeners": 378718,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "indie",
+    "space rock",
+    "british"
+   ],
+   "reason": "shoegaze classic; ethereal layers"
+  },
+  {
+   "uri": "spotify:track:7mneRO01pJtLWlIiSptL9d",
+   "name": "Scenic",
+   "artists": [
+    "Ozean"
+   ],
+   "release_date": "1993-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Slowdive",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.282438775824339,
+   "listeners": 131135,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "indie",
+    "90s",
+    "indie rock"
+   ],
+   "reason": "shoegaze gem; atmospheric"
+  },
+  {
+   "uri": "spotify:track:7BzsldUSmzrW46iea9UFVn",
+   "name": "Porcelain",
+   "artists": [
+    "Ozean"
+   ],
+   "release_date": "1993-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Slowdive",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.282438775824339,
+   "listeners": 131135,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "indie",
+    "90s",
+    "indie rock"
+   ],
+   "reason": "shoegaze gem; serene tones"
+  },
+  {
+   "uri": "spotify:track:2gF3wvkKkkuAXGFzAPUBSa",
+   "name": "Go and Come Back",
+   "artists": [
+    "Fleeting Joys"
+   ],
+   "release_date": "2006-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Slowdive",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.2230296275528516,
+   "listeners": 259399,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "newgaze",
+    "ambient",
+    "indie"
+   ],
+   "reason": "shoegaze deep cut; lush soundscape"
+  },
+  {
+   "uri": "spotify:track:5xVUIGxqDzq3Ba4ujCXvXF",
+   "name": "Kiss a Girl in Black",
+   "artists": [
+    "Fleeting Joys"
+   ],
+   "release_date": "2019-07-12",
+   "kind": "deep cut",
+   "source": "same scene as Slowdive",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.2230296275528516,
+   "listeners": 259399,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "newgaze",
+    "ambient",
+    "indie"
+   ],
+   "reason": "shoegaze deep cut; dark romance"
+  },
+  {
+   "uri": "spotify:track:4TLJNON6mZLpfZX3g4Oh8B",
+   "name": "IN THE AIR",
+   "artists": [
+    "DESTIN CONRAD"
+   ],
+   "release_date": "2021-03-05",
+   "kind": "deep cut",
+   "source": "same scene as SZA",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 1.4059323780100466,
+   "listeners": 369099,
+   "tags": [
+    "rnb",
+    "soul",
+    "indie",
+    "pop",
+    "USA"
+   ],
+   "reason": "deep rnb soul; smooth vocals"
+  },
+  {
+   "uri": "spotify:track:3qE98sHohjBGmohgKOSK01",
+   "name": "EXCITED!",
+   "artists": [
+    "DESTIN CONRAD"
+   ],
+   "release_date": "2021-03-05",
+   "kind": "deep cut",
+   "source": "same scene as SZA",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 1.4059323780100466,
+   "listeners": 369099,
+   "tags": [
+    "rnb",
+    "soul",
+    "indie",
+    "pop",
+    "USA"
+   ],
+   "reason": "deep rnb soul; upbeat vibe"
+  },
+  {
+   "uri": "spotify:track:4TVTbdNZtCJEhibH231GxQ",
+   "name": "They Don't Know",
+   "artists": [
+    "Jon B."
+   ],
+   "release_date": "1997-09-16",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 1.0813135507197467,
+   "listeners": 350973,
+   "tags": [
+    "rnb",
+    "soul",
+    "jon b",
+    "male vocalists",
+    "Blue-Eyed Soul"
+   ],
+   "reason": "deep rnb; classic smoothness"
+  },
+  {
+   "uri": "spotify:track:7wYhcfgPUyML3FKfLwvBwk",
+   "name": "Calling On You",
+   "artists": [
+    "Jon B."
+   ],
+   "release_date": "2001-03-13",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 1.0813135507197467,
+   "listeners": 350973,
+   "tags": [
+    "rnb",
+    "soul",
+    "jon b",
+    "male vocalists",
+    "Blue-Eyed Soul"
+   ],
+   "reason": "deep rnb; heartfelt croon"
+  },
+  {
+   "uri": "spotify:track:6OpU3cvY19M2hFxTbLKy5L",
+   "name": "Juno",
+   "artists": [
+    "Choker"
+   ],
+   "release_date": "2018-08-03",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 1.0631411434498403,
+   "listeners": 340516,
+   "tags": [
+    "rnb",
+    "Hip-Hop",
+    "Grunge",
+    "alternative rnb",
+    "punk"
+   ],
+   "reason": "deep rnb‑hiphop; jazzy flow"
+  },
+  {
+   "uri": "spotify:track:0mYslGmbnkbxuyr0ISIYtB",
+   "name": "Lucky",
+   "artists": [
+    "Choker"
+   ],
+   "release_date": "2019-02-08",
+   "kind": "deep cut",
+   "source": "same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 1.0631411434498403,
+   "listeners": 340516,
+   "tags": [
+    "rnb",
+    "Hip-Hop",
+    "Grunge",
+    "alternative rnb",
+    "punk"
+   ],
+   "reason": "deep rnb‑hiphop; catchy hook"
+  },
+  {
+   "uri": "spotify:track:6w6upjTE1mYI3fnXd1QAsJ",
+   "name": "Amar",
+   "artists": [
+    "Prabh Deep"
+   ],
+   "release_date": "2019-06-19",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.1430029471088794,
+   "listeners": 15581,
+   "tags": [
+    "Desi Hip-Hop",
+    "rap",
+    "hip hop",
+    "Hip-Hop",
+    "Punjabi"
+   ],
+   "reason": "desi hip‑hop; gritty lyricism"
+  },
+  {
+   "uri": "spotify:track:4EBQ9JamSD7TPpNAtfBhwi",
+   "name": "Mystery Girl",
+   "artists": [
+    "Housecall"
+   ],
+   "release_date": "2018-07-10",
+   "kind": "deep cut",
+   "source": "same scene as Malcolm Todd",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 1.188248558134032,
+   "listeners": 279452,
+   "tags": [
+    "indie",
+    "USA",
+    "bedroom pop"
+   ],
+   "reason": "bedroom pop; indie USA charm"
+  },
+  {
+   "uri": "spotify:track:28eja7bcyzVjGqdce69Yj2",
+   "name": "A Flower Of The Ground",
+   "artists": [
+    "Seventeen Years Old And Berlin Wall"
+   ],
+   "release_date": "2017-04-05",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.60674721571894,
+   "listeners": 76477,
+   "tags": [
+    "dream pop",
+    "shoegaze",
+    "japanese",
+    "J-rock",
+    "indie rock"
+   ],
+   "reason": "dream pop; Berlin wall vibe"
+  },
+  {
+   "uri": "spotify:track:4INz0XBe0JgMNYXBmcPpqV",
+   "name": "Prism",
+   "artists": [
+    "Seventeen Years Old And Berlin Wall"
+   ],
+   "release_date": "2017-04-05",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.60674721571894,
+   "listeners": 76477,
+   "tags": [
+    "dream pop",
+    "shoegaze",
+    "japanese",
+    "J-rock",
+    "indie rock"
+   ],
+   "reason": "dream pop; prism of sound"
+  },
+  {
+   "uri": "spotify:track:67wiIvRCnoDwUYc54k614B",
+   "name": "Beggars & Hangers-On",
+   "artists": [
+    "Slash's Snakepit"
+   ],
+   "release_date": "1995-02-14",
+   "kind": "deep cut",
+   "source": "same scene as Guns N' Roses",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 2.1677230342740077,
+   "listeners": 218546,
+   "tags": [
+    "hard rock",
+    "blues rock",
+    "rock",
+    "classic rock",
+    "rock n roll"
+   ],
+   "reason": "hard rock classic; Slash energy"
+  },
+  {
+   "uri": "spotify:track:4JiDg5mpadcwg8zWx0bqQz",
+   "name": "Neither Can I",
+   "artists": [
+    "Slash's Snakepit"
+   ],
+   "release_date": "1995-02-14",
+   "kind": "deep cut",
+   "source": "same scene as Guns N' Roses",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 2.1677230342740077,
+   "listeners": 218546,
+   "tags": [
+    "hard rock",
+    "blues rock",
+    "rock",
+    "classic rock",
+    "rock n roll"
+   ],
+   "reason": "hard rock classic; bluesy riff"
+  },
+  {
+   "uri": "spotify:track:0febwTwLDSZzrt46i1RBF5",
+   "name": "Ishqa Ve",
+   "artists": [
+    "Zeeshan Ali",
+    "Yuvraj Tung",
+    "Sandeep Aulakh",
+    "Honey Dhillon"
+   ],
+   "release_date": "2025-08-20",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 3.1421646859860943,
+   "listeners": 26435,
+   "tags": [
+    "Ghazal",
+    "Punjabi",
+    "urdu",
+    "pakistan",
+    "Nazm"
+   ],
+   "reason": "deep ghazal; indie fusion"
+  },
+  {
+   "uri": "spotify:track:05Xd5LJpv6cKDUavCg2EWh",
+   "name": "Sajna da Dil Torya",
+   "artists": [
+    "Zeeshan Ali"
+   ],
+   "release_date": "2024-10-02",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 3.1421646859860943,
+   "listeners": 26435,
+   "tags": [
+    "Ghazal",
+    "Punjabi",
+    "urdu",
+    "pakistan",
+    "Nazm"
+   ],
+   "reason": "deep ghazal; emotive vocals"
+  },
+  {
+   "uri": "spotify:track:28Rpdw01WjsAKer8ZuEwo6",
+   "name": "Jalte Diye",
+   "artists": [
+    "Anweshaa",
+    "Vineet Singh",
+    "Harshdeep Kaur",
+    "Shabab Sabri"
+   ],
+   "release_date": "2015-10-10",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 5764,
+   "tags": [
+    "Hindi",
+    "female vocalist",
+    "india",
+    "bollywood",
+    "Bengali Playback"
+   ],
+   "reason": "deep Hindi; female voice"
+  },
+  {
+   "uri": "spotify:track:2gSStdQgm0sWTzPj802YB5",
+   "name": "Jodi Tare Nai Chini Go",
+   "artists": [
+    "Anweshaa"
+   ],
+   "release_date": "2018-06-25",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 5764,
+   "tags": [
+    "Hindi",
+    "female vocalist",
+    "india",
+    "bollywood",
+    "Bengali Playback"
+   ],
+   "reason": "deep Hindi; nostalgic melody"
+  },
+  {
+   "uri": "spotify:track:3hcTFOmxAUSOpZFsmOXEXU",
+   "name": "The Me Who I Lost in You , Pt.2",
+   "artists": [
+    "Rishi Kumar"
+   ],
+   "release_date": "2024-05-21",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.8414576000220679,
+   "listeners": 4224,
+   "tags": [
+    "india"
+   ],
+   "reason": "deep indie; introspective lyrics"
+  },
+  {
+   "uri": "spotify:track:1JelKGBph8gon106Wqjwu2",
+   "name": "Jab Tum Miley",
+   "artists": [
+    "Abhilasha Sinha"
+   ],
+   "release_date": "2021-03-10",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.8358369015587003,
+   "listeners": 4663,
+   "tags": [
+    "indie pop",
+    "Indian"
+   ],
+   "reason": "deep indie pop; Indian flair"
+  },
+  {
+   "uri": "spotify:track:0B7FbDb0GQxMX5KSXGv3sg",
+   "name": "Tum Ho Yahaan",
+   "artists": [
+    "Abhilasha Sinha"
+   ],
+   "release_date": "2019-06-12",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.8358369015587003,
+   "listeners": 4663,
+   "tags": [
+    "indie pop",
+    "Indian"
+   ],
+   "reason": "deep indie pop; gentle vibe"
+  },
+  {
+   "uri": "spotify:track:7F2wxrc0bHjCQbBvESQBXY",
+   "name": "Raat Ke Dhai Baje",
+   "artists": [
+    "Suresh Wadkar",
+    "Rekha Bhardwaj",
+    "Sunidhi Chauhan",
+    "Kunal Ganjawala"
+   ],
+   "release_date": "2009-07-06",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 35322,
+   "tags": [
+    "Indian",
+    "mantra",
+    "Hindi",
+    "Soundtrack",
+    "india"
+   ],
+   "reason": "deep mantra; soothing chant"
+  },
+  {
+   "uri": "spotify:track:5c3mUtkS8FvumKaVkcpB0H",
+   "name": "Baby Doll",
+   "artists": [
+    "Meet Bros Anjjan",
+    "Kanika Kapoor"
+   ],
+   "release_date": "2014-02-28",
+   "kind": "deep cut",
+   "source": "same scene as Vishal-Shekhar",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9291617062383857,
+   "listeners": 67497,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishal-Shekhar"
+  },
+  {
+   "uri": "spotify:track:6XjJXPP3UiGtAQpYkD01c0",
+   "name": "Chittiyaan Kalaiyaan",
+   "artists": [
+    "Meet Bros Anjjan",
+    "Kanika Kapoor",
+    "Kumaar"
+   ],
+   "release_date": "2015-01-09",
+   "kind": "deep cut",
+   "source": "same scene as Vishal-Shekhar",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9291617062383857,
+   "listeners": 67497,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishal-Shekhar"
+  },
+  {
+   "uri": "spotify:track:4YMakC2ZN2FPdMTJgFsu6r",
+   "name": "Antillia (in Chromatic Aberration)",
+   "artists": [
+    "Artificial Brain"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 41449,
+   "tags": [
+    "Technical Death Metal",
+    "death metal",
+    "Blackened Death Metal",
+    "progressive death metal",
+    "Brutal Death Metal"
+   ],
+   "reason": "scene drop; technical death metal showcase"
+  },
+  {
+   "uri": "spotify:track:2QxODPfzF1MM3NW7R0MAWQ",
+   "name": "Water for Nothing",
+   "artists": [
+    "Glom"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 55370,
+   "tags": [
+    "indie rock",
+    "USA",
+    "indie",
+    "alternative",
+    "american"
+   ],
+   "reason": "scene drop; indie rock drive"
+  },
+  {
+   "uri": "spotify:track:6vpxOX9PjO0DSuaJFD5rlr",
+   "name": "Low Roader",
+   "artists": [
+    "Opus Kink"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 65031,
+   "tags": [
+    "post-punk",
+    "Crank wave",
+    "art punk",
+    "indie rock",
+    "post-brexit new wave"
+   ],
+   "reason": "scene drop; post‑punk vibe"
+  },
+  {
+   "uri": "spotify:track:4P9NqrfzWPyfQPF1FcfdF7",
+   "name": "HUM AISE NAHI THE",
+   "artists": [
+    "The Siege"
+   ],
+   "release_date": "2026-11-02",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 13614,
+   "tags": [
+    "hiphop",
+    "Progressive rock",
+    "Power metal",
+    "Progressive metal",
+    "Indian"
+   ],
+   "reason": "scene drop; hip‑hop‑rock fusion"
+  },
+  {
+   "uri": "spotify:track:3zELTPsqvkIPFna2lMVSua",
+   "name": "Easy",
+   "artists": [
+    "Khloe Rose"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 79648,
+   "tags": [
+    "american",
+    "funk_add_to_lidarr_batch_15"
+   ],
+   "reason": "scene drop; funk groove"
+  },
+  {
+   "uri": "spotify:track:1PyJut76hFQFRZfMXbRJFl",
+   "name": "Last Lonely Winter",
+   "artists": [
+    "The Record Company"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 123663,
+   "tags": [
+    "blues rock",
+    "All",
+    "United States",
+    "rock",
+    "my top songs"
+   ],
+   "reason": "scene drop; blues rock mood"
+  },
+  {
+   "uri": "spotify:track:1liFhcaosElQMjDbO6IIe2",
+   "name": "LAID IT DOWN",
+   "artists": [
+    "Lido"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/electronicmusic",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 130848,
+   "tags": [
+    "future bass",
+    "jersey club",
+    "wonky",
+    "neon",
+    "electronic"
+   ],
+   "reason": "scene drop; future bass energy"
+  },
+  {
+   "uri": "spotify:track:0UzMjaqRdm5SSEtPkH6dPz",
+   "name": "Tillamook",
+   "artists": [
+    "Orca"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 131121,
+   "tags": [
+    "Old school Hardcore",
+    "hardcore",
+    "breakbeat",
+    "jungle",
+    "psytrance"
+   ],
+   "reason": "scene drop; hardcore blast"
+  },
+  {
+   "uri": "spotify:track:6lcF4J0UWTquXkO66ScldT",
+   "name": "Taurus",
+   "artists": [
+    "Peel Dream Magazine"
+   ],
+   "release_date": "2026-11-11",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 164267,
+   "tags": [
+    "indie pop",
+    "dream pop",
+    "shoegaze",
+    "indie",
+    "indie rock"
+   ],
+   "reason": "scene drop; dreamy indie pop"
+  },
+  {
+   "uri": "spotify:track:0EfXLa6z8XuN7r4TAQ8Nsk",
+   "name": "Circles",
+   "artists": [
+    "Velvet"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "scene drop",
+   "source": "posted on r/indieheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 238490,
+   "tags": [
+    "dance",
+    "pop",
+    "swedish",
+    "female vocalists",
+    "eurodance"
+   ],
+   "reason": "scene drop; dance‑pop polish"
+  }
+ ],
+ "candidates": 59
+}
