@@ -1,0 +1,974 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:0uZxcBcrkBY5ESD2T9upKr",
+   "name": "Humsafar",
+   "artists": [
+    "Vishalrc"
+   ],
+   "release_date": "2026-11-03",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 3.3209343818392303,
+   "listeners": 3595,
+   "tags": [],
+   "reason": "fresh 14d; fits indie dudududududu vibe"
+  },
+  {
+   "uri": "spotify:track:2TccyC4TiNmH8Q0rL8UHYG",
+   "name": "Pukaar",
+   "artists": [
+    "Muaz Sattar",
+    "MRKLE"
+   ],
+   "release_date": "2026-03-29",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 2.1338357900311946,
+   "listeners": 1601,
+   "tags": [],
+   "reason": "deep cut 233d; indie dudududududu vibe"
+  },
+  {
+   "uri": "spotify:track:4ojpoZ8zANNxgTCefbHhMz",
+   "name": "Beliya",
+   "artists": [
+    "Muaz Sattar"
+   ],
+   "release_date": "2026-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 2.1338357900311946,
+   "listeners": 1601,
+   "tags": [],
+   "reason": "deep cut 320d; indie dudududududu vibe"
+  },
+  {
+   "uri": "spotify:track:1rDtJFzpEbp5NPvysQRoQH",
+   "name": "Ghughuti Na Basaa",
+   "artists": [
+    "Rahul Ram"
+   ],
+   "release_date": "2026-10-27",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3322,
+   "tags": [
+    "Hindi"
+   ],
+   "reason": "fresh 21d; hindi indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:6Vo2ghd0ml2DXPOlJpfJ4X",
+   "name": "Ankhiyan Mein Lorwa",
+   "artists": [
+    "Sapna Awasthi"
+   ],
+   "release_date": "2026-11-02",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4963,
+   "tags": [
+    "female vocalists",
+    "Hindi",
+    "india",
+    "bollywood"
+   ],
+   "reason": "fresh 15d; female vocalists, hindi indie"
+  },
+  {
+   "uri": "spotify:track:0ZTph7eTBhbAzYw8IIMBzx",
+   "name": "Magazine",
+   "artists": [
+    "V Don",
+    "WhoisBravy",
+    "Hobx"
+   ],
+   "release_date": "2026-11-16",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 17488,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "instrumental hip-hop",
+    "hip hop",
+    "new york"
+   ],
+   "reason": "scene drop 1d; rap hip‑hop fresh"
+  },
+  {
+   "uri": "spotify:track:15vcBRyEkUZkH8xpGs35xe",
+   "name": "WHERE R U",
+   "artists": [
+    "Alistair Alvin",
+    "Samar Jafri"
+   ],
+   "release_date": "2026-04-03",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.3751387644523794,
+   "listeners": 2960,
+   "tags": [],
+   "reason": "deep cut 228d; indie dudududududu vibe"
+  },
+  {
+   "uri": "spotify:track:6OpTqCaqlmQXhq2CA81YYG",
+   "name": "Lafz 2.0",
+   "artists": [
+    "The Skinny guy",
+    "Jayyke"
+   ],
+   "release_date": "2024-05-02",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.2340212950730862,
+   "listeners": 1642,
+   "tags": [],
+   "reason": "deep cut 929d; indie dudududududu vibe"
+  },
+  {
+   "uri": "spotify:track:59UCZtizbjxYbDZwgYNh0l",
+   "name": "MANN",
+   "artists": [
+    "The Skinny guy",
+    "Jayyke"
+   ],
+   "release_date": "2025-01-17",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.2340212950730862,
+   "listeners": 1642,
+   "tags": [],
+   "reason": "deep cut 669d; indie dudududududu vibe"
+  },
+  {
+   "uri": "spotify:track:7IFCcd828FilJ1S7wY2dpX",
+   "name": "Kinaara",
+   "artists": [
+    "Samr8",
+    "SUPERBOY"
+   ],
+   "release_date": "2024-09-25",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.42812081723695,
+   "listeners": 4618,
+   "tags": [],
+   "reason": "deep cut 783d; indie dudududududu vibe"
+  },
+  {
+   "uri": "spotify:track:38Zmt01MBLIBFyazLPTdSx",
+   "name": "Mogambo",
+   "artists": [
+    "Nazz"
+   ],
+   "release_date": "2026-11-17",
+   "kind": "scene drop",
+   "source": "posted on r/IndianHipHopHeads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 56005,
+   "tags": [
+    "Garage Rock",
+    "Psychedelic Rock",
+    "psychedelic",
+    "60s",
+    "rock"
+   ],
+   "reason": "scene drop 0d; garage rock psychedelic"
+  },
+  {
+   "uri": "spotify:track:4wD4dVTWqlgnCnw0OpjsBZ",
+   "name": "I SWEAR TO GOD",
+   "artists": [
+    "GODHANDUSA"
+   ],
+   "release_date": "2026-11-04",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 80101,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "trap",
+    "phonk",
+    "dark trap"
+   ],
+   "reason": "scene drop 13d; rap hip‑hop fresh"
+  },
+  {
+   "uri": "spotify:track:2x7DosbmnUWnYyeXlh73OP",
+   "name": "LAKEHOUSE. ft. Future.",
+   "artists": [
+    "YFN Lucci",
+    "Future"
+   ],
+   "release_date": "2026-11-16",
+   "kind": "scene drop",
+   "source": "posted on r/hiphopheads",
+   "cluster": null,
+   "sim": 0.0,
+   "listeners": 261867,
+   "tags": [
+    "rap",
+    "hip hop",
+    "Dirty South",
+    "Hip-Hop",
+    "trap"
+   ],
+   "reason": "scene drop 1d; rap hip‑hop fresh"
+  },
+  {
+   "uri": "spotify:track:2suZbeOjoyIh2xf5ry1AmV",
+   "name": "Mystery Girl (Revamped)",
+   "artists": [
+    "Housecall"
+   ],
+   "release_date": "2019-07-22",
+   "kind": "deep cut",
+   "source": "same scene as Malcolm Todd",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 1.193422579086375,
+   "listeners": 279452,
+   "tags": [
+    "indie",
+    "USA",
+    "bedroom pop"
+   ],
+   "reason": "deep cut 2675d; bedroom pop revamp"
+  },
+  {
+   "uri": "spotify:track:0gTEvnqaTPmrDvzbKZtQuw",
+   "name": "The Ballad Of Jayne",
+   "artists": [
+    "L.A. Guns"
+   ],
+   "release_date": "1989-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Guns N' Roses",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 1.1832294634626697,
+   "listeners": 348224,
+   "tags": [
+    "hard rock",
+    "hair metal",
+    "glam rock",
+    "80s",
+    "Glam Metal"
+   ],
+   "reason": "deep cut 13834d; hard rock classic"
+  },
+  {
+   "uri": "spotify:track:4AWJ4Zwe5kHiQfUtrnFsA6",
+   "name": "Never Enough",
+   "artists": [
+    "L.A. Guns"
+   ],
+   "release_date": "1989-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Guns N' Roses",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 1.1832294634626697,
+   "listeners": 348224,
+   "tags": [
+    "hard rock",
+    "hair metal",
+    "glam rock",
+    "80s",
+    "Glam Metal"
+   ],
+   "reason": "deep cut 13834d; hard rock classic"
+  },
+  {
+   "uri": "spotify:track:4oZnV1W54b1TIn96i0KIwV",
+   "name": "Let Go",
+   "artists": [
+    "Duskus"
+   ],
+   "release_date": "2022-04-21",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.050776670899689,
+   "listeners": 274912,
+   "tags": [
+    "UK",
+    "electronic",
+    "future house",
+    "trap",
+    "vaporwave"
+   ],
+   "reason": "deep cut 1671d; uk electronic fresh"
+  },
+  {
+   "uri": "spotify:track:2y8USOrYuvaz4BqN9guAt4",
+   "name": "Cut",
+   "artists": [
+    "Duskus"
+   ],
+   "release_date": "2023-11-10",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.050776670899689,
+   "listeners": 274912,
+   "tags": [
+    "UK",
+    "electronic",
+    "future house",
+    "trap",
+    "vaporwave"
+   ],
+   "reason": "deep cut 1103d; uk electronic fresh"
+  },
+  {
+   "uri": "spotify:track:7q584VOAZLMPaIQ9pedKFl",
+   "name": "Both Of Us",
+   "artists": [
+    "Jayda G"
+   ],
+   "release_date": "2020-05-26",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9979559894165198,
+   "listeners": 242408,
+   "tags": [
+    "House",
+    "electronic",
+    "Canadian",
+    "techno",
+    "deep house"
+   ],
+   "reason": "deep cut 2366d; house electronic fresh"
+  },
+  {
+   "uri": "spotify:track:03vkICPhl5N7CFmasxCERG",
+   "name": "In Your Room",
+   "artists": [
+    "Airiel"
+   ],
+   "release_date": "2023-11-03",
+   "kind": "deep cut",
+   "source": "same scene as Slowdive",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.0389371209049296,
+   "listeners": 344335,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "indie",
+    "post-rock",
+    "dreampop"
+   ],
+   "reason": "deep cut 1110d; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:28afz1iY04Elvc7YhHDYTt",
+   "name": "Your Lips, My Mouth",
+   "artists": [
+    "Airiel"
+   ],
+   "release_date": "2017-10-13",
+   "kind": "deep cut",
+   "source": "same scene as Slowdive",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.0389371209049296,
+   "listeners": 344335,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "indie",
+    "post-rock",
+    "dreampop"
+   ],
+   "reason": "deep cut 3322d; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:1InISRMCybNYPyYDRDF5X3",
+   "name": "GOODLUCK",
+   "artists": [
+    "Javi Vera"
+   ],
+   "release_date": "2024-07-10",
+   "kind": "deep cut",
+   "source": "same scene as Malcolm Todd",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.7159812385595767,
+   "listeners": 72540,
+   "tags": [
+    "new wave",
+    "indie pop",
+    "indie rock",
+    "Funk Rock",
+    "alternative rnb"
+   ],
+   "reason": "deep cut 860d; new wave indie pop"
+  },
+  {
+   "uri": "spotify:track:3Mb4hGGHYwwi6whuyq87tc",
+   "name": "SOFALOVE",
+   "artists": [
+    "Javi Vera"
+   ],
+   "release_date": "2024-07-10",
+   "kind": "deep cut",
+   "source": "same scene as Malcolm Todd",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.7159812385595767,
+   "listeners": 72540,
+   "tags": [
+    "new wave",
+    "indie pop",
+    "indie rock",
+    "Funk Rock",
+    "alternative rnb"
+   ],
+   "reason": "deep cut 860d; new wave indie pop"
+  },
+  {
+   "uri": "spotify:track:1XrLgICxJEqkgDmiuANWC7",
+   "name": "i'd find you",
+   "artists": [
+    "phendste"
+   ],
+   "release_date": "2022-08-12",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.7905737713691843,
+   "listeners": 133353,
+   "tags": [
+    "bedroom pop",
+    "pop",
+    "bedroom rnb"
+   ],
+   "reason": "deep cut 1558d; bedroom pop pop"
+  },
+  {
+   "uri": "spotify:track:13HOZMEkx4y23rnN7OgqyB",
+   "name": "no flowers",
+   "artists": [
+    "phendste"
+   ],
+   "release_date": "2023-10-27",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.7905737713691843,
+   "listeners": 133353,
+   "tags": [
+    "bedroom pop",
+    "pop",
+    "bedroom rnb"
+   ],
+   "reason": "deep cut 1117d; bedroom pop pop"
+  },
+  {
+   "uri": "spotify:track:4VGkU4t4sQEtuI1N3fyfYS",
+   "name": "Love Me Again",
+   "artists": [
+    "Samr8",
+    "Mitraz"
+   ],
+   "release_date": "2022-06-13",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.42812081723695,
+   "listeners": 4618,
+   "tags": [],
+   "reason": "deep cut 1618d; indie dudududududu vibe"
+  },
+  {
+   "uri": "spotify:track:1te4HW2IoJbVIQFQYaPJjQ",
+   "name": "Lalbaugcha Raja",
+   "artists": [
+    "Dhruvan Moorthy",
+    "Sneha Mahadik",
+    "Vipul Shivalkar",
+    "Tejas Padave"
+   ],
+   "release_date": "2024-09-04",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 240,
+   "tags": [
+    "Hindi"
+   ],
+   "reason": "deep cut 804d; hindi indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:2Ap6imUd7E0IzwS8WQjDVB",
+   "name": "Mumbaicha Raja",
+   "artists": [
+    "Dhruvan Moorthy",
+    "Tejas Padave",
+    "Vipul Shivalkar"
+   ],
+   "release_date": "2026-09-08",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 240,
+   "tags": [
+    "Hindi"
+   ],
+   "reason": "deep cut 70d; hindi indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:5C5YYszCNSqvMeXOEqonaC",
+   "name": "Huttidare Kannada",
+   "artists": [
+    "Hamsalekha",
+    "Rajkumar"
+   ],
+   "release_date": "1993-04-16",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 1341,
+   "tags": [
+    "kollywood"
+   ],
+   "reason": "deep cut 12268d; kollywood classic"
+  },
+  {
+   "uri": "spotify:track:1wbUMMWBRQAxrSrFUhMnVR",
+   "name": "Channe Ke Khet Mein",
+   "artists": [
+    "Anand-Milind",
+    "Poornima"
+   ],
+   "release_date": "1994-04-22",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4047,
+   "tags": [],
+   "reason": "deep cut 11897d; classic indie"
+  },
+  {
+   "uri": "spotify:track:6wG9C6anlVmObXsjF74pk3",
+   "name": "Baani Gondu Elle",
+   "artists": [
+    "Rajkumar"
+   ],
+   "release_date": "2023-03-27",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 2177,
+   "tags": [
+    "Soundtrack",
+    "Hindi",
+    "Indian",
+    "india",
+    "annavru"
+   ],
+   "reason": "deep cut 1331d; hindi soundtrack indie"
+  },
+  {
+   "uri": "spotify:track:4RlzrSPoT64ZlezASTLMie",
+   "name": "Kanada Raja Pandharicha",
+   "artists": [
+    "Sudhir Phadke",
+    "Vasantrao Deshpande"
+   ],
+   "release_date": "1970-12-31",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 2333,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "marathi"
+   ],
+   "reason": "deep cut 20410d; indian hindi classic"
+  },
+  {
+   "uri": "spotify:track:4D6IM9HPYRnsohLFgWeD8w",
+   "name": "Dehachi Tijori - Sudhir Phadke",
+   "artists": [
+    "Sudhir Phadke"
+   ],
+   "release_date": "1995-03-31",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 2333,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "marathi"
+   ],
+   "reason": "deep cut 11554d; indian hindi classic"
+  },
+  {
+   "uri": "spotify:track:7FyFFwn1fGQ36cIgN5EAis",
+   "name": "Reh Gaya Main Kalla",
+   "artists": [
+    "raaj"
+   ],
+   "release_date": "2023-09-03",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3164,
+   "tags": [
+    "Hindi"
+   ],
+   "reason": "deep cut 1171d; hindi indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:2Hc1bqpMiQy16jbSzyflFd",
+   "name": "Din Jaa Raha Hai",
+   "artists": [
+    "raaj",
+    "Atharv"
+   ],
+   "release_date": "2024-09-11",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3164,
+   "tags": [
+    "Hindi"
+   ],
+   "reason": "deep cut 797d; hindi indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:5rQLRMzIHjhjD0vtsEA5Ge",
+   "name": "Oonchi Hai Building",
+   "artists": [
+    "Poornima",
+    "Anu Malik"
+   ],
+   "release_date": "1996-11-07",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4039,
+   "tags": [
+    "Hindi",
+    "india",
+    "chutney",
+    "bollywood"
+   ],
+   "reason": "deep cut 10967d; hindi india indie"
+  },
+  {
+   "uri": "spotify:track:6cZ7j1QO57EqLPJbVKVXrm",
+   "name": "Fakira",
+   "artists": [
+    "Sanam Puri"
+   ],
+   "release_date": "2019-06-06",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4897,
+   "tags": [
+    "Indipop",
+    "Hindi"
+   ],
+   "reason": "deep cut 2721d; indipop hindi indie"
+  },
+  {
+   "uri": "spotify:track:5xJD9iDQV4yDbagNGmJOKN",
+   "name": "Main Aai Hoon Up Bihar Lootne",
+   "artists": [
+    "Sapna Awasthi",
+    "Chetan Shashitaal"
+   ],
+   "release_date": "1999-09-11",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4963,
+   "tags": [
+    "female vocalists",
+    "Hindi",
+    "india",
+    "bollywood"
+   ],
+   "reason": "deep cut 9929d; female vocalists hindi indie"
+  },
+  {
+   "uri": "spotify:track:4FqjLKPwOcp22gKB4Ux5UD",
+   "name": "Tarasti Hain Nigaahain (Galat Fehmi)",
+   "artists": [
+    "Rishabh"
+   ],
+   "release_date": "2021-03-17",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 5363,
+   "tags": [
+    "covers",
+    "Hindi",
+    "Punjabi"
+   ],
+   "reason": "deep cut 2071d; hindi covers indie"
+  },
+  {
+   "uri": "spotify:track:2vP8Frr7MNTLYCK37cit1K",
+   "name": "Akhiyaan Da Surma (Lokan Ton Chhuppa Ke Rakhin)",
+   "artists": [
+    "Rishabh",
+    "Poorva Thakur"
+   ],
+   "release_date": "2021-07-20",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 5363,
+   "tags": [
+    "covers",
+    "Hindi",
+    "Punjabi"
+   ],
+   "reason": "deep cut 1946d; hindi covers indie"
+  },
+  {
+   "uri": "spotify:track:07NlpHUFQN9W1ZFJ1ITawl",
+   "name": "Main Bola Hey!",
+   "artists": [
+    "Karthik Rao"
+   ],
+   "release_date": "2019-05-23",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 1.045327646117569,
+   "listeners": 7132,
+   "tags": [
+    "Soundtrack",
+    "acoustic",
+    "TVF",
+    "india"
+   ],
+   "reason": "deep cut 2735d; soundtrack acoustic indie"
+  },
+  {
+   "uri": "spotify:track:3efEocziYjASsr8RojWERn",
+   "name": "Bing Bing Boo!",
+   "artists": [
+    "Yashraj Mukhate",
+    "Rashmeet Kaur",
+    "Kisna"
+   ],
+   "release_date": "2021-07-05",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 6773,
+   "tags": [
+    "Indian",
+    "Hindi"
+   ],
+   "reason": "deep cut 1961d; indian hindi indie"
+  },
+  {
+   "uri": "spotify:track:5JPWH4s8MuHymY00XBBVLH",
+   "name": "Mann Dhaaga",
+   "artists": [
+    "Yashraj Mukhate",
+    "Jasleen Royal",
+    "Amit Trivedi"
+   ],
+   "release_date": "2024-02-28",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 6773,
+   "tags": [
+    "Indian",
+    "Hindi"
+   ],
+   "reason": "deep cut 993d; indian hindi indie"
+  },
+  {
+   "uri": "spotify:track:7gAyu0od48mkaCw1laPKVC",
+   "name": "Naagin",
+   "artists": [
+    "Vayu",
+    "Aastha Gill",
+    "AKASA",
+    "Puri"
+   ],
+   "release_date": "2019-10-17",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.8643857628222594,
+   "listeners": 17679,
+   "tags": [],
+   "reason": "deep cut 2588d; hindi indie"
+  },
+  {
+   "uri": "spotify:track:0defKES0cQIsig27CpfPWx",
+   "name": "Baatein Karo",
+   "artists": [
+    "Vayu"
+   ],
+   "release_date": "2020-03-04",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.8643857628222594,
+   "listeners": 17679,
+   "tags": [],
+   "reason": "deep cut 2449d; hindi indie"
+  },
+  {
+   "uri": "spotify:track:0zlsXumKe7ymS1ANu5TDZP",
+   "name": "Galliyan (Unplugged)",
+   "artists": [
+    "Shraddha Kapoor",
+    "Ankit Tiwari",
+    "Manoj Muntashir"
+   ],
+   "release_date": "2014-05-28",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7489,
+   "tags": [
+    "Soundtrack",
+    "Hindi",
+    "Indian",
+    "actress",
+    "playback"
+   ],
+   "reason": "deep cut 4556d; hindi soundtrack indie"
+  },
+  {
+   "uri": "spotify:track:5kTOAXrd7nPiNtbTeiCXXb",
+   "name": "Raga khafi",
+   "artists": [
+    "Lakshmi Shankar"
+   ],
+   "release_date": "2011-09-20",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 9703,
+   "tags": [
+    "hindustani",
+    "indian classical",
+    "Indian",
+    "Hindi",
+    "world"
+   ],
+   "reason": "deep cut 5537d; hindustani classical indie"
+  },
+  {
+   "uri": "spotify:track:7uON2AkjAXld9bf7xYgBNc",
+   "name": "Ab Jago Mohan Pyarey",
+   "artists": [
+    "Lakshmi Shankar",
+    "Fida Hussain Khan",
+    "Shiv Shankar Ray"
+   ],
+   "release_date": "1995",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 9703,
+   "tags": [
+    "hindustani",
+    "indian classical",
+    "Indian",
+    "Hindi",
+    "world"
+   ],
+   "reason": "deep cut 11643d; hindustani classical indie"
+  },
+  {
+   "uri": "spotify:track:1w6XiTEJCIILDTV2wyP6fT",
+   "name": "Give Me Some Sunshine",
+   "artists": [
+    "Suraj Jagan",
+    "Sharman Joshi"
+   ],
+   "release_date": "2009-12-25",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 33809,
+   "tags": [
+    "bollywood",
+    "rock",
+    "Indian",
+    "Hindi",
+    "bollywood soundtrack"
+   ],
+   "reason": "deep cut 6171d; bollywood rock indie"
+  },
+  {
+   "uri": "spotify:track:2QDTZUphD5Gc3cuIpVFcDy",
+   "name": "Zehreelay",
+   "artists": [
+    "Suraj Jagan"
+   ],
+   "release_date": "2010-02-16",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 33809,
+   "tags": [
+    "bollywood",
+    "rock",
+    "Indian",
+    "Hindi",
+    "bollywood soundtrack"
+   ],
+   "reason": "deep cut 6118d; bollywood rock indie"
+  }
+ ],
+ "candidates": 56
+}
