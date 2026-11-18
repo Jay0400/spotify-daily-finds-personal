@@ -1,0 +1,995 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:53TrwwGNKCP1MI1uxgdmSs",
+   "name": "Tera Hua",
+   "artists": [
+    "Ajey Kr"
+   ],
+   "release_date": "2026-11-14",
+   "kind": "fresh",
+   "source": "new release; same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 3.135765680038721,
+   "listeners": 738,
+   "tags": [],
+   "reason": "fresh 4d; indie vibe fits dudududududu cluster"
+  },
+  {
+   "uri": "spotify:track:6XVQ1H3qaBEQHX2BlXTC8h",
+   "name": "Ranjha",
+   "artists": [
+    "Maaidah",
+    "Umair"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.3364226912584771,
+   "listeners": 1323,
+   "tags": [],
+   "reason": "fresh 12d; indie vibe fits dudududududu cluster"
+  },
+  {
+   "uri": "spotify:track:2qIXxzhZL5nBGOXZcseSP3",
+   "name": "JOY (Street Cries Prohibited) - Source",
+   "artists": [
+    "Joy Anonymous"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.7906804021932456,
+   "listeners": 111700,
+   "tags": [
+    "House",
+    "electronic",
+    "UK Garage",
+    "techno",
+    "Drum and bass"
+   ],
+   "reason": "fresh 19d; electronic house energy"
+  },
+  {
+   "uri": "spotify:track:01cObaMJGaLj0UMPfm9OgD",
+   "name": "Smoke & Lazers",
+   "artists": [
+    "Lavern",
+    "EV",
+    "Izzy Bizu"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release; same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9240542129453165,
+   "listeners": 325790,
+   "tags": [
+    "House",
+    "dutch",
+    "EDM",
+    "electronic",
+    "deep house"
+   ],
+   "reason": "fresh 5d; Dutch house drop"
+  },
+  {
+   "uri": "spotify:track:3aj82IF5lnI6VrfcMJheKE",
+   "name": "Whole Again",
+   "artists": [
+    "Lavern"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release; same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9240542129453165,
+   "listeners": 325790,
+   "tags": [
+    "House",
+    "dutch",
+    "EDM",
+    "electronic",
+    "deep house"
+   ],
+   "reason": "fresh 5d; Dutch house drop"
+  },
+  {
+   "uri": "spotify:track:0jplTPnTOBqaDO3NvgfM0S",
+   "name": "Let Me Know",
+   "artists": [
+    "Cbarrgs",
+    "Esther Joh"
+   ],
+   "release_date": "2018-12-21",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.7521919440712644,
+   "listeners": 97881,
+   "tags": [
+    "san diego indie",
+    "indie",
+    "bedroom pop",
+    "bedroom soul"
+   ],
+   "reason": "deep cut; bedroom pop dreaminess"
+  },
+  {
+   "uri": "spotify:track:23tKQpnDJLCiVXmxzXEUJ9",
+   "name": "After Party",
+   "artists": [
+    "Cbarrgs",
+    "urbanation"
+   ],
+   "release_date": "2018-12-21",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.7521919440712644,
+   "listeners": 97881,
+   "tags": [
+    "san diego indie",
+    "indie",
+    "bedroom pop",
+    "bedroom soul"
+   ],
+   "reason": "deep cut; bedroom pop indie vibe"
+  },
+  {
+   "uri": "spotify:track:3xGeVpZH8SZvhzGFl0ojlO",
+   "name": "Moon",
+   "artists": [
+    "Siggerr"
+   ],
+   "release_date": "2025-11-26",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.734019801140552,
+   "listeners": 117997,
+   "tags": [
+    "dream pop"
+   ],
+   "reason": "deep cut; dream pop fits bedroom pop"
+  },
+  {
+   "uri": "spotify:track:4HtCOyVjF1S2moW6lPgt5Z",
+   "name": "Isn't Easy to Let You Go",
+   "artists": [
+    "Siggerr"
+   ],
+   "release_date": "2022-11-29",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.734019801140552,
+   "listeners": 117997,
+   "tags": [
+    "dream pop"
+   ],
+   "reason": "deep cut; emotive dream pop"
+  },
+  {
+   "uri": "spotify:track:7qKohSGg9hmRNR9bSO4KUI",
+   "name": "Summer's Gone -second season ver-",
+   "artists": [
+    "honeydip"
+   ],
+   "release_date": "2025-02-26",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6015549442495007,
+   "listeners": 103043,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "japanese",
+    "Japanese Shoegaze",
+    "japan"
+   ],
+   "reason": "deep cut; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:4Rq60PiegP2eZK9u10NvdB",
+   "name": "Suicidal Summer Rider",
+   "artists": [
+    "honeydip"
+   ],
+   "release_date": "2025-02-26",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6015549442495007,
+   "listeners": 103043,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "japanese",
+    "Japanese Shoegaze",
+    "japan"
+   ],
+   "reason": "deep cut; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:7801eWQNK09cfzQ5By5n8T",
+   "name": "Tastes Like Honey",
+   "artists": [
+    "Swallow"
+   ],
+   "release_date": "1992-07-20",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6015549442495007,
+   "listeners": 207470,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "Grunge",
+    "alternative rock",
+    "4ad"
+   ],
+   "reason": "deep cut; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:2hhejNu0pEMAs3mnJbpLvW",
+   "name": "Cherry Stars Collide",
+   "artists": [
+    "Swallow"
+   ],
+   "release_date": "1992-07-20",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6015549442495007,
+   "listeners": 207470,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "Grunge",
+    "alternative rock",
+    "4ad"
+   ],
+   "reason": "deep cut; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:27pcK7Kva8Wk3DM7j5dUrJ",
+   "name": "鴿哨",
+   "artists": [
+    "缺省"
+   ],
+   "release_date": "2017-03-16",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6015549442495007,
+   "listeners": 248070,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "post-rock",
+    "China",
+    "sinogaze"
+   ],
+   "reason": "deep cut; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:5F0mjtda6melgnkuLdc9vj",
+   "name": "ANGELS & DEMONS",
+   "artists": [
+    "jxdn"
+   ],
+   "release_date": "2020-06-23",
+   "kind": "deep cut",
+   "source": "same scene as The Kid LAROI",
+   "cluster": "✧˖° new pop",
+   "sim": 0.6080429531549736,
+   "listeners": 375875,
+   "tags": [
+    "pop punk",
+    "emo rap",
+    "rock",
+    "emo",
+    "trap"
+   ],
+   "reason": "deep cut; pop punk energy"
+  },
+  {
+   "uri": "spotify:track:213zYbLMb3NjOfNl0LFTQr",
+   "name": "SO WHAT!",
+   "artists": [
+    "jxdn"
+   ],
+   "release_date": "2021-07-02",
+   "kind": "deep cut",
+   "source": "same scene as The Kid LAROI",
+   "cluster": "✧˖° new pop",
+   "sim": 0.6080429531549736,
+   "listeners": 375875,
+   "tags": [
+    "pop punk",
+    "emo rap",
+    "rock",
+    "emo",
+    "trap"
+   ],
+   "reason": "deep cut; pop punk energy"
+  },
+  {
+   "uri": "spotify:track:4gZYdWV1sVNmYkkAr2rRgW",
+   "name": "I Think We're Alone Now",
+   "artists": [
+    "Billie Joe Armstrong",
+    "Green Day"
+   ],
+   "release_date": "2020-11-27",
+   "kind": "deep cut",
+   "source": "same scene as Green Day",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 1.227028841193334,
+   "listeners": 183766,
+   "tags": [
+    "punk",
+    "rock",
+    "punk rock",
+    "Great Lyricist",
+    "amazing guitarist"
+   ],
+   "reason": "deep cut; classic rock cover"
+  },
+  {
+   "uri": "spotify:track:5i6FfFSrBEs4ypqXNLqspI",
+   "name": "Kids in America",
+   "artists": [
+    "Billie Joe Armstrong",
+    "Green Day"
+   ],
+   "release_date": "2020-11-27",
+   "kind": "deep cut",
+   "source": "same scene as Green Day",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 1.227028841193334,
+   "listeners": 183766,
+   "tags": [
+    "punk",
+    "rock",
+    "punk rock",
+    "Great Lyricist",
+    "amazing guitarist"
+   ],
+   "reason": "deep cut; classic rock cover"
+  },
+  {
+   "uri": "spotify:track:3tdjTdCCgKtwacsICCtPZZ",
+   "name": "Costa Rica (feat. The Kid LAROI) - Remix",
+   "artists": [
+    "Bankrol Hayden",
+    "The Kid LAROI"
+   ],
+   "release_date": "2020-06-26",
+   "kind": "deep cut",
+   "source": "same scene as The Kid LAROI",
+   "cluster": "✧˖° new pop",
+   "sim": 1.3316254248168855,
+   "listeners": 384299,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "trap",
+    "pop",
+    "California"
+   ],
+   "reason": "deep cut; new pop remix"
+  },
+  {
+   "uri": "spotify:track:7I7y5vl3dEZFIdWSB2O1ZZ",
+   "name": "Come Through (feat. Lil Tecca)",
+   "artists": [
+    "Bankrol Hayden",
+    "Lil Tecca"
+   ],
+   "release_date": "2023-03-10",
+   "kind": "deep cut",
+   "source": "same scene as The Kid LAROI",
+   "cluster": "✧˖° new pop",
+   "sim": 1.3316254248168855,
+   "listeners": 384299,
+   "tags": [
+    "rap",
+    "Hip-Hop",
+    "trap",
+    "pop",
+    "California"
+   ],
+   "reason": "deep cut; new pop rap collab"
+  },
+  {
+   "uri": "spotify:track:0MZ6NFEV7oQSDMzuXBVS5E",
+   "name": "Roshni",
+   "artists": [
+    "Sickflip",
+    "Ritviz",
+    "Seedhe Maut"
+   ],
+   "release_date": "2021-10-06",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.9676766272619995,
+   "listeners": 12485,
+   "tags": [
+    "dubstep",
+    "electronic",
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; dubstep electronic"
+  },
+  {
+   "uri": "spotify:track:3s5Rz3KFms39ZrFDw2jt4r",
+   "name": "Mehmaan",
+   "artists": [
+    "Sickflip",
+    "Mismatched - Cast",
+    "Raitila Rajasthan"
+   ],
+   "release_date": "2022-09-30",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.9676766272619995,
+   "listeners": 12485,
+   "tags": [
+    "dubstep",
+    "electronic",
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; dubstep electronic"
+  },
+  {
+   "uri": "spotify:track:5Byvs8uIVgPZVQN3Pw7UgL",
+   "name": "ONANON",
+   "artists": [
+    "Killen."
+   ],
+   "release_date": "2025-01-03",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.8353268923541809,
+   "listeners": 58989,
+   "tags": [
+    "swedish",
+    "House",
+    "electronic",
+    "dance",
+    "stutter house"
+   ],
+   "reason": "deep cut; Swedish house"
+  },
+  {
+   "uri": "spotify:track:1TUwu9RxQ8d7jbLBjow84b",
+   "name": "Mojo",
+   "artists": [
+    "Killen."
+   ],
+   "release_date": "2025-03-25",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.8353268923541809,
+   "listeners": 58989,
+   "tags": [
+    "swedish",
+    "House",
+    "electronic",
+    "dance",
+    "stutter house"
+   ],
+   "reason": "deep cut; Swedish house"
+  },
+  {
+   "uri": "spotify:track:50jue4YbgKXI4W27A7mAGx",
+   "name": "How Can I Do",
+   "artists": [
+    "Anwar"
+   ],
+   "release_date": "2016-03-18",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 30742,
+   "tags": [
+    "Hindi",
+    "black metal",
+    "bollywood",
+    "soul",
+    "india"
+   ],
+   "reason": "deep cut; Hindi black metal experiment"
+  },
+  {
+   "uri": "spotify:track:2SN54RFfaafTk7TE1n1Na4",
+   "name": "Tareefan",
+   "artists": [
+    "QARAN",
+    "Badshah"
+   ],
+   "release_date": "2018-05-31",
+   "kind": "deep cut",
+   "source": "same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 0.9222951844839754,
+   "listeners": 35071,
+   "tags": [
+    "rnb",
+    "pop",
+    "Indian",
+    "urban",
+    "india"
+   ],
+   "reason": "deep cut; rnb pop crossover"
+  },
+  {
+   "uri": "spotify:track:0oukMLKedsqQ3ltnI2daRO",
+   "name": "Haaye Oye (feat. Ash King)",
+   "artists": [
+    "QARAN",
+    "Ash King"
+   ],
+   "release_date": "2019-03-22",
+   "kind": "deep cut",
+   "source": "same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 0.9222951844839754,
+   "listeners": 35071,
+   "tags": [
+    "rnb",
+    "pop",
+    "Indian",
+    "urban",
+    "india"
+   ],
+   "reason": "deep cut; rnb pop crossover"
+  },
+  {
+   "uri": "spotify:track:7HbksRvuPhtFjXLLS5RFLj",
+   "name": "Dooriyan",
+   "artists": [
+    "Vishal-Shekhar",
+    "Richa Sharma"
+   ],
+   "release_date": "2004-07-20",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.50463777081722,
+   "listeners": 258128,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Indian",
+    "Soundtrack",
+    "india"
+   ],
+   "reason": "deep cut; mainstream Bollywood track"
+  },
+  {
+   "uri": "spotify:track:0CyrQNLEEplvNTeReiPUJC",
+   "name": "Ya Ali",
+   "artists": [
+    "Pritam",
+    "Zubeen Garg"
+   ],
+   "release_date": "2006-09-08",
+   "kind": "deep cut",
+   "source": "same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 0.9816055259556078,
+   "listeners": 327945,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "All",
+    "Indian",
+    "Soundtrack"
+   ],
+   "reason": "deep cut; mainstream Bollywood track"
+  },
+  {
+   "uri": "spotify:track:2wQqVbWE7FI47lEXPEoocc",
+   "name": "Kandisa",
+   "artists": [
+    "Indian Ocean"
+   ],
+   "release_date": "2000-03-10",
+   "kind": "deep cut",
+   "source": "same scene as Lifafa",
+   "cluster": null,
+   "sim": 1.2604828081825667,
+   "listeners": 30978,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "Indian Fusion",
+    "Fusion",
+    "sufi"
+   ],
+   "reason": "deep cut; same scene as Lifafa"
+  },
+  {
+   "uri": "spotify:track:1xo4KnZS1sgb6cm8Hgf2d7",
+   "name": "Bandeh",
+   "artists": [
+    "Indian Ocean"
+   ],
+   "release_date": "2004",
+   "kind": "deep cut",
+   "source": "same scene as Lifafa",
+   "cluster": null,
+   "sim": 1.2604828081825667,
+   "listeners": 30978,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "Indian Fusion",
+    "Fusion",
+    "sufi"
+   ],
+   "reason": "deep cut; same scene as Lifafa"
+  },
+  {
+   "uri": "spotify:track:1qIi03YucQ0hSyM08VngF2",
+   "name": "System",
+   "artists": [
+    "Chester Bennington"
+   ],
+   "release_date": "2009-03-31",
+   "kind": "deep cut",
+   "source": "same scene as Linkin Park",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 0.7184203258607803,
+   "listeners": 324295,
+   "tags": [
+    "alternative rock",
+    "Nu Metal",
+    "rock",
+    "alternative",
+    "metal"
+   ],
+   "reason": "deep cut; same scene as Linkin Park"
+  },
+  {
+   "uri": "spotify:track:6Jaw2fL8Ij6BNkihQvlMq8",
+   "name": "一日入冬",
+   "artists": [
+    "缺省"
+   ],
+   "release_date": "2017-03-16",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6015549442495007,
+   "listeners": 248070,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "post-rock",
+    "China",
+    "sinogaze"
+   ],
+   "reason": "deep cut; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:6dHupfDe6k7OUh8EQqNphJ",
+   "name": "mandy - demo",
+   "artists": [
+    "she's green"
+   ],
+   "release_date": "2022-12-02",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6015549442495007,
+   "listeners": 327669,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "indie rock",
+    "alternative",
+    "Minneapolis"
+   ],
+   "reason": "deep cut; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:1W0dynw2hntS0Tx2U8tFVt",
+   "name": "smile again",
+   "artists": [
+    "she's green"
+   ],
+   "release_date": "2022-04-29",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.6015549442495007,
+   "listeners": 327669,
+   "tags": [
+    "shoegaze",
+    "dream pop",
+    "indie rock",
+    "alternative",
+    "Minneapolis"
+   ],
+   "reason": "deep cut; shoegaze dream pop"
+  },
+  {
+   "uri": "spotify:track:4RF4iaYoM1XBbdvmC6zRtD",
+   "name": "Lilith",
+   "artists": [
+    "Saint Avangeline"
+   ],
+   "release_date": "2022-04-22",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.534756837993682,
+   "listeners": 394346,
+   "tags": [
+    "dream pop",
+    "pop",
+    "ethereal wave",
+    "indie",
+    "goth"
+   ],
+   "reason": "deep cut; dreamy pop vibe"
+  },
+  {
+   "uri": "spotify:track:4O1etEzE7zc8ZO80KNd5GZ",
+   "name": "Every Girl Gets Her Wish",
+   "artists": [
+    "Saint Avangeline"
+   ],
+   "release_date": "2023-02-28",
+   "kind": "deep cut",
+   "source": "same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.534756837993682,
+   "listeners": 394346,
+   "tags": [
+    "dream pop",
+    "pop",
+    "ethereal wave",
+    "indie",
+    "goth"
+   ],
+   "reason": "deep cut; dreamy pop vibe"
+  },
+  {
+   "uri": "spotify:track:365OQ05XDbaQNJI1ESjmfs",
+   "name": "Jaana",
+   "artists": [
+    "Maaidah",
+    "Umair"
+   ],
+   "release_date": "2025-10-03",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.3364226912584771,
+   "listeners": 1323,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:3Rbtft0tAlgNCfjm2SmUTT",
+   "name": "Fanah",
+   "artists": [
+    "Shashwat Dixit"
+   ],
+   "release_date": "2024-03-22",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.216523568172568,
+   "listeners": 1484,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:4sKvP08Y0SHCpDHrcB53UF",
+   "name": "Adaa",
+   "artists": [
+    "Shashwat Dixit"
+   ],
+   "release_date": "2024-09-20",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.216523568172568,
+   "listeners": 1484,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:7eVgndAA88uKaZE88o8Qz9",
+   "name": "KAMLI",
+   "artists": [
+    "PDNY",
+    "HYDR",
+    "YDV"
+   ],
+   "release_date": "2024-06-27",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.3531871100344712,
+   "listeners": 4264,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:0LGm9ggHotlEDeNlyKAC1n",
+   "name": "TELL ME",
+   "artists": [
+    "PDNY"
+   ],
+   "release_date": "2023-12-01",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.3531871100344712,
+   "listeners": 4264,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:4m1cjCAaMG3pP4S9OOXtes",
+   "name": "Raahein",
+   "artists": [
+    "Jahaan"
+   ],
+   "release_date": "2025-10-17",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.7624900329296421,
+   "listeners": 476,
+   "tags": [],
+   "reason": "deep cut; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:0vDo5NEwLgRtHJFcemq4hI",
+   "name": "ranjishein",
+   "artists": [
+    "Jahaan"
+   ],
+   "release_date": "2026-07-09",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.7624900329296421,
+   "listeners": 476,
+   "tags": [],
+   "reason": "deep cut; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:2dHdJSVhOreWGyxSJBuIxU",
+   "name": "Kaise",
+   "artists": [
+    "Akash Tripathi",
+    "Ramil Ganjoo"
+   ],
+   "release_date": "2024-10-11",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.7250345962325364,
+   "listeners": 760,
+   "tags": [],
+   "reason": "deep cut; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:2LqKfGIFXfrkSAEhINYTWy",
+   "name": "Kisse Kahein",
+   "artists": [
+    "Akash Tripathi",
+    "Ramil Ganjoo",
+    "Alvina D'souza"
+   ],
+   "release_date": "2026-09-17",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.7250345962325364,
+   "listeners": 760,
+   "tags": [],
+   "reason": "deep cut; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:72NqtoCppciV4ijrLmQWUl",
+   "name": "Raaston",
+   "artists": [
+    "Shaur"
+   ],
+   "release_date": "2024-11-14",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 0.8979484605453573,
+   "listeners": 4165,
+   "tags": [],
+   "reason": "deep cut; same scene as Garvit - Priyansh"
+  },
+  {
+   "uri": "spotify:track:6KLocCf9WxUWcXFO6m1Zir",
+   "name": "Khatam",
+   "artists": [
+    "Shaur"
+   ],
+   "release_date": "2025-05-29",
+   "kind": "deep cut",
+   "source": "same scene as Garvit - Priyansh",
+   "cluster": "indie dudududududu",
+   "sim": 0.8979484605453573,
+   "listeners": 4165,
+   "tags": [],
+   "reason": "deep cut; same scene as Garvit - Priyansh"
+  },
+  {
+   "uri": "spotify:track:5itw0WzsobhLXyxUuAj8OQ",
+   "name": "Dil To Pagal Hai",
+   "artists": [
+    "Uttam Singh",
+    "Lata Mangeshkar",
+    "Udit Narayan",
+    "Anand Bakshi"
+   ],
+   "release_date": "1997-08-27",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.50463777081722,
+   "listeners": 28129,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Indian",
+    "Soundtrack",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:549FZ0BWEyIGVbo9FUOqPl",
+   "name": "Are Re Are",
+   "artists": [
+    "Uttam Singh",
+    "Lata Mangeshkar",
+    "Udit Narayan",
+    "Anand Bakshi"
+   ],
+   "release_date": "1997-08-27",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.50463777081722,
+   "listeners": 28129,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Indian",
+    "Soundtrack",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  }
+ ],
+ "candidates": 62
+}
