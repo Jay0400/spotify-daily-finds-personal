@@ -1,0 +1,1086 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:2MpP681a2SznOllrGmOGpm",
+   "name": "Laila Main Laila",
+   "artists": [
+    "Pawni Pandey"
+   ],
+   "release_date": "2026-11-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 7.817252009827036,
+   "listeners": 29145,
+   "tags": [
+    "world",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "fresh 1d; hindi pop vibe"
+  },
+  {
+   "uri": "spotify:track:4CiEtXplpE0Wuo7w7KnJQr",
+   "name": "Tareefan",
+   "artists": [
+    "QARAN",
+    "Badshah"
+   ],
+   "release_date": "2026-11-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 7.817252009827036,
+   "listeners": 35071,
+   "tags": [
+    "rnb",
+    "pop",
+    "Indian",
+    "urban",
+    "india"
+   ],
+   "reason": "fresh 1d; rnb hindi crossover"
+  },
+  {
+   "uri": "spotify:track:6mlLKDbUZ8OZueNqjozhFo",
+   "name": "Wildflower Path - Rain Version",
+   "artists": [
+    "JESSE",
+    "GNOD IAD",
+    "Posple"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.11514159061932,
+   "listeners": 269336,
+   "tags": [
+    "electro",
+    "electronic",
+    "finnish",
+    "synthpop",
+    "punk rock"
+   ],
+   "reason": "fresh 20d; dreamy bedroom pop"
+  },
+  {
+   "uri": "spotify:track:3qHzvISs5aNYeu4xhgdmHI",
+   "name": "Straw Hat Morning - Rain Version",
+   "artists": [
+    "JESSE",
+    "GNOD IAD",
+    "Posple"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "fresh",
+   "source": "new release; same scene as The Neighbourhood",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 2.11514159061932,
+   "listeners": 269336,
+   "tags": [
+    "electro",
+    "electronic",
+    "finnish",
+    "synthpop",
+    "punk rock"
+   ],
+   "reason": "fresh 20d; mellow electronic"
+  },
+  {
+   "uri": "spotify:track:0qFH5GZwEpMPcForslIou0",
+   "name": "Hare Ram",
+   "artists": [
+    "Raman Mahadevan",
+    "Mrignayani Maurya"
+   ],
+   "release_date": "2026-11-07",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 16844,
+   "tags": [
+    "Hindi",
+    "Indian",
+    "bollywood",
+    "shankar ehsaan loy",
+    "dr small jukebox"
+   ],
+   "reason": "fresh 12d; indie folk duet"
+  },
+  {
+   "uri": "spotify:track:1d9NF9D6HgLWvGQyPrYE98",
+   "name": "JOY (Up The Street)",
+   "artists": [
+    "Joy Anonymous"
+   ],
+   "release_date": "2023-11-03",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.7967981389561036,
+   "listeners": 111700,
+   "tags": [
+    "House",
+    "electronic",
+    "UK Garage",
+    "techno",
+    "Drum and bass"
+   ],
+   "reason": "deep cut; house groove"
+  },
+  {
+   "uri": "spotify:track:0iEdt7cayQ2XbicDeWFztj",
+   "name": "Khwaab",
+   "artists": [
+    "Anumita Nadesan"
+   ],
+   "release_date": "2022-02-04",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.5823453116022388,
+   "listeners": 12441,
+   "tags": [
+    "folk",
+    "indie",
+    "india",
+    "alternative"
+   ],
+   "reason": "deep cut; folk storytelling"
+  },
+  {
+   "uri": "spotify:track:59agyPlargb6jLiAvYOix5",
+   "name": "Kabhi Kabhi",
+   "artists": [
+    "Anumita Nadesan"
+   ],
+   "release_date": "2022-08-10",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.5823453116022388,
+   "listeners": 12441,
+   "tags": [
+    "folk",
+    "indie",
+    "india",
+    "alternative"
+   ],
+   "reason": "deep cut; gentle acoustic"
+  },
+  {
+   "uri": "spotify:track:6v4OWxDDulyvjWfRXPjA8Y",
+   "name": "Jutti Meri - Live",
+   "artists": [
+    "Neha Bhasin"
+   ],
+   "release_date": "2020-03-16",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.5111939754823367,
+   "listeners": 22489,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "bollywood",
+    "Mumbai"
+   ],
+   "reason": "deep cut; live Hindi performance"
+  },
+  {
+   "uri": "spotify:track:4G1G07gBNQzsUQGVMFSsUd",
+   "name": "Nai Jaana",
+   "artists": [
+    "Neha Bhasin"
+   ],
+   "release_date": "2016-04-22",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.5111939754823367,
+   "listeners": 22489,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "bollywood",
+    "Mumbai"
+   ],
+   "reason": "deep cut; emotive Hindi ballad"
+  },
+  {
+   "uri": "spotify:track:0nohwWtEPvPImpfskQs0TF",
+   "name": "Armaan Fir Kyun",
+   "artists": [
+    "Sifar"
+   ],
+   "release_date": "2016-09-16",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3012,
+   "tags": [
+    "rock",
+    "All",
+    "hindi rock",
+    "Hindi",
+    "electronic rock"
+   ],
+   "reason": "deep cut; raw rock energy"
+  },
+  {
+   "uri": "spotify:track:2H3Ybag8WuTdoaGVMCDqRl",
+   "name": "Saari Umar",
+   "artists": [
+    "Harish Budhwani"
+   ],
+   "release_date": "2020-01-30",
+   "kind": "deep cut",
+   "source": "same scene as Omar Mukhtar",
+   "cluster": "indie dudududududu",
+   "sim": 0.8510091838592747,
+   "listeners": 2316,
+   "tags": [
+    "india",
+    "indie pop",
+    "Hindie"
+   ],
+   "reason": "deep cut; indie pop charm"
+  },
+  {
+   "uri": "spotify:track:6T4WQi1y8A1Yrus7Uxa7Q3",
+   "name": "Dosti",
+   "artists": [
+    "Harish Budhwani"
+   ],
+   "release_date": "2021-10-09",
+   "kind": "deep cut",
+   "source": "same scene as Omar Mukhtar",
+   "cluster": "indie dudududududu",
+   "sim": 0.8510091838592747,
+   "listeners": 2316,
+   "tags": [
+    "india",
+    "indie pop",
+    "Hindie"
+   ],
+   "reason": "deep cut; friendship anthem"
+  },
+  {
+   "uri": "spotify:track:6BpxNBiP443NaB9ui6zyQf",
+   "name": "Sweety",
+   "artists": [
+    "Siddharth Mahadevan",
+    "Rabbit Mac",
+    "Thaman S",
+    "Varikuppala Yadagiri"
+   ],
+   "release_date": "2014-04-11",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 9798,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "india",
+    "Indian",
+    "inde"
+   ],
+   "reason": "deep cut; Bollywood vibe"
+  },
+  {
+   "uri": "spotify:track:1PaxAUxLEVpi75l0nDtwu1",
+   "name": "Sakkarakatti",
+   "artists": [
+    "Hiphop Tamizha"
+   ],
+   "release_date": "2017-07-28",
+   "kind": "deep cut",
+   "source": "same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 1.229402755110686,
+   "listeners": 28169,
+   "tags": [
+    "Hip-Hop",
+    "All",
+    "india",
+    "Indian",
+    "chennai"
+   ],
+   "reason": "deep cut; hip‑hop Tamil flair"
+  },
+  {
+   "uri": "spotify:track:4nSwWiwtieiNmRAjy9fEXN",
+   "name": "Kannala Kannala - The Melting Point of Love",
+   "artists": [
+    "Hiphop Tamizha",
+    "Kaushik Krish",
+    "Padmalatha"
+   ],
+   "release_date": "2015-07-22",
+   "kind": "deep cut",
+   "source": "same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 1.229402755110686,
+   "listeners": 28169,
+   "tags": [
+    "Hip-Hop",
+    "All",
+    "india",
+    "Indian",
+    "chennai"
+   ],
+   "reason": "deep cut; melodic rap mix"
+  },
+  {
+   "uri": "spotify:track:09Z6o1yu596HJAwWZxTz4m",
+   "name": "Othaiyadi Pathayila",
+   "artists": [
+    "Dhibu Ninan Thomas",
+    "Anirudh Ravichander",
+    "Arunraja Kamaraj"
+   ],
+   "release_date": "2018-08-23",
+   "kind": "deep cut",
+   "source": "same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.975873601741269,
+   "listeners": 34012,
+   "tags": [
+    "Santhosh narayanan",
+    "Indian",
+    "india",
+    "tamil"
+   ],
+   "reason": "deep cut; South Indian film vibe"
+  },
+  {
+   "uri": "spotify:track:3D1gyyq9jqz3lYKrL7pxrS",
+   "name": "Superlike",
+   "artists": [
+    "Crunkz"
+   ],
+   "release_date": "2022-01-14",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.7270689702539396,
+   "listeners": 155710,
+   "tags": [
+    "german",
+    "electronic",
+    "dance",
+    "House",
+    "future house"
+   ],
+   "reason": "deep cut; German electronic drive"
+  },
+  {
+   "uri": "spotify:track:4Q535IbjIL402WEM8mdBbB",
+   "name": "Need You",
+   "artists": [
+    "Crunkz"
+   ],
+   "release_date": "2025-05-23",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.7270689702539396,
+   "listeners": 155710,
+   "tags": [
+    "german",
+    "electronic",
+    "dance",
+    "House",
+    "future house"
+   ],
+   "reason": "deep cut; synth‑heavy electronic"
+  },
+  {
+   "uri": "spotify:track:5oiTnaEHK3OFDZIL8AIYwu",
+   "name": "Play",
+   "artists": [
+    "Alewya"
+   ],
+   "release_date": "2021-10-06",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.538066808195369,
+   "listeners": 138765,
+   "tags": [
+    "rnb",
+    "electronic",
+    "pop",
+    "london",
+    "british"
+   ],
+   "reason": "deep cut; rnb‑hip hop blend"
+  },
+  {
+   "uri": "spotify:track:47aXdSXENr8dOecqWtOk0T",
+   "name": "Sweating",
+   "artists": [
+    "Alewya"
+   ],
+   "release_date": "2020-06-24",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.538066808195369,
+   "listeners": 138765,
+   "tags": [
+    "rnb",
+    "electronic",
+    "pop",
+    "london",
+    "british"
+   ],
+   "reason": "deep cut; smooth R&B groove"
+  },
+  {
+   "uri": "spotify:track:0d41cBuY33gD9FxFabnnmz",
+   "name": "Jimmy Jimmy Jimmy Aaja",
+   "artists": [
+    "Parvati Khan"
+   ],
+   "release_date": "1982-12-10",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5111939754823366,
+   "listeners": 28018,
+   "tags": [
+    "pop",
+    "Soundtrack",
+    "india",
+    "bollywood",
+    "Indian"
+   ],
+   "reason": "deep cut; iconic Bollywood hook"
+  },
+  {
+   "uri": "spotify:track:3fWMFwaJil8fD14JCgwbcL",
+   "name": "Aaoge Jab Tum",
+   "artists": [
+    "Rashid Khan",
+    "Sandesh Shandilya",
+    "Faaiz Anwar"
+   ],
+   "release_date": "2007-09-21",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5111939754823366,
+   "listeners": 32572,
+   "tags": [
+    "indian classical",
+    "Indian",
+    "india",
+    "bollywood",
+    "hindustani"
+   ],
+   "reason": "deep cut; classical Indian duet"
+  },
+  {
+   "uri": "spotify:track:4dMKNfmexERefNdGmlOpGS",
+   "name": "Raga: Bilaskhani Todi",
+   "artists": [
+    "Rashid Khan"
+   ],
+   "release_date": "1997",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5111939754823366,
+   "listeners": 32572,
+   "tags": [
+    "indian classical",
+    "Indian",
+    "india",
+    "bollywood",
+    "hindustani"
+   ],
+   "reason": "deep cut; traditional raga"
+  },
+  {
+   "uri": "spotify:track:4tVLiXwzJzPlvke5zHLcOA",
+   "name": "Thummak Thummak - From \"The Vvaan\"",
+   "artists": [
+    "Tanishk Bagchi",
+    "Dev Negi",
+    "AKASA",
+    "Shabbir Ahmed"
+   ],
+   "release_date": "2026-11-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 7.817252009827036,
+   "listeners": 116625,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "bollywood"
+   ],
+   "reason": "fresh 1d; mainstream film track"
+  },
+  {
+   "uri": "spotify:track:3CDaHBWiEN0zImuRaQOm08",
+   "name": "Breathless",
+   "artists": [
+    "Siddharth Mahadevan",
+    "Souumil",
+    "Shankar Mahadevan",
+    "Abhay Jodhpurkar",
+    "Shivam Mahadevan",
+    "Yashita Sharma",
+    "Pragati Nagpal",
+    "Nikon Mukherjee",
+    "Aasa Singh",
+    "Javed Akhtar"
+   ],
+   "release_date": "2025-05-16",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 9798,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "india",
+    "Indian",
+    "inde"
+   ],
+   "reason": "deep cut; experimental Hindi"
+  },
+  {
+   "uri": "spotify:track:25iXD24rJ3QByQl58vG5hB",
+   "name": "Be Free",
+   "artists": [
+    "Vidya Vox"
+   ],
+   "release_date": "2017-08-18",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 10232,
+   "tags": [
+    "pop",
+    "world",
+    "Indian",
+    "Hindi",
+    "india"
+   ],
+   "reason": "deep cut; world pop fusion"
+  },
+  {
+   "uri": "spotify:track:2XeiE7RWxBQCNdCvZzqTiA",
+   "name": "Kuthu Fire",
+   "artists": [
+    "Vidya Vox"
+   ],
+   "release_date": "2017-08-18",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 10232,
+   "tags": [
+    "pop",
+    "world",
+    "Indian",
+    "Hindi",
+    "india"
+   ],
+   "reason": "deep cut; energetic world beat"
+  },
+  {
+   "uri": "spotify:track:1qi84X7EwEVvZrD8ctKnJ6",
+   "name": "Dangerous (Kay Kay, Arjay & Jazz)",
+   "artists": [
+    "Kay Kay"
+   ],
+   "release_date": "2003-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 12648,
+   "tags": [
+    "Indian",
+    "pop",
+    "Hindi",
+    "world",
+    "bollywood"
+   ],
+   "reason": "deep cut; indie Indian pop"
+  },
+  {
+   "uri": "spotify:track:4HIZMpMa6iGkaClu83jaQd",
+   "name": "Kathalikkum",
+   "artists": [
+    "Kay Kay",
+    "Malathy Laxman",
+    "Timmy",
+    "Chinmayee"
+   ],
+   "release_date": "2004-04-12",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 12648,
+   "tags": [
+    "Indian",
+    "pop",
+    "Hindi",
+    "world",
+    "bollywood"
+   ],
+   "reason": "deep cut; Tamil love song"
+  },
+  {
+   "uri": "spotify:track:2kv7oyznZB0KagOd7E9REZ",
+   "name": "Jaande (The Bollywood Hit)",
+   "artists": [
+    "Aneela"
+   ],
+   "release_date": "2006-10-25",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 13068,
+   "tags": [
+    "Indian",
+    "pop",
+    "female vocalists",
+    "dance",
+    "Bhangra"
+   ],
+   "reason": "deep cut; Bollywood style"
+  },
+  {
+   "uri": "spotify:track:20xx18HYXV80XbnvgUpsYo",
+   "name": "Money Money",
+   "artists": [
+    "Aneela"
+   ],
+   "release_date": "2006-10-25",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 13068,
+   "tags": [
+    "Indian",
+    "pop",
+    "female vocalists",
+    "dance",
+    "Bhangra"
+   ],
+   "reason": "deep cut; catchy Hindi hook"
+  },
+  {
+   "uri": "spotify:track:3OGQ5gp3dkZ38eIjRKLF4V",
+   "name": "Right Here Right Now",
+   "artists": [
+    "Abhishek Bachchan",
+    "Sunidhi Chauhan",
+    "Vishal-Shekhar"
+   ],
+   "release_date": "2005-12-16",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 16353,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "bollywood",
+    "born in bombay"
+   ],
+   "reason": "deep cut; Bollywood duet"
+  },
+  {
+   "uri": "spotify:track:1IfhPnZpm0IZOoAM1PDjtw",
+   "name": "Kholo Kholo",
+   "artists": [
+    "Raman Mahadevan",
+    "Shankar-Ehsaan-Loy",
+    "Prasoon Joshi"
+   ],
+   "release_date": "2007-11-05",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 16844,
+   "tags": [
+    "Hindi",
+    "Indian",
+    "bollywood",
+    "shankar ehsaan loy",
+    "dr small jukebox"
+   ],
+   "reason": "deep cut; classic Hindi arrangement"
+  },
+  {
+   "uri": "spotify:track:4g9VvOS1WpFp2FZVSzvIZA",
+   "name": "Poovukkul",
+   "artists": [
+    "Unnikrishnan",
+    "Sujatha",
+    "Vairamuthu"
+   ],
+   "release_date": "1998-06-27",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 17369,
+   "tags": [
+    "Soundtrack",
+    "Hindi",
+    "carnatic",
+    "vocals",
+    "Indian"
+   ],
+   "reason": "deep cut; soundtrack classic"
+  },
+  {
+   "uri": "spotify:track:3lrXYLTJPCJcFd3ZnBB74X",
+   "name": "Ennavale Adi Ennavale",
+   "artists": [
+    "Unnikrishnan",
+    "A.R. Rahman",
+    "Vairamuthu"
+   ],
+   "release_date": "1994-09-17",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 17369,
+   "tags": [
+    "Soundtrack",
+    "Hindi",
+    "carnatic",
+    "vocals",
+    "Indian"
+   ],
+   "reason": "deep cut; A.R. Rahman masterpiece"
+  },
+  {
+   "uri": "spotify:track:0sYaepGtF2dw1EFO8oRaG3",
+   "name": "Ik Kudi",
+   "artists": [
+    "wolf.cryman",
+    "Arpit Bala"
+   ],
+   "release_date": "2023-07-23",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 26014,
+   "tags": [
+    "hip hop",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; hip‑hop Punjabi flow"
+  },
+  {
+   "uri": "spotify:track:2fR2xACVxxGCBtZ3bjkiJq",
+   "name": "Swag ka vikreta",
+   "artists": [
+    "wolf.cryman"
+   ],
+   "release_date": "2021-05-23",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 26014,
+   "tags": [
+    "hip hop",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; witty Hindi rap"
+  },
+  {
+   "uri": "spotify:track:0z7k4683bRrsdvFDoJsfvA",
+   "name": "Auva Auva Koi Yahan Nache",
+   "artists": [
+    "Usha Uthup",
+    "Bappi Lahiri"
+   ],
+   "release_date": "1982-12-10",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 26677,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "india",
+    "jazz",
+    "female vocalists"
+   ],
+   "reason": "deep cut; retro Bollywood funk"
+  },
+  {
+   "uri": "spotify:track:3F2BSn4ayglzMwquBRHZq6",
+   "name": "Rangi Saari",
+   "artists": [
+    "Kavita Seth",
+    "Kanishk Seth"
+   ],
+   "release_date": "2020-04-24",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 38710,
+   "tags": [
+    "female vocalists",
+    "Hindi",
+    "Indian",
+    "sufi",
+    "bollywood"
+   ],
+   "reason": "deep cut; soulful female vocals"
+  },
+  {
+   "uri": "spotify:track:7kl1KAzW5O4gOAesaHxiq0",
+   "name": "Jeete Hain Chal",
+   "artists": [
+    "Kavita Seth"
+   ],
+   "release_date": "2016-02-08",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 38710,
+   "tags": [
+    "female vocalists",
+    "Hindi",
+    "Indian",
+    "sufi",
+    "bollywood"
+   ],
+   "reason": "deep cut; uplifting Hindi chant"
+  },
+  {
+   "uri": "spotify:track:01f30LJ0lcCbO152FJIxSU",
+   "name": "Judi Jodi (From \"Ramayana\")",
+   "artists": [
+    "A.R. Rahman",
+    "Shreya Ghoshal",
+    "Kumar Vishwas"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": 707962,
+   "tags": [
+    "Soundtrack",
+    "Indian",
+    "bollywood",
+    "Hindi",
+    "A R Rahman"
+   ],
+   "reason": "fresh 21d; A.R. Rahman film hit"
+  },
+  {
+   "uri": "spotify:track:5XXJqs7f42R8PAY4Xcr0ax",
+   "name": "Pareshaan",
+   "artists": [
+    "Amit Trivedi",
+    "Shalmali Kholgade",
+    "Kausar Munir"
+   ],
+   "release_date": "2012-04-12",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.5111939754823367,
+   "listeners": 143658,
+   "tags": [
+    "All",
+    "bollywood",
+    "Hindi",
+    "Soundtrack",
+    "Indian Fusion"
+   ],
+   "reason": "deep cut; Amit Trivedi vibe"
+  },
+  {
+   "uri": "spotify:track:6YycppSAeGtSvwmu8qCcr2",
+   "name": "In Dino",
+   "artists": [
+    "Pritam",
+    "Soham",
+    "Sayeed Quadri"
+   ],
+   "release_date": "2007-03-17",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 327945,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "All",
+    "Indian",
+    "Soundtrack"
+   ],
+   "reason": "deep cut; Pritam pop anthem"
+  },
+  {
+   "uri": "spotify:track:6CpeGlJACcPMa5y9MiB8zK",
+   "name": "Jaanejana",
+   "artists": [
+    "Vishal-Shekhar",
+    "Vikas Kasliwal"
+   ],
+   "release_date": "2026-11-16",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 5.608590722271955,
+   "listeners": 258128,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Indian",
+    "Soundtrack",
+    "india"
+   ],
+   "reason": "fresh 3d; mainstream Bollywood"
+  },
+  {
+   "uri": "spotify:track:7lMSH6be7uDmr5WmzCnFgb",
+   "name": "Tumse Achcha Kaun Hai",
+   "artists": [
+    "Vishal-Shekhar",
+    "Vikas Kasliwal"
+   ],
+   "release_date": "2026-11-16",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 5.608590722271955,
+   "listeners": 258128,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Indian",
+    "Soundtrack",
+    "india"
+   ],
+   "reason": "fresh 3d; mainstream love song"
+  },
+  {
+   "uri": "spotify:track:4jjHCuW5ayydiEqw2Hp0Vb",
+   "name": "Beriaan",
+   "artists": [
+    "Hari & Sukhmani"
+   ],
+   "release_date": "2024-11-08",
+   "kind": "deep cut",
+   "source": "same scene as Omar Mukhtar",
+   "cluster": "indie dudududududu",
+   "sim": 0.8868614987766664,
+   "listeners": 4869,
+   "tags": [
+    "india",
+    "pop",
+    "india-fusion"
+   ],
+   "reason": "deep cut; Punjabi pop energy"
+  },
+  {
+   "uri": "spotify:track:4rkpGzL5qe4EWSOR7wvuyd",
+   "name": "Kala Aasman",
+   "artists": [
+    "Sifar"
+   ],
+   "release_date": "2011-10-18",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3012,
+   "tags": [
+    "rock",
+    "All",
+    "hindi rock",
+    "Hindi",
+    "electronic rock"
+   ],
+   "reason": "deep cut; rock atmosphere"
+  },
+  {
+   "uri": "spotify:track:1BWC1eFwwEnN3qYNeAf0S8",
+   "name": "Jalwanuma",
+   "artists": [
+    "Toshi Sabri",
+    "Akram Aslam Sabri",
+    "Shaarib Toshi",
+    "Sagar"
+   ],
+   "release_date": "2011-11-16",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.5111939754823367,
+   "listeners": 2988,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; Bollywood classic"
+  },
+  {
+   "uri": "spotify:track:4bIQXffbALkCC0Xo6aTicP",
+   "name": "Maahi",
+   "artists": [
+    "Shaarib Toshi",
+    "Toshi Sabri",
+    "Sayeed Quadri"
+   ],
+   "release_date": "2008-12-01",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.5111939754823367,
+   "listeners": 51840,
+   "tags": [],
+   "reason": "deep cut; Hindi duet"
+  }
+ ],
+ "candidates": 54
+}
