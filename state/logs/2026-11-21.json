@@ -1,0 +1,731 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:58BjhAVwLd2c4htlfljekt",
+   "name": "Ucha Lamba Kad (DJ Montz Afro House Remix)",
+   "artists": [
+    "Anand Raj Anand",
+    "DJ Montz"
+   ],
+   "release_date": "2026-11-18",
+   "kind": "fresh",
+   "source": "new release; same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.5125295183541383,
+   "listeners": 34512,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "easy listening",
+    "Soundtrack",
+    "Indian"
+   ],
+   "reason": "fresh; new release; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:7HKa9MBHyvh7fBrgqcrroJ",
+   "name": "Kiya Kiya (DJ Rizwan Techno Remix)",
+   "artists": [
+    "Anand Raj Anand",
+    "Shweta Pandit",
+    "DJ Rizwan"
+   ],
+   "release_date": "2026-11-17",
+   "kind": "fresh",
+   "source": "new release; same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.5125295183541383,
+   "listeners": 34512,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "easy listening",
+    "Soundtrack",
+    "Indian"
+   ],
+   "reason": "fresh; new release; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:13UIgnTdqcqk8Ni6ZZB8tC",
+   "name": "Khwaab Acoustic",
+   "artists": [
+    "Ahmad Hassan"
+   ],
+   "release_date": "2025-10-26",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.247484693508996,
+   "listeners": 1412,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:3Mlsf0qOkMBNmHIccjGjtO",
+   "name": "Jaa Rahe Ho Tum",
+   "artists": [
+    "Ahmad Hassan"
+   ],
+   "release_date": "2025-05-30",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.247484693508996,
+   "listeners": 1412,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:2GM9oUHslajrWjYCdSfrPb",
+   "name": "Birsa",
+   "artists": [
+    "Indian Ocean"
+   ],
+   "release_date": "2026-11-15",
+   "kind": "fresh",
+   "source": "new release; same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 31012,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "Indian Fusion",
+    "Fusion",
+    "sufi"
+   ],
+   "reason": "fresh; new release; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:68owFhnEhniGx0JodcGODl",
+   "name": "Zamanay",
+   "artists": [
+    "Ali Alvi",
+    "Abdul Hannan",
+    "Shahmeer Raza Khan"
+   ],
+   "release_date": "2022-11-22",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.186699792568806,
+   "listeners": 7325,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:3AEIF8l931I0sdJHbscB7J",
+   "name": "Love Drunk",
+   "artists": [
+    "Ali Alvi",
+    "Arhum Sameed"
+   ],
+   "release_date": "2024-01-17",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 1.186699792568806,
+   "listeners": 7325,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:4CymF5bUmyWXSzPrVQcDF7",
+   "name": "Love Me Through",
+   "artists": [
+    "Coco Jones"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as SZA",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.6158314925132633,
+   "listeners": 371942,
+   "tags": [
+    "pop",
+    "rnb",
+    "soul",
+    "Disney",
+    "r&b"
+   ],
+   "reason": "fresh; new release; same scene as SZA"
+  },
+  {
+   "uri": "spotify:track:1DX1xAD6eczHGjIGb9aWmJ",
+   "name": "謝了",
+   "artists": [
+    "Josh"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release; same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5125295183541383,
+   "listeners": 36793,
+   "tags": [
+    "Bhangra",
+    "post hardcore",
+    "bollywood",
+    "techno",
+    "screamo"
+   ],
+   "reason": "fresh; new release; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:6VyOTsB70hWuaiSsxnSy6q",
+   "name": "Raaz Tera Mera",
+   "artists": [
+    "Akanksha Sethi"
+   ],
+   "release_date": "2022-06-02",
+   "kind": "deep cut",
+   "source": "same scene as Omar Mukhtar",
+   "cluster": "indie dudududududu",
+   "sim": 1.2360683292718475,
+   "listeners": 5121,
+   "tags": [
+    "singer songwriter",
+    "indie",
+    "india",
+    "Hindie",
+    "indian indie"
+   ],
+   "reason": "deep cut; same scene as Omar Mukhtar"
+  },
+  {
+   "uri": "spotify:track:6G5s0F73hGMdl4GlQXSbR9",
+   "name": "Ek Pal",
+   "artists": [
+    "Akanksha Sethi"
+   ],
+   "release_date": "2022-10-13",
+   "kind": "deep cut",
+   "source": "same scene as Omar Mukhtar",
+   "cluster": "indie dudududududu",
+   "sim": 1.2360683292718475,
+   "listeners": 5121,
+   "tags": [
+    "singer songwriter",
+    "indie",
+    "india",
+    "Hindie",
+    "indian indie"
+   ],
+   "reason": "deep cut; same scene as Omar Mukhtar"
+  },
+  {
+   "uri": "spotify:track:77yFIljzPcltQcpI89xOnr",
+   "name": "Thaen Thaen Thaen",
+   "artists": [
+    "Vidyasagar",
+    "Udit Narayan",
+    "Shreya Ghoshal",
+    "Yugabharathi"
+   ],
+   "release_date": "2026-01-20",
+   "kind": "deep cut",
+   "source": "same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9853320473262961,
+   "listeners": 19329,
+   "tags": [
+    "kollywood",
+    "tamil",
+    "Soundtrack",
+    "Indian",
+    "india"
+   ],
+   "reason": "deep cut; same scene as A.R. Rahman"
+  },
+  {
+   "uri": "spotify:track:0kkkNUhAlQwm2WyMMt63qo",
+   "name": "Malare",
+   "artists": [
+    "Vidyasagar",
+    "S. P. Balasubrahmanyam",
+    "S. Janaki",
+    "Vairamuthu"
+   ],
+   "release_date": "1995-02-20",
+   "kind": "deep cut",
+   "source": "same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9853320473262961,
+   "listeners": 19329,
+   "tags": [
+    "kollywood",
+    "tamil",
+    "Soundtrack",
+    "Indian",
+    "india"
+   ],
+   "reason": "deep cut; same scene as A.R. Rahman"
+  },
+  {
+   "uri": "spotify:track:65dvxc4Kctq3JIJ2BkKKMj",
+   "name": "Munbe Vaa",
+   "artists": [
+    "Naresh Iyer",
+    "Shreya Ghoshal",
+    "Vaali"
+   ],
+   "release_date": "2006-08-03",
+   "kind": "deep cut",
+   "source": "same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9621759593331322,
+   "listeners": 22841,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "saj",
+    "sa",
+    "Naresh Iyer"
+   ],
+   "reason": "deep cut; same scene as A.R. Rahman"
+  },
+  {
+   "uri": "spotify:track:0X0Y2AnYuIdn9arB8P6EB4",
+   "name": "Nenu Nuvvantu",
+   "artists": [
+    "Naresh Iyer",
+    "Nadeesh",
+    "U.V.Jackey"
+   ],
+   "release_date": "2021-07-07",
+   "kind": "deep cut",
+   "source": "same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9621759593331322,
+   "listeners": 22841,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "saj",
+    "sa",
+    "Naresh Iyer"
+   ],
+   "reason": "deep cut; same scene as A.R. Rahman"
+  },
+  {
+   "uri": "spotify:track:1oH6oeK8iKeRL9VTQY5w2r",
+   "name": "Lifetime",
+   "artists": [
+    "Tobiahs"
+   ],
+   "release_date": "2024-01-12",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.6839751822826795,
+   "listeners": 141438,
+   "tags": [
+    "House",
+    "electronic",
+    "garage",
+    "dance",
+    "Lebanon"
+   ],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:2lFg6N5CQ1lh3kJUHmtEf4",
+   "name": "Angel of Mine",
+   "artists": [
+    "Tobiahs"
+   ],
+   "release_date": "2025-01-17",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.6839751822826795,
+   "listeners": 141438,
+   "tags": [
+    "House",
+    "electronic",
+    "garage",
+    "dance",
+    "Lebanon"
+   ],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:6C6u94AZlturaUaFTmfgFp",
+   "name": "Putham Puthu Kaalai",
+   "artists": [
+    "S. Janaki"
+   ],
+   "release_date": "1981-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5125295183541383,
+   "listeners": 18486,
+   "tags": [
+    "carnatic",
+    "female vocalists",
+    "bollywood",
+    "Indian",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:02zPo0Dt0R4TTFY5zLJZnK",
+   "name": "Neele Neele Ambar Par - Male Version",
+   "artists": [
+    "Kalyanji-Anandji",
+    "Kishore Kumar"
+   ],
+   "release_date": "1983-06-10",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5125295183541383,
+   "listeners": 36730,
+   "tags": [
+    "india",
+    "bollywood",
+    "psychedelic",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:2ff0DqG4icPsm0N6M4em6h",
+   "name": "Tristeza",
+   "artists": [
+    "JOSH"
+   ],
+   "release_date": "2025-01-23",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5125295183541383,
+   "listeners": 36779,
+   "tags": [
+    "Bhangra",
+    "post hardcore",
+    "bollywood",
+    "techno",
+    "Hindi"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:2KEJ0tKc3K8f88JMLrc3vm",
+   "name": "Tere Ishq Mein",
+   "artists": [
+    "Gulzar"
+   ],
+   "release_date": "2002",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7667,
+   "tags": [
+    "Hindi",
+    "folk",
+    "World Music",
+    "world",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:33IlpTp09vVa3VSTm4A5ol",
+   "name": "Gulzar Speaks - Khwab",
+   "artists": [
+    "Gulzar"
+   ],
+   "release_date": "2000-06-02",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7667,
+   "tags": [
+    "Hindi",
+    "folk",
+    "World Music",
+    "world",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:0Zf600OzCzKO2Io3J6yhBT",
+   "name": "Chunariya - Part II - Raavan / Soundtrack Version",
+   "artists": [
+    "Chitra Singh"
+   ],
+   "release_date": "1984-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 8812,
+   "tags": [
+    "Ghazal",
+    "Hindi",
+    "Indian",
+    "desi",
+    "80s"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:3FAcBQ6c6HrRlvvl51ldyF",
+   "name": "Cham Cham Karta",
+   "artists": [
+    "Vaishali Samant"
+   ],
+   "release_date": "2018-05-28",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 10701,
+   "tags": [
+    "lesser known yet streamable artists",
+    "Hindi",
+    "marathi",
+    "All",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:7eiEe8Y8no9LIK0AKlu6Yy",
+   "name": "Yahan Pe",
+   "artists": [
+    "Khayek"
+   ],
+   "release_date": "2021-04-09",
+   "kind": "deep cut",
+   "source": "same scene as Omar Mukhtar",
+   "cluster": "indie dudududududu",
+   "sim": 0.8675547310158347,
+   "listeners": 6234,
+   "tags": [
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Omar Mukhtar"
+  },
+  {
+   "uri": "spotify:track:5dcMogC1VCsA0QVLHRXKtZ",
+   "name": "Maar Denge",
+   "artists": [
+    "Khayek"
+   ],
+   "release_date": "2022-07-01",
+   "kind": "deep cut",
+   "source": "same scene as Omar Mukhtar",
+   "cluster": "indie dudududududu",
+   "sim": 0.8675547310158347,
+   "listeners": 6234,
+   "tags": [
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Omar Mukhtar"
+  },
+  {
+   "uri": "spotify:track:3GIxNehfNB1vsDCTWBoGiU",
+   "name": "Ahista",
+   "artists": [
+    "Pankaj Udhas"
+   ],
+   "release_date": "1999",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 30743,
+   "tags": [
+    "Ghazal",
+    "Hindi",
+    "Indian",
+    "Pankaj Udhas",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:160gi5xsirirRzlSdeorlO",
+   "name": "Do Lafzon Ki Hai Dil Ki Kahani",
+   "artists": [
+    "Amitabh Bachchan",
+    "Asha Bhosle",
+    "Sharad Kumar",
+    "R. D. Burman"
+   ],
+   "release_date": "1979-03-15",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 33424,
+   "tags": [
+    "Amitabh Bachchan",
+    "Hindi",
+    "bollywood",
+    "pop",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:6Y9FfWuWiaJ4pkmmM3umm2",
+   "name": "Rang Barse Bheege Chunarwali",
+   "artists": [
+    "Amitabh Bachchan"
+   ],
+   "release_date": "1981-07-29",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 33424,
+   "tags": [
+    "Amitabh Bachchan",
+    "Hindi",
+    "bollywood",
+    "pop",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:4Y92n8PLBev9d7ojEZCVbi",
+   "name": "Agar Tum Na Hote - Male Version",
+   "artists": [
+    "R. D. Burman",
+    "Kishore Kumar"
+   ],
+   "release_date": "1983-05-20",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 34348,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "funk",
+    "bollywood"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:1vgVsR5rkXGP4NmUcoroJH",
+   "name": "Aye Khuda",
+   "artists": [
+    "Salim Merchant"
+   ],
+   "release_date": "2010-03-15",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 38621,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "bollywood",
+    "Soundtrack",
+    "slow"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:2PRLuCoUGWfUpbBo7yWuJd",
+   "name": "Khudaya Ve",
+   "artists": [
+    "Salim Merchant"
+   ],
+   "release_date": "2009-06-23",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 38621,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "bollywood",
+    "Soundtrack",
+    "slow"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:4VosVUajzm6nzGlSb6nP3L",
+   "name": "Check It Out",
+   "artists": [
+    "Parmish Verma",
+    "Paradox"
+   ],
+   "release_date": "2023-06-27",
+   "kind": "deep cut",
+   "source": "same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 0.4664447232703694,
+   "listeners": 26088,
+   "tags": [
+    "india",
+    "Indian",
+    "mohali"
+   ],
+   "reason": "deep cut; same scene as Abhijeet Srivastava"
+  },
+  {
+   "uri": "spotify:track:32VAw8DL9ixX5XSW2VLcZ4",
+   "name": "Aam Jahe Munde",
+   "artists": [
+    "Parmish Verma",
+    "PARDHAAN",
+    "Desi Crew"
+   ],
+   "release_date": "2020-05-02",
+   "kind": "deep cut",
+   "source": "same scene as Abhijeet Srivastava",
+   "cluster": "indie dudududududu",
+   "sim": 0.4664447232703694,
+   "listeners": 26088,
+   "tags": [
+    "india",
+    "Indian",
+    "mohali"
+   ],
+   "reason": "deep cut; same scene as Abhijeet Srivastava"
+  },
+  {
+   "uri": "spotify:track:5n1z4byTO4NyGCMipY1zeq",
+   "name": "Nazr-E-Karam (From \"Between Distances\")",
+   "artists": [
+    "Aditya Rikhari",
+    "Shreya Ghoshal",
+    "Ravator"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 12.753273060079712,
+   "listeners": 100173,
+   "tags": [
+    "Indian",
+    "india",
+    "Hindie"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 35
+}
