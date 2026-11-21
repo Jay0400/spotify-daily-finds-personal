@@ -1,0 +1,647 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:07pmWp10yqaphv5YTm1dpN",
+   "name": "Aakhri Saans",
+   "artists": [
+    "Samad - Bharath",
+    "Samad Khan",
+    "Bharath"
+   ],
+   "release_date": "2025-01-10",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 2.1314021114911004,
+   "listeners": 1551,
+   "tags": [],
+   "reason": "deep cut; indie vibe fits dudududududu cluster"
+  },
+  {
+   "uri": "spotify:track:21FgEU0cc5HEs2nEdyIpqH",
+   "name": "Akhi Anguri Otha Khajuri",
+   "artists": [
+    "Babul Supriyo"
+   ],
+   "release_date": "2026-11-18",
+   "kind": "fresh",
+   "source": "new release; same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 11344,
+   "tags": [
+    "Hindi",
+    "pop",
+    "india",
+    "Indian",
+    "male vocalist"
+   ],
+   "reason": "fresh 4d; hindi pop aligns with hindi cluster"
+  },
+  {
+   "uri": "spotify:track:5RjTtwR41QvKGrsjdzhvot",
+   "name": "Lajakuli Lata Tume",
+   "artists": [
+    "Babul Supriyo",
+    "Ira Mohanty"
+   ],
+   "release_date": "2026-11-18",
+   "kind": "fresh",
+   "source": "new release; same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 11344,
+   "tags": [
+    "Hindi",
+    "pop",
+    "india",
+    "Indian",
+    "male vocalist"
+   ],
+   "reason": "fresh 4d; hindi pop suits hindi taste"
+  },
+  {
+   "uri": "spotify:track:2Cv4dJS7llHmyahS0RivVj",
+   "name": "Mere Ho Tum",
+   "artists": [
+    "Prabhakar Raj"
+   ],
+   "release_date": "2024-04-12",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.9194293230402505,
+   "listeners": 1442,
+   "tags": [],
+   "reason": "deep cut; indie vibe for dudududududu"
+  },
+  {
+   "uri": "spotify:track:1j1ktTrkcHLVY7iTnYlZXH",
+   "name": "Lekin - The Mirror Song",
+   "artists": [
+    "Prabhakar Raj",
+    "Nayan Joshi",
+    "Kshitij Shrivastava"
+   ],
+   "release_date": "2025-02-28",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.9194293230402505,
+   "listeners": 1442,
+   "tags": [],
+   "reason": "deep cut; indie vibe fits dudududududu"
+  },
+  {
+   "uri": "spotify:track:2gTF3yPxvDpW2EAYbOVeIt",
+   "name": "JOY (God Only Knows)",
+   "artists": [
+    "Joy Anonymous"
+   ],
+   "release_date": "2022-12-23",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.6878987469363267,
+   "listeners": 111860,
+   "tags": [
+    "House",
+    "electronic",
+    "UK Garage",
+    "techno",
+    "Drum and bass"
+   ],
+   "reason": "deep cut; electronic house for electronic cluster"
+  },
+  {
+   "uri": "spotify:track:54iObwQSnD55TMgmbIeMPp",
+   "name": "He Tane Jata Joi",
+   "artists": [
+    "Parthiv Gohil"
+   ],
+   "release_date": "2018-10-06",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 3639,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "bollywood",
+    "india",
+    "Gujarati"
+   ],
+   "reason": "deep cut; indie Hindi fits dudududududu"
+  },
+  {
+   "uri": "spotify:track:2XwxYnx9hyCVKjuFb4PO7X",
+   "name": "BLUNTONOMICS",
+   "artists": [
+    "colle$ttye",
+    "Wiz Khalifa"
+   ],
+   "release_date": "2025-11-20",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4986,
+   "tags": [
+    "rap",
+    "Hindi",
+    "rage"
+   ],
+   "reason": "deep cut; rap Hindi adds desi hip hop flavor"
+  },
+  {
+   "uri": "spotify:track:68hWwtyJJYNB7XbFMuSPez",
+   "name": "CGPA",
+   "artists": [
+    "colle$ttye"
+   ],
+   "release_date": "2025-04-12",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4986,
+   "tags": [
+    "rap",
+    "Hindi",
+    "rage"
+   ],
+   "reason": "deep cut; rap Hindi suits desi hip hop"
+  },
+  {
+   "uri": "spotify:track:5ajye9OHRuibHsdaEzyRij",
+   "name": "intro",
+   "artists": [
+    "jaiyash",
+    "Sarcastically Kumar"
+   ],
+   "release_date": "2022-03-25",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 5805,
+   "tags": [
+    "auto-tune",
+    "Hindi",
+    "trap",
+    "Desi Hip Hop",
+    "Kolkata"
+   ],
+   "reason": "deep cut; auto‑tune Hindi fits indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:3acsNhkPp9gHSsamIsw0xO",
+   "name": "life gets hard",
+   "artists": [
+    "iilliaa"
+   ],
+   "release_date": "2023-11-10",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.747644734169883,
+   "listeners": 59265,
+   "tags": [
+    "deep house",
+    "House"
+   ],
+   "reason": "deep cut; deep house for electronic cluster"
+  },
+  {
+   "uri": "spotify:track:5CFiKvfU476EZrcLMvixnU",
+   "name": "FWM (Not Really Me) iilliaa Remix",
+   "artists": [
+    "iilliaa",
+    "alan vuong"
+   ],
+   "release_date": "2024-05-24",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.747644734169883,
+   "listeners": 59265,
+   "tags": [
+    "deep house",
+    "House"
+   ],
+   "reason": "deep cut; deep house remix fits electronic taste"
+  },
+  {
+   "uri": "spotify:track:0SO0MHZO8FbjmcpL120TnI",
+   "name": "Tell Me",
+   "artists": [
+    "Rock City"
+   ],
+   "release_date": "2007-09-05",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.6157920421096202,
+   "listeners": 110395,
+   "tags": [
+    "rnb",
+    "power pop",
+    "Hip-Hop",
+    "hip hop",
+    "r&b"
+   ],
+   "reason": "deep cut; rnb power pop adds cross‑genre flavor"
+  },
+  {
+   "uri": "spotify:track:7aov6aTaB1H33y2O8CKOR2",
+   "name": "Mary",
+   "artists": [
+    "Rock City"
+   ],
+   "release_date": "2007-09-05",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.6157920421096202,
+   "listeners": 110395,
+   "tags": [
+    "rnb",
+    "power pop",
+    "Hip-Hop",
+    "hip hop",
+    "r&b"
+   ],
+   "reason": "deep cut; rnb power pop fits desi hip hop mix"
+  },
+  {
+   "uri": "spotify:track:6kmXHLDDK7RQXTjHooTCzH",
+   "name": "Iced Tea",
+   "artists": [
+    "Joyce Wrice",
+    "KAYTRANADA"
+   ],
+   "release_date": "2022-03-16",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.6157920421096202,
+   "listeners": 229801,
+   "tags": [
+    "rnb",
+    "soul",
+    "pop",
+    "female vocalists",
+    "american"
+   ],
+   "reason": "deep cut; rnb soul suits desi hip hop vibe"
+  },
+  {
+   "uri": "spotify:track:5Sf02v5Q9Z9Ewfxmn69JOt",
+   "name": "Kaytra's Interlude (feat. KAYTRANADA)",
+   "artists": [
+    "Joyce Wrice",
+    "KAYTRANADA"
+   ],
+   "release_date": "2021-03-19",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.6157920421096202,
+   "listeners": 229801,
+   "tags": [
+    "rnb",
+    "soul",
+    "pop",
+    "female vocalists",
+    "american"
+   ],
+   "reason": "deep cut; rnb soul interlude matches desi hip hop"
+  },
+  {
+   "uri": "spotify:track:366F63FabuH9DCDGxaMnAC",
+   "name": "my type",
+   "artists": [
+    "jaiyash",
+    "Adil"
+   ],
+   "release_date": "2025-07-31",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 5805,
+   "tags": [
+    "auto-tune",
+    "Hindi",
+    "trap",
+    "Desi Hip Hop",
+    "Kolkata"
+   ],
+   "reason": "deep cut; auto‑tune Hindi matches indie cluster"
+  },
+  {
+   "uri": "spotify:track:2d3hA3u1tT60HrlICs3K0H",
+   "name": "So Gaya Yeh Jahan",
+   "artists": [
+    "Nitin Mukesh",
+    "Alka Yagnik",
+    "Shabbir Kumar",
+    "Laxmikant–Pyarelal",
+    "Javed Akhtar"
+   ],
+   "release_date": "1988-06-10",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 8170,
+   "tags": [
+    "Hindi",
+    "Soundtrack",
+    "bollywood",
+    "ost",
+    "King Uncle"
+   ],
+   "reason": "deep cut; classic Hindi soundtrack for indie cluster"
+  },
+  {
+   "uri": "spotify:track:7pWAX5kJBULFTDNiH8oB42",
+   "name": "Akela Hoon",
+   "artists": [
+    "AMAN"
+   ],
+   "release_date": "2020-09-14",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 12017,
+   "tags": [
+    "Hindi",
+    "indie",
+    "Progressive House",
+    "All",
+    "Oriental"
+   ],
+   "reason": "deep cut; Hindi indie aligns with dudududududu"
+  },
+  {
+   "uri": "spotify:track:2XR2zint0bHYy6lzF524Xa",
+   "name": "Roya Tha!",
+   "artists": [
+    "AMAN"
+   ],
+   "release_date": "2024-11-08",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 12017,
+   "tags": [
+    "Hindi",
+    "indie",
+    "Progressive House",
+    "All",
+    "Oriental"
+   ],
+   "reason": "deep cut; Hindi indie fits indie cluster"
+  },
+  {
+   "uri": "spotify:track:6IQgfOa99V132k3A6tuSpo",
+   "name": "Bahon Ke Darmiyan - The Unwind Mix",
+   "artists": [
+    "Raman Mahadevan",
+    "Anweshaa"
+   ],
+   "release_date": "2021-05-14",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 16844,
+   "tags": [
+    "Hindi",
+    "Indian",
+    "bollywood",
+    "shankar ehsaan loy",
+    "dr small jukebox"
+   ],
+   "reason": "deep cut; Hindi unwind mix suits indie vibe"
+  },
+  {
+   "uri": "spotify:track:5UHvVfewZKxwoB6gdhSFtr",
+   "name": "Monta Re",
+   "artists": [
+    "Swanand Kirkire",
+    "Amitabh Bhattacharya",
+    "Amit Trivedi"
+   ],
+   "release_date": "2013-05-29",
+   "kind": "deep cut",
+   "source": "same scene as Samad Khan",
+   "cluster": "indie dudududududu",
+   "sim": 1.160189325228594,
+   "listeners": 35587,
+   "tags": [
+    "All",
+    "india",
+    "ff"
+   ],
+   "reason": "deep cut; classic Indian song for indie cluster"
+  },
+  {
+   "uri": "spotify:track:4sZDyON3hp3bB9Y8uayqvT",
+   "name": "Aal Izz Well",
+   "artists": [
+    "Swanand Kirkire",
+    "Sonu Nigam",
+    "Shaan"
+   ],
+   "release_date": "2009-12-25",
+   "kind": "deep cut",
+   "source": "same scene as Samad Khan",
+   "cluster": "indie dudududududu",
+   "sim": 1.160189325228594,
+   "listeners": 35587,
+   "tags": [
+    "All",
+    "india",
+    "ff"
+   ],
+   "reason": "deep cut; classic Indian song fits indie taste"
+  },
+  {
+   "uri": "spotify:track:5J5Oam2frcy5zQnOCb3Cdr",
+   "name": "Udi Udi Jaye",
+   "artists": [
+    "Bhoomi Trivedi",
+    "Sukhwinder Singh",
+    "Karsan Sagathia"
+   ],
+   "release_date": "2017-01-24",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 22552,
+   "tags": [
+    "Soundtrack",
+    "Hindi",
+    "Indian",
+    "bollywood"
+   ],
+   "reason": "deep cut; Hindi soundtrack matches indie cluster"
+  },
+  {
+   "uri": "spotify:track:3G8o2zm7LaF6eeVuvLlrkJ",
+   "name": "3 Peg",
+   "artists": [
+    "Sharry Mann",
+    "Raviraj"
+   ],
+   "release_date": "2016-12-16",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 24612,
+   "tags": [
+    "Punjabi",
+    "pop",
+    "dance",
+    "world",
+    "Bhangra"
+   ],
+   "reason": "deep cut; Punjabi pop adds regional variety"
+  },
+  {
+   "uri": "spotify:track:0dHivy5XyTyVUVblagKrDQ",
+   "name": "Yaar Anmule",
+   "artists": [
+    "Sharry Mann"
+   ],
+   "release_date": "2011-09-10",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 24612,
+   "tags": [
+    "Punjabi",
+    "pop",
+    "dance",
+    "world",
+    "Bhangra"
+   ],
+   "reason": "deep cut; Punjabi pop fits indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:6khIvDBic1d3weeALlkLIc",
+   "name": "Dua",
+   "artists": [
+    "Hardbone boy",
+    "SINASH"
+   ],
+   "release_date": "2025-08-14",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 0.6547550648853063,
+   "listeners": 6500,
+   "tags": [
+    "Indian hip hop",
+    "hip hop",
+    "Indian"
+   ],
+   "reason": "deep cut; Indian hip hop for desi hip hop cluster"
+  },
+  {
+   "uri": "spotify:track:2QWFMlyKOlW3LTjv2GFXnG",
+   "name": "UCHHAL MAT!",
+   "artists": [
+    "Hardbone boy",
+    "Prathamesh",
+    "UZIII"
+   ],
+   "release_date": "2025-07-11",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 0.6547550648853063,
+   "listeners": 6500,
+   "tags": [
+    "Indian hip hop",
+    "hip hop",
+    "Indian"
+   ],
+   "reason": "deep cut; Indian hip hop suits desi hip hop taste"
+  },
+  {
+   "uri": "spotify:track:6MZCYPT3hZPzwJGLnXn1RF",
+   "name": "Bade Achhe Lagte Hain",
+   "artists": [
+    "Amit Kumar",
+    "R. D. Burman"
+   ],
+   "release_date": "1976-03-15",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 31029,
+   "tags": [
+    "bollywood",
+    "india",
+    "Soundtrack",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; Bollywood classic fits indie cluster"
+  },
+  {
+   "uri": "spotify:track:1v11XE8h74BlgoyHa6lCHg",
+   "name": "Hum tum kitne paas hai kitne",
+   "artists": [
+    "Amit Kumar"
+   ],
+   "release_date": "2023-11-08",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 31029,
+   "tags": [
+    "bollywood",
+    "india",
+    "Soundtrack",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; Bollywood classic matches indie vibe"
+  },
+  {
+   "uri": "spotify:track:4GrzhbZQQc9SrU4Vo6J3WY",
+   "name": "Yoon Shabnami",
+   "artists": [
+    "Monty Sharma",
+    "Parthiv Gohil"
+   ],
+   "release_date": "2007-09-14",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 35300,
+   "tags": [
+    "bollywood",
+    "All",
+    "Indian",
+    "Hindi"
+   ],
+   "reason": "deep cut; Bollywood mix aligns with indie cluster"
+  }
+ ],
+ "candidates": 33
+}
