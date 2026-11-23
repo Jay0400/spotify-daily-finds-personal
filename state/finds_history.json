@@ -737,7 +737,28 @@
   "spotify:track:2QWFMlyKOlW3LTjv2GFXnG": "2026-11-22",
   "spotify:track:6MZCYPT3hZPzwJGLnXn1RF": "2026-11-22",
   "spotify:track:1v11XE8h74BlgoyHa6lCHg": "2026-11-22",
-  "spotify:track:4GrzhbZQQc9SrU4Vo6J3WY": "2026-11-22"
+  "spotify:track:4GrzhbZQQc9SrU4Vo6J3WY": "2026-11-22",
+  "spotify:track:6vXsGq31tMd4e2rslIMrGs": "2026-11-23",
+  "spotify:track:1lNA4hfsfGmZFUE1U3zQyC": "2026-11-23",
+  "spotify:track:5JIOF1WiAnY53lIGaP1LOM": "2026-11-23",
+  "spotify:track:03feCelyQWaenjAikPb2Bi": "2026-11-23",
+  "spotify:track:1fCkF7DQKaccwvGq0S6UGz": "2026-11-23",
+  "spotify:track:7v7jCGjNJzmlzC4PLIp4Sm": "2026-11-23",
+  "spotify:track:5z3OntMXnKyyo3CsXHCHdl": "2026-11-23",
+  "spotify:track:77YLFQQFGSnnHN70tQh8mr": "2026-11-23",
+  "spotify:track:0Td7LGPSiXMQ7fLKXczFjM": "2026-11-23",
+  "spotify:track:0HPipMPKEGBxPG17oyG87l": "2026-11-23",
+  "spotify:track:5guYXHcB6WHzXPQxIHNbIv": "2026-11-23",
+  "spotify:track:3tp1wo61U3KQQ41o64Nvaf": "2026-11-23",
+  "spotify:track:7y4Ea1jROE6nUKNa9aPv06": "2026-11-23",
+  "spotify:track:2hUU49kNHcTedAStEfsJTv": "2026-11-23",
+  "spotify:track:5TSTuJiN3khl3UXq5JsR2x": "2026-11-23",
+  "spotify:track:4RQYucy6DQ8Djz9CEqb7U9": "2026-11-23",
+  "spotify:track:79LxaUkuRQrKmBF8VtHddE": "2026-11-23",
+  "spotify:track:69c3TizFHuPtBa7WTBTnXx": "2026-11-23",
+  "spotify:track:1qbbe3NDhzji6McfE0semr": "2026-11-23",
+  "spotify:track:430wsIhf0JvOqocAcOQ7VR": "2026-11-23",
+  "spotify:track:2wdoHn85hHuK5ZfxVPFt1w": "2026-11-23"
  },
  "runs": [
   {
@@ -1592,6 +1613,34 @@
     "spotify:track:6MZCYPT3hZPzwJGLnXn1RF": "Amit Kumar",
     "spotify:track:1v11XE8h74BlgoyHa6lCHg": "Amit Kumar",
     "spotify:track:4GrzhbZQQc9SrU4Vo6J3WY": "Monty Sharma"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-11-23",
+   "picks": {
+    "spotify:track:6vXsGq31tMd4e2rslIMrGs": "Mangal Singh",
+    "spotify:track:1lNA4hfsfGmZFUE1U3zQyC": "Swanand Kirkire",
+    "spotify:track:5JIOF1WiAnY53lIGaP1LOM": "Jayda G",
+    "spotify:track:03feCelyQWaenjAikPb2Bi": "Sudan Archives",
+    "spotify:track:1fCkF7DQKaccwvGq0S6UGz": "Sudan Archives",
+    "spotify:track:7v7jCGjNJzmlzC4PLIp4Sm": "Karneast",
+    "spotify:track:5z3OntMXnKyyo3CsXHCHdl": "Karneast",
+    "spotify:track:77YLFQQFGSnnHN70tQh8mr": "Mangal Singh",
+    "spotify:track:0Td7LGPSiXMQ7fLKXczFjM": "Rahul Deshpande",
+    "spotify:track:0HPipMPKEGBxPG17oyG87l": "Rahul Deshpande",
+    "spotify:track:5guYXHcB6WHzXPQxIHNbIv": "Reena Bhardwaj",
+    "spotify:track:3tp1wo61U3KQQ41o64Nvaf": "Reena Bhardwaj",
+    "spotify:track:7y4Ea1jROE6nUKNa9aPv06": "Hamsika Iyer",
+    "spotify:track:2hUU49kNHcTedAStEfsJTv": "Usha Mangeshkar",
+    "spotify:track:5TSTuJiN3khl3UXq5JsR2x": "Usha Mangeshkar",
+    "spotify:track:4RQYucy6DQ8Djz9CEqb7U9": "Michał Rudaś",
+    "spotify:track:79LxaUkuRQrKmBF8VtHddE": "Palash Sen",
+    "spotify:track:69c3TizFHuPtBa7WTBTnXx": "Jassi",
+    "spotify:track:1qbbe3NDhzji6McfE0semr": "Anusha Mani",
+    "spotify:track:430wsIhf0JvOqocAcOQ7VR": "Amit Trivedi",
+    "spotify:track:2wdoHn85hHuK5ZfxVPFt1w": "Jatin-Lalit"
    }
   }
  ],
