@@ -1,0 +1,662 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:7b3vbqhuJjGanjKbm9P9Gs",
+   "name": "Mumbai Sapno Ka Samandar",
+   "artists": [
+    "Emiway Bantai",
+    "Sunidhi Chauhan",
+    "Swaalina",
+    "MEMAX"
+   ],
+   "release_date": "2026-11-23",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 8.57499367113374,
+   "listeners": 26774,
+   "tags": [
+    "hindi rap",
+    "Indian"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:5u4Dp0PzE3sxpBFHb20J8A",
+   "name": "Wakhra Swag",
+   "artists": [
+    "Navv Inder",
+    "Badshah"
+   ],
+   "release_date": "2026-11-19",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 8.57499367113374,
+   "listeners": 27341,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:5OYKMhiZX5jUYMrwZGRMyz",
+   "name": "Parvah Nahi",
+   "artists": [
+    "Eden's Echo"
+   ],
+   "release_date": "2024-05-09",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 2.531144268492024,
+   "listeners": 1337,
+   "tags": [],
+   "reason": "deep cut; same scene as Niyam"
+  },
+  {
+   "uri": "spotify:track:3tXJ7efw0MgjH7ij95sbqD",
+   "name": "Khoobsurat",
+   "artists": [
+    "Eden's Echo"
+   ],
+   "release_date": "2024-09-19",
+   "kind": "deep cut",
+   "source": "same scene as Niyam",
+   "cluster": "indie dudududududu",
+   "sim": 2.531144268492024,
+   "listeners": 1337,
+   "tags": [],
+   "reason": "deep cut; same scene as Niyam"
+  },
+  {
+   "uri": "spotify:track:1SCW95qMmWGcLZQFpv63F3",
+   "name": "Jaat Ke Thaat (From Campus Diaries 2)",
+   "artists": [
+    "Vilen"
+   ],
+   "release_date": "2026-11-14",
+   "kind": "fresh",
+   "source": "new release; same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 2.234138787475987,
+   "listeners": 30498,
+   "tags": [
+    "rap",
+    "indie",
+    "india",
+    "outsider"
+   ],
+   "reason": "fresh; new release; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:4YWaFRjQVKGLsYqeXiLA5H",
+   "name": "Heartless",
+   "artists": [
+    "Zeeshan Ali",
+    "Umair Najmi",
+    "Kabeer Khan"
+   ],
+   "release_date": "2026-11-24",
+   "kind": "fresh",
+   "source": "new release; same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 1.6883211016276674,
+   "listeners": 26754,
+   "tags": [
+    "Ghazal",
+    "Punjabi",
+    "pakistan",
+    "urdu",
+    "Nazm"
+   ],
+   "reason": "fresh; new release; same scene as Hamza Malik"
+  },
+  {
+   "uri": "spotify:track:5j3ScyVTehy1whN3xHPgFc",
+   "name": "Jaati Nahi Teri Yaadein",
+   "artists": [
+    "Gabbar"
+   ],
+   "release_date": "2025-08-12",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 0.7450992274594723,
+   "listeners": 2308,
+   "tags": [],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:1wtLnqB9t3sm3DpPPRqiAK",
+   "name": "Mere Rehte",
+   "artists": [
+    "Vishal Mishra",
+    "Amitabh Bhattacharya"
+   ],
+   "release_date": "2026-11-23",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 8.57499367113374,
+   "listeners": 118130,
+   "tags": [
+    "Soundtrack",
+    "Hindi",
+    "india",
+    "Indian",
+    "bollywood"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:0YT1SVUhTE6HFFU4OHRalz",
+   "name": "Ucha Lamba Kad",
+   "artists": [
+    "Anand Raj Anand",
+    "Kalpana Patowary",
+    "Chorus"
+   ],
+   "release_date": "2007-11-21",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.5125295183541383,
+   "listeners": 34512,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "easy listening",
+    "Soundtrack",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:0YCPCY9WhQFMFtoSpj6dhL",
+   "name": "Kiya Kiya",
+   "artists": [
+    "Anand Raj Anand",
+    "Shweta Pandit"
+   ],
+   "release_date": "2007-11-21",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.5125295183541383,
+   "listeners": 34512,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "easy listening",
+    "Soundtrack",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:4lhWIsKyduPcocDcphM05j",
+   "name": "Beparwah Dil",
+   "artists": [
+    "RAAHIE"
+   ],
+   "release_date": "2018-06-28",
+   "kind": "deep cut",
+   "source": "same scene as Osho Jain",
+   "cluster": "indie dudududududu",
+   "sim": 0.3865831818753615,
+   "listeners": 354,
+   "tags": [
+    "Hindie",
+    "singer songwriter",
+    "indian rock"
+   ],
+   "reason": "deep cut; same scene as Osho Jain"
+  },
+  {
+   "uri": "spotify:track:14GyonQNNNBHyzeXeYTJCX",
+   "name": "Intezaar",
+   "artists": [
+    "RAAHIE"
+   ],
+   "release_date": "2018-06-28",
+   "kind": "deep cut",
+   "source": "same scene as Osho Jain",
+   "cluster": "indie dudududududu",
+   "sim": 0.3865831818753615,
+   "listeners": 354,
+   "tags": [
+    "Hindie",
+    "singer songwriter",
+    "indian rock"
+   ],
+   "reason": "deep cut; same scene as Osho Jain"
+  },
+  {
+   "uri": "spotify:track:1euD2cXVxhugJWRNjNa8fL",
+   "name": "Tujh Mein Basi Meri Jaan",
+   "artists": [
+    "Pritam",
+    "Sonu Nigam",
+    "Shreya Ghoshal",
+    "Amitabh Bhattacharya"
+   ],
+   "release_date": "2026-11-23",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 8.57499367113374,
+   "listeners": 329122,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "All",
+    "Indian",
+    "Soundtrack"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:32GOfiLnbER2VOOxJkg29P",
+   "name": "Forever",
+   "artists": [
+    "ZULAN"
+   ],
+   "release_date": "2025-04-11",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.8576202064920275,
+   "listeners": 111696,
+   "tags": [
+    "argentina",
+    "electronic",
+    "United States"
+   ],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:5TpWybXTsLTUAj4WcUYkP0",
+   "name": "Campeón",
+   "artists": [
+    "ZULAN"
+   ],
+   "release_date": "2025-06-27",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.8576202064920275,
+   "listeners": 111696,
+   "tags": [
+    "argentina",
+    "electronic",
+    "United States"
+   ],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:5TQq3QfG2tXGZum3GvBmkm",
+   "name": "Supermarket",
+   "artists": [
+    "Say Now"
+   ],
+   "release_date": "2025-10-10",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.6157920421096202,
+   "listeners": 277618,
+   "tags": [
+    "rnb",
+    "pop",
+    "british",
+    "dance",
+    "Girl Groups"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:3LN7i6dp0VlW9rD5H5uDOJ",
+   "name": "Brick By Brick",
+   "artists": [
+    "Say Now"
+   ],
+   "release_date": "2025-06-05",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.6157920421096202,
+   "listeners": 277618,
+   "tags": [
+    "rnb",
+    "pop",
+    "british",
+    "dance",
+    "Girl Groups"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:7lR0wEfMyfL2t5glnspr6K",
+   "name": "Henna Henna",
+   "artists": [
+    "The Bombay Royale"
+   ],
+   "release_date": "2014-06-02",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5125295183541383,
+   "listeners": 37128,
+   "tags": [
+    "funk",
+    "bollywood",
+    "Surf",
+    "australian",
+    "surf rock"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:6EX7uLgbFIA07JTPka3IB8",
+   "name": "The River",
+   "artists": [
+    "The Bombay Royale"
+   ],
+   "release_date": "2014-06-02",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5125295183541383,
+   "listeners": 37128,
+   "tags": [
+    "funk",
+    "bollywood",
+    "Surf",
+    "australian",
+    "surf rock"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:1CODAIfeSTMzIgBK0S3H5S",
+   "name": "Starting Line",
+   "artists": [
+    "Luke Hemmings"
+   ],
+   "release_date": "2021-08-13",
+   "kind": "deep cut",
+   "source": "same scene as One Direction",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.4594076994180977,
+   "listeners": 344253,
+   "tags": [
+    "pop rock",
+    "pop",
+    "alternative rock",
+    "rock",
+    "power pop"
+   ],
+   "reason": "deep cut; same scene as One Direction"
+  },
+  {
+   "uri": "spotify:track:4FSIfpGQEdJsLXIbufqvOo",
+   "name": "Baby Blue",
+   "artists": [
+    "Luke Hemmings"
+   ],
+   "release_date": "2021-08-13",
+   "kind": "deep cut",
+   "source": "same scene as One Direction",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.4594076994180977,
+   "listeners": 344253,
+   "tags": [
+    "pop rock",
+    "pop",
+    "alternative rock",
+    "rock",
+    "power pop"
+   ],
+   "reason": "deep cut; same scene as One Direction"
+  },
+  {
+   "uri": "spotify:track:3Q73pRMxIsbms1G9GLQ3zI",
+   "name": "Bhootni Ke (From \"Singh Is Kinng\")",
+   "artists": [
+    "Pritam",
+    "Daler Mehndi",
+    "Bhimal Oberoi"
+   ],
+   "release_date": "2026-11-19",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 8.57499367113374,
+   "listeners": 329122,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "All",
+    "Indian",
+    "Soundtrack"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:3Q8WCb10T1EWrjQyb3DCTr",
+   "name": "Tera Naam Liya",
+   "artists": [
+    "Manhar Udhas",
+    "Anuradha Paudwal",
+    "Laxmikant–Pyarelal"
+   ],
+   "release_date": "1989-01-27",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 6680,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "world",
+    "Soundtrack",
+    "World Music"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:3hiBVLrHQ3GMfTrnc39dC0",
+   "name": "Gali Gali Mein",
+   "artists": [
+    "Manhar Udhas",
+    "Alka Yagnik"
+   ],
+   "release_date": "1989-12-31",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 6680,
+   "tags": [
+    "Hindi",
+    "bollywood",
+    "world",
+    "Soundtrack",
+    "World Music"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:5dzFvjSepxmM7seLC8TxDG",
+   "name": "Chunariya - Part I - Raavan / Soundtrack Version",
+   "artists": [
+    "Chitra Singh"
+   ],
+   "release_date": "1984-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 8812,
+   "tags": [
+    "Ghazal",
+    "Hindi",
+    "Indian",
+    "desi",
+    "80s"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:0QOJABRwcIx5WfzILs47eJ",
+   "name": "Latthay Di Chaadar",
+   "artists": [
+    "Hari & Sukhmani"
+   ],
+   "release_date": "2018-12-24",
+   "kind": "deep cut",
+   "source": "same scene as Omar Mukhtar",
+   "cluster": "indie dudududududu",
+   "sim": 0.8445104321531597,
+   "listeners": 4869,
+   "tags": [
+    "india",
+    "pop",
+    "india-fusion"
+   ],
+   "reason": "deep cut; same scene as Omar Mukhtar"
+  },
+  {
+   "uri": "spotify:track:5ArU5yhZCH55cjGmo1102r",
+   "name": "Kashti",
+   "artists": [
+    "Desert Rock"
+   ],
+   "release_date": "2019-02-20",
+   "kind": "deep cut",
+   "source": "same scene as Osho Jain",
+   "cluster": "indie dudududududu",
+   "sim": 0.3865831818753615,
+   "listeners": 1125,
+   "tags": [
+    "Indie-Rock",
+    "indie",
+    "india",
+    "indian rock",
+    "Hindie"
+   ],
+   "reason": "deep cut; same scene as Osho Jain"
+  },
+  {
+   "uri": "spotify:track:6t6bhHNvoeB5sofybu47Pf",
+   "name": "Wo Manzar",
+   "artists": [
+    "Desert Rock"
+   ],
+   "release_date": "2020-01-10",
+   "kind": "deep cut",
+   "source": "same scene as Osho Jain",
+   "cluster": "indie dudududududu",
+   "sim": 0.3865831818753615,
+   "listeners": 1125,
+   "tags": [
+    "Indie-Rock",
+    "indie",
+    "india",
+    "indian rock",
+    "Hindie"
+   ],
+   "reason": "deep cut; same scene as Osho Jain"
+  },
+  {
+   "uri": "spotify:track:4x6hxkEuw1XLIwUkUJcDbf",
+   "name": "Kaisi Hai Ye Rut",
+   "artists": [
+    "Srinivas"
+   ],
+   "release_date": "2001-06-22",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 22831,
+   "tags": [
+    "tamil",
+    "kollywood",
+    "Indian",
+    "Hindi",
+    "bollywood"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:3mrFhHALZLJ4ZIEiS5IPy1",
+   "name": "Endrendrum Punnagai",
+   "artists": [
+    "Srinivas",
+    "Clinton Cerejo",
+    "Praveen",
+    "Shankar"
+   ],
+   "release_date": "2000-12-31",
+   "kind": "deep cut",
+   "source": "same scene as Zaeden",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 22831,
+   "tags": [
+    "tamil",
+    "kollywood",
+    "Indian",
+    "Hindi",
+    "bollywood"
+   ],
+   "reason": "deep cut; same scene as Zaeden"
+  },
+  {
+   "uri": "spotify:track:0mIN35QnVz5nl0DfpHBhmy",
+   "name": "Bikhra",
+   "artists": [
+    "Abdul Hannan"
+   ],
+   "release_date": "2024-02-23",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 0.6840891214299117,
+   "listeners": 39759,
+   "tags": [
+    "jazz",
+    "free jazz",
+    "mega rare",
+    "pakistan"
+   ],
+   "reason": "deep cut; same scene as Vishalrc"
+  },
+  {
+   "uri": "spotify:track:2lp1Tsn8H6mq0bzXgOeLHY",
+   "name": "O Yaara",
+   "artists": [
+    "Abdul Hannan",
+    "Kaavish"
+   ],
+   "release_date": "2024-05-12",
+   "kind": "deep cut",
+   "source": "same scene as Vishalrc",
+   "cluster": "indie dudududududu",
+   "sim": 0.6840891214299117,
+   "listeners": 39759,
+   "tags": [
+    "jazz",
+    "free jazz",
+    "mega rare",
+    "pakistan"
+   ],
+   "reason": "deep cut; same scene as Vishalrc"
+  }
+ ],
+ "candidates": 33
+}
