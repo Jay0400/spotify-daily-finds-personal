@@ -1,0 +1,374 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:6vETy10nW9wXcFCb8JnBC6",
+   "name": "Radhe Radhe",
+   "artists": [
+    "G. V. Prakash",
+    "Lipsika Bhashyam",
+    "Sreemani"
+   ],
+   "release_date": "2026-11-21",
+   "kind": "fresh",
+   "source": "new release; same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 1.3497508837418575,
+   "listeners": 35239,
+   "tags": [
+    "india",
+    "Indian",
+    "tamil",
+    "kollywood"
+   ],
+   "reason": "fresh; new release; same scene as A.R. Rahman"
+  },
+  {
+   "uri": "spotify:track:4znOjvj4f8yuAPsma3ejmM",
+   "name": "Chitti Chitti Cheema",
+   "artists": [
+    "G. V. Prakash",
+    "Ramya Behara",
+    "Sreemani"
+   ],
+   "release_date": "2026-11-21",
+   "kind": "fresh",
+   "source": "new release; same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 1.3497508837418575,
+   "listeners": 35239,
+   "tags": [
+    "india",
+    "Indian",
+    "tamil",
+    "kollywood"
+   ],
+   "reason": "fresh; new release; same scene as A.R. Rahman"
+  },
+  {
+   "uri": "spotify:track:6JCJjssWX7kzHXhy41Ar1s",
+   "name": "Veda - Acoustic",
+   "artists": [
+    "Anıl Emre Daldal"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release; same scene as Cigarettes After Sex",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.8171826963557073,
+   "listeners": 240773,
+   "tags": [
+    "turkish"
+   ],
+   "reason": "fresh; new release; same scene as Cigarettes After Sex"
+  },
+  {
+   "uri": "spotify:track:7png1GrpDhNEET4icINKR7",
+   "name": "Right Here Right Now - Hip-Hop Mix",
+   "artists": [
+    "Abhishek Bachchan",
+    "Sunidhi Chauhan",
+    "Vishal-Shekhar",
+    "Dj Naved"
+   ],
+   "release_date": "2005-12-16",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 16353,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "india",
+    "bollywood",
+    "born in bombay"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:3l7vUdzFY1zr2ilOVtukO8",
+   "name": "Lagi Aaj Sawan Ki",
+   "artists": [
+    "Suresh Wadkar",
+    "Anupama"
+   ],
+   "release_date": "1989-09-14",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 35376,
+   "tags": [
+    "Indian",
+    "mantra",
+    "Soundtrack",
+    "Hindi",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:3CoMCZaNOWWgCDeVCGD29q",
+   "name": "I Am A Disco Dancer",
+   "artists": [
+    "Vijay Benedict"
+   ],
+   "release_date": "1982-12-10",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 7791,
+   "tags": [
+    "Indian",
+    "bollywood",
+    "indian disco",
+    "80s",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:2PYB7uRpA1k6X2Q1tnbUAM",
+   "name": "Kasam Paida Karnewale Ki",
+   "artists": [
+    "Vijay Benedict"
+   ],
+   "release_date": "1984-11-23",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 7791,
+   "tags": [
+    "Indian",
+    "bollywood",
+    "indian disco",
+    "80s",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:4Jwes4qshAzDjBiUwGPZeR",
+   "name": "Voyager - Marlon Hoffstadt aka DJ Daddy Trance Remix",
+   "artists": [
+    "Tjade",
+    "Marlon Hoffstadt",
+    "DJ Daddy Trance"
+   ],
+   "release_date": "2022-07-25",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 9507,
+   "tags": [
+    "italo-disco",
+    "bollywood",
+    "trance",
+    "netherlands",
+    "hindi vocals"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:5OKA4LawR8qw0XIlZ96brd",
+   "name": "In Contact",
+   "artists": [
+    "Tjade"
+   ],
+   "release_date": "2022-07-25",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 9507,
+   "tags": [
+    "italo-disco",
+    "bollywood",
+    "trance",
+    "netherlands",
+    "hindi vocals"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:1I9hvYlkNHmrUyIsRMdF8Y",
+   "name": "Tera Rang Balle Balle",
+   "artists": [
+    "Jaspinder Narula",
+    "Sonu Nigam"
+   ],
+   "release_date": "1998-11-20",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 10198,
+   "tags": [
+    "Punjabi",
+    "Indian",
+    "bollywood",
+    "world",
+    "bharat"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:37ZYg5Q5MqlfOqfLQ2y0yU",
+   "name": "Disco Di Raat Channa",
+   "artists": [
+    "Jaspinder Narula"
+   ],
+   "release_date": "2010-10-31",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 10198,
+   "tags": [
+    "Punjabi",
+    "Indian",
+    "bollywood",
+    "world",
+    "bharat"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:3X9HnW304spA1n5zU1j5Tk",
+   "name": "Tum Todo Na (Female)",
+   "artists": [
+    "Bela Shende",
+    "Ash King"
+   ],
+   "release_date": "2015-01-09",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 12176,
+   "tags": [
+    "Hindi",
+    "female vocalists",
+    "india",
+    "bollywood",
+    "indian classical"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:5se64jXNVjK96bNOBxBkX7",
+   "name": "Wajle Ki Bara",
+   "artists": [
+    "Bela Shende"
+   ],
+   "release_date": "2010-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 12176,
+   "tags": [
+    "Hindi",
+    "female vocalists",
+    "india",
+    "bollywood",
+    "indian classical"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:7foXDAvMmPXL9C3NN7LVvZ",
+   "name": "Nenjai Poopol",
+   "artists": [
+    "Harish Raghavendra"
+   ],
+   "release_date": "2001-02-14",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 14106,
+   "tags": [
+    "bollywood",
+    "vocals",
+    "indian classical",
+    "india",
+    "Harish Raghavendra"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:5Gd3pzjK9F7caWRS1fMD68",
+   "name": "Melliname",
+   "artists": [
+    "Harish Raghavendra"
+   ],
+   "release_date": "2001-05-09",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 14106,
+   "tags": [
+    "bollywood",
+    "vocals",
+    "indian classical",
+    "india",
+    "Harish Raghavendra"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:3f26GAn3yOXfoclLyN8AdD",
+   "name": "Offo",
+   "artists": [
+    "Aditi Singh Sharma",
+    "Amitabh Bhattacharya",
+    "Shankar-Ehsaan-Loy"
+   ],
+   "release_date": "2014-03-14",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5974477227801056,
+   "listeners": 28045,
+   "tags": [
+    "female vocalist",
+    "pop",
+    "bollywood",
+    "desi",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:0ABrjH7zNYA4KFtyLRLLf8",
+   "name": "Jee Karda (From \"Singh Is Kinng\")",
+   "artists": [
+    "Pritam",
+    "Labh Janjua",
+    "Suzie Q",
+    "Mayur Puri"
+   ],
+   "release_date": "2026-11-19",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 7.264655495884793,
+   "listeners": 329122,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "All",
+    "Indian",
+    "Soundtrack"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 18
+}
