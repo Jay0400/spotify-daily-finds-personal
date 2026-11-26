@@ -1,0 +1,661 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:7bgg5x6lcnKeKhThFtV4Y3",
+   "name": "श्री तिरुपति बालाजी महाराज की जय Gobinda Gobinda. Morning Prayer",
+   "artists": [
+    "Shunya"
+   ],
+   "release_date": "2026-11-26",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 3.713148854203105,
+   "listeners": 5384,
+   "tags": [
+    "j-pop",
+    "JPop",
+    "Kpop",
+    "k-pop",
+    "PRODUCE 101 JAPAN"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4sLIHXUaJ4JSjSCRo7BC6j",
+   "name": "Dard/Pain",
+   "artists": [
+    "Samad Khan",
+    "Bharath"
+   ],
+   "release_date": "2026-11-26",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 5.003275423097268,
+   "listeners": 5207,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:60fAmjqRCH1HnSzKbiO9uL",
+   "name": "Hil Hil Pori Hila - Remix",
+   "artists": [
+    "DJ MHD IND",
+    "Mystrio Bros",
+    "Usha Mangeshkar",
+    "Jaywant Kulkarni"
+   ],
+   "release_date": "2023-03-01",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 327,
+   "tags": [],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:61SkRhKUIDaUG3CiP0XQU3",
+   "name": "JOY (By My Side)",
+   "artists": [
+    "Joy Anonymous",
+    "Sammy Virji"
+   ],
+   "release_date": "2024-09-17",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.682151790730042,
+   "listeners": 111860,
+   "tags": [
+    "House",
+    "electronic",
+    "UK Garage",
+    "techno",
+    "Drum and bass"
+   ],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:4YCZg47v0UVOfrzSbB0PBh",
+   "name": "Last Band",
+   "artists": [
+    "Rikki Jai"
+   ],
+   "release_date": "2007-06-12",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 5599,
+   "tags": [
+    "soca",
+    "chutney",
+    "Hindi",
+    "trinidad and tobago",
+    "caribbean"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:4luG5N7yt5gV41Z2pzgtsu",
+   "name": "Barman",
+   "artists": [
+    "Rikki Jai"
+   ],
+   "release_date": "2010-05-21",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 5599,
+   "tags": [
+    "soca",
+    "chutney",
+    "Hindi",
+    "trinidad and tobago",
+    "caribbean"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:2uGLo0jNB0LNDX5yHkZhFR",
+   "name": "Kya Soorat Hai",
+   "artists": [
+    "Bombay Vikings"
+   ],
+   "release_date": "1999-04-26",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 13429,
+   "tags": [
+    "Indipop",
+    "desi",
+    "Sweden",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:19yNnq9qhYRMePmPTgUOL8",
+   "name": "Kabhie Phool Dena (Pyar Ke Naam) - Rules - Pyar Ka Super Hit Formula / Soundtrack Version",
+   "artists": [
+    "Bombay Vikings"
+   ],
+   "release_date": "2003-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 13429,
+   "tags": [
+    "Indipop",
+    "desi",
+    "Sweden",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:5YG3JN18pDZGnbSVyWrYqe",
+   "name": "Main Shair To Nahin",
+   "artists": [
+    "Shailendra Singh",
+    "Laxmikant–Pyarelal"
+   ],
+   "release_date": "1973-01-11",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 15418,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "sountrack",
+    "india",
+    "playback"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:2zdWSvk7ymOqlTA5j0fpJf",
+   "name": "Ham Ne Tum Ko Dekha",
+   "artists": [
+    "Shailendra Singh",
+    "R. D. Burman"
+   ],
+   "release_date": "1975-03-20",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 15418,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "sountrack",
+    "india",
+    "playback"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:1sRQzflFI4OooCN1dQK9NG",
+   "name": "Dilemme",
+   "artists": [
+    "Lous and The Yakuza"
+   ],
+   "release_date": "2020-10-16",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 127461,
+   "tags": [
+    "rnb",
+    "rap",
+    "female vocalists",
+    "french",
+    "Congolese"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:7jp82fnXbM6nq6HL4LPwuR",
+   "name": "Bon acteur",
+   "artists": [
+    "Lous and The Yakuza"
+   ],
+   "release_date": "2020-10-16",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 127461,
+   "tags": [
+    "rnb",
+    "rap",
+    "female vocalists",
+    "french",
+    "Congolese"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:0IaiJbZebXLqfetAkMEZzU",
+   "name": "Body",
+   "artists": [
+    "Syd"
+   ],
+   "release_date": "2017-02-03",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.9210017704272212,
+   "listeners": 374923,
+   "tags": [
+    "rnb",
+    "soul",
+    "alternative rnb",
+    "Hip-Hop",
+    "Neo-Soul"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:0P11qKeHWhUy0rDPeY8dyB",
+   "name": "Out Loud (feat. Kehlani)",
+   "artists": [
+    "Syd",
+    "Kehlani"
+   ],
+   "release_date": "2022-04-08",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.9210017704272212,
+   "listeners": 374923,
+   "tags": [
+    "rnb",
+    "soul",
+    "alternative rnb",
+    "Hip-Hop",
+    "Neo-Soul"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:2EHK5MMuWDVOu6WEpjuP8I",
+   "name": "Push It",
+   "artists": [
+    "TWENTY88"
+   ],
+   "release_date": "2016-04-01",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 151532,
+   "tags": [
+    "rnb",
+    "Hip-Hop",
+    "rap",
+    "jhene aiko",
+    "big sean"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:0IOFmTA1d0QZAOp2DV60cP",
+   "name": "Déjà vu",
+   "artists": [
+    "TWENTY88"
+   ],
+   "release_date": "2024-11-15",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 151532,
+   "tags": [
+    "rnb",
+    "Hip-Hop",
+    "rap",
+    "jhene aiko",
+    "big sean"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:6Vas6h9lB5mmeVDXdFqlQA",
+   "name": "Freak Like Me",
+   "artists": [
+    "Adina Howard"
+   ],
+   "release_date": "1995",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 235817,
+   "tags": [
+    "rnb",
+    "female vocalists",
+    "soul",
+    "Hip-Hop",
+    "r&b"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:1NTTEPMrcMFhD1YUoGrta6",
+   "name": "T-Shirt & Panties",
+   "artists": [
+    "Adina Howard",
+    "Jamie Fox"
+   ],
+   "release_date": "2004",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 235817,
+   "tags": [
+    "rnb",
+    "female vocalists",
+    "soul",
+    "Hip-Hop",
+    "r&b"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:0s4Vh4sMkSlHeQKBf8uDNg",
+   "name": "Drank in My Cup",
+   "artists": [
+    "Kirko Bangz"
+   ],
+   "release_date": "2011-09-20",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 294217,
+   "tags": [
+    "rap",
+    "rnb",
+    "Hip-Hop",
+    "hip hop",
+    "Houston"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:1ddq1BdHfzGjGRgMQcCz4n",
+   "name": "Aachi Aachi (From \"Inji Vellam\")",
+   "artists": [
+    "A.R. Rahman",
+    "Vaishali Samant",
+    "Sharanya Srinivas",
+    "Ilango Krishnan",
+    "Vinayak Sasikumar"
+   ],
+   "release_date": "2026-11-25",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": 709024,
+   "tags": [
+    "Soundtrack",
+    "Indian",
+    "bollywood",
+    "Hindi",
+    "A R Rahman"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:51EUKH2M1QGN50iGUlnxmU",
+   "name": "Maine Payal Hai Chhankai",
+   "artists": [
+    "Falguni Pathak"
+   ],
+   "release_date": "2013-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 22559,
+   "tags": [
+    "pop",
+    "world",
+    "female vocalists",
+    "oldies",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:1ldpB37T15rnZpkq5rK2mF",
+   "name": "Chudi",
+   "artists": [
+    "Falguni Pathak"
+   ],
+   "release_date": "2014-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 22559,
+   "tags": [
+    "pop",
+    "world",
+    "female vocalists",
+    "oldies",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:0gRNu9dVzi5aC87AI1empZ",
+   "name": "Jab Se Tere Naina",
+   "artists": [
+    "Monty Sharma",
+    "Shaan"
+   ],
+   "release_date": "2007-09-14",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 35354,
+   "tags": [
+    "bollywood",
+    "All",
+    "Indian",
+    "Hindi"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:5T6yrJuKWnkCH2OlQsoO7z",
+   "name": "Saawariya",
+   "artists": [
+    "Monty Sharma",
+    "Shail Hada"
+   ],
+   "release_date": "2007-09-14",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 35354,
+   "tags": [
+    "bollywood",
+    "All",
+    "Indian",
+    "Hindi"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:5WLq9t3pQZbC4kjayRJ0C0",
+   "name": "Like Me",
+   "artists": [
+    "Kirko Bangz"
+   ],
+   "release_date": "2012-09-04",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 294217,
+   "tags": [
+    "rap",
+    "rnb",
+    "Hip-Hop",
+    "hip hop",
+    "Houston"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:3XRosKfSgFSDIb6YVpApIl",
+   "name": "Treat Me Like Fire",
+   "artists": [
+    "LION BABE"
+   ],
+   "release_date": "2016-01-22",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 308895,
+   "tags": [
+    "rnb",
+    "soul",
+    "contemporary rnb",
+    "All",
+    "female vocalists"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:5LWKsMeXaYBoKzCHk8syQy",
+   "name": "Rockets (feat. Moe Moks)",
+   "artists": [
+    "LION BABE",
+    "Moe Moks"
+   ],
+   "release_date": "2017-02-07",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 308895,
+   "tags": [
+    "rnb",
+    "soul",
+    "contemporary rnb",
+    "All",
+    "female vocalists"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:7InHgiDyJ0GtvnIVslWNPK",
+   "name": "I'm Not In Love",
+   "artists": [
+    "Kelsey Lu"
+   ],
+   "release_date": "2019-04-19",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 369470,
+   "tags": [
+    "art pop",
+    "rnb",
+    "experimental",
+    "chamber pop",
+    "indie"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:22D4uegQFpUhdN2gOrlYtb",
+   "name": "KINDRED I",
+   "artists": [
+    "Kelsey Lu"
+   ],
+   "release_date": "2019-04-19",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 369470,
+   "tags": [
+    "art pop",
+    "rnb",
+    "experimental",
+    "chamber pop",
+    "indie"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:1ak0S3NhwWrUgNlQhJ1412",
+   "name": "Case Of The Ex (Whatcha Gonna Do)",
+   "artists": [
+    "Mýa"
+   ],
+   "release_date": "2000-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 391671,
+   "tags": [
+    "rnb",
+    "soul",
+    "pop",
+    "female vocalists",
+    "Hip-Hop"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  },
+  {
+   "uri": "spotify:track:59D1ABymMZNQLxBHYsfaq0",
+   "name": "Fallen",
+   "artists": [
+    "Mýa"
+   ],
+   "release_date": "2003-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Nanku",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7123935485851431,
+   "listeners": 391671,
+   "tags": [
+    "rnb",
+    "soul",
+    "pop",
+    "female vocalists",
+    "Hip-Hop"
+   ],
+   "reason": "deep cut; same scene as Nanku"
+  }
+ ],
+ "candidates": 31
+}
