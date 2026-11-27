@@ -838,7 +838,30 @@
   "spotify:track:7InHgiDyJ0GtvnIVslWNPK": "2026-11-26",
   "spotify:track:22D4uegQFpUhdN2gOrlYtb": "2026-11-26",
   "spotify:track:1ak0S3NhwWrUgNlQhJ1412": "2026-11-26",
-  "spotify:track:59D1ABymMZNQLxBHYsfaq0": "2026-11-26"
+  "spotify:track:59D1ABymMZNQLxBHYsfaq0": "2026-11-26",
+  "spotify:track:6vvtqfc1AYgLK3aih8ezvE": "2026-11-27",
+  "spotify:track:4GYCLD1yicGyvzKSY18CQi": "2026-11-27",
+  "spotify:track:0aElMqMceoGOLoD7wWAmrP": "2026-11-27",
+  "spotify:track:151nP73s3JTmF3xLzdBFJ5": "2026-11-27",
+  "spotify:track:3lGuHxZ7G5z6UMpUuLp1Ar": "2026-11-27",
+  "spotify:track:68HTvTgBXpKpNmQLcdMROc": "2026-11-27",
+  "spotify:track:2xTgydkBTE6yMGbxkbHDHV": "2026-11-27",
+  "spotify:track:075xxidFQcEQ7J4dsY1Ipe": "2026-11-27",
+  "spotify:track:2XfR5OLxrZmRkjQaW6hU4P": "2026-11-27",
+  "spotify:track:0njf8C6cj6S1YfWowWhfZi": "2026-11-27",
+  "spotify:track:6LWmqQHn02EJqORuyY83E5": "2026-11-27",
+  "spotify:track:5yXmSHeAL69uKMDhBkgyga": "2026-11-27",
+  "spotify:track:4HvBJocC5MDYL4yGnQe5jq": "2026-11-27",
+  "spotify:track:0hJfuyUwtEYMlGgvr3nzz9": "2026-11-27",
+  "spotify:track:3QWwyOLZ5pm3CKSB8h86Ct": "2026-11-27",
+  "spotify:track:51CZVQWO5BtnFF1nrLEb2h": "2026-11-27",
+  "spotify:track:7cGW8WJd0UurTXanpuAmfp": "2026-11-27",
+  "spotify:track:1TtX2QDYyCkJ0567Fanbas": "2026-11-27",
+  "spotify:track:5uNdCPVX2Fhqhd3Qke26Fr": "2026-11-27",
+  "spotify:track:3OAFzjwWionh8OfM4kgf2R": "2026-11-27",
+  "spotify:track:3i11e2jzUtO3jChiFl3v9x": "2026-11-27",
+  "spotify:track:0vDuEeBTZRkGRd3XIU1tCM": "2026-11-27",
+  "spotify:track:3mUkVsovIuscQlSoMhmAZt": "2026-11-27"
  },
  "runs": [
   {
@@ -1822,6 +1845,36 @@
     "spotify:track:22D4uegQFpUhdN2gOrlYtb": "Kelsey Lu",
     "spotify:track:1ak0S3NhwWrUgNlQhJ1412": "Mýa",
     "spotify:track:59D1ABymMZNQLxBHYsfaq0": "Mýa"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-11-27",
+   "picks": {
+    "spotify:track:6vvtqfc1AYgLK3aih8ezvE": "Shunya",
+    "spotify:track:4GYCLD1yicGyvzKSY18CQi": "Shunya",
+    "spotify:track:0aElMqMceoGOLoD7wWAmrP": "Nina Mehta",
+    "spotify:track:151nP73s3JTmF3xLzdBFJ5": "ATRIP",
+    "spotify:track:3lGuHxZ7G5z6UMpUuLp1Ar": "Abhijeet Srivastava",
+    "spotify:track:68HTvTgBXpKpNmQLcdMROc": "Anand Raj Anand",
+    "spotify:track:2xTgydkBTE6yMGbxkbHDHV": "Keshuv Huria",
+    "spotify:track:075xxidFQcEQ7J4dsY1Ipe": "Vaishali Samant",
+    "spotify:track:2XfR5OLxrZmRkjQaW6hU4P": "Vaishali Samant",
+    "spotify:track:0njf8C6cj6S1YfWowWhfZi": "Pankaj Udhas",
+    "spotify:track:6LWmqQHn02EJqORuyY83E5": "Jayda G",
+    "spotify:track:5yXmSHeAL69uKMDhBkgyga": "Sachin-Jigar",
+    "spotify:track:4HvBJocC5MDYL4yGnQe5jq": "The Blessed Madonna",
+    "spotify:track:0hJfuyUwtEYMlGgvr3nzz9": "The Blessed Madonna",
+    "spotify:track:3QWwyOLZ5pm3CKSB8h86Ct": "Pankaj Udhas",
+    "spotify:track:51CZVQWO5BtnFF1nrLEb2h": "Ghulam Ali",
+    "spotify:track:7cGW8WJd0UurTXanpuAmfp": "Madhur Sharma",
+    "spotify:track:1TtX2QDYyCkJ0567Fanbas": "Rushil Aswal",
+    "spotify:track:5uNdCPVX2Fhqhd3Qke26Fr": "Rushil Aswal",
+    "spotify:track:3OAFzjwWionh8OfM4kgf2R": "Madan Mohan",
+    "spotify:track:3i11e2jzUtO3jChiFl3v9x": "Madan Mohan",
+    "spotify:track:0vDuEeBTZRkGRd3XIU1tCM": "Keshuv Huria",
+    "spotify:track:3mUkVsovIuscQlSoMhmAZt": "Madhur Sharma"
    }
   }
  ],

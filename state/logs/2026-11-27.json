@@ -1,0 +1,474 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:6vvtqfc1AYgLK3aih8ezvE",
+   "name": "Éabha Smiles",
+   "artists": [
+    "Shunya"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 3.587493585254914,
+   "listeners": 5384,
+   "tags": [
+    "j-pop",
+    "JPop",
+    "Kpop",
+    "k-pop",
+    "PRODUCE 101 JAPAN"
+   ],
+   "reason": "new j‑pop track; fits indie dudududududu vibe"
+  },
+  {
+   "uri": "spotify:track:4GYCLD1yicGyvzKSY18CQi",
+   "name": "Alva Dances",
+   "artists": [
+    "Shunya"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 3.587493585254914,
+   "listeners": 5384,
+   "tags": [
+    "j-pop",
+    "JPop",
+    "Kpop",
+    "k-pop",
+    "PRODUCE 101 JAPAN"
+   ],
+   "reason": "fresh j‑pop release; matches indie dudududududu taste"
+  },
+  {
+   "uri": "spotify:track:0aElMqMceoGOLoD7wWAmrP",
+   "name": "Taj Mahal Mein Aa Jana",
+   "artists": [
+    "Nina Mehta",
+    "Rajendra Mehta"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 79,
+   "tags": [],
+   "reason": "21‑day old indie Hindi song; adds fresh regional flavor"
+  },
+  {
+   "uri": "spotify:track:151nP73s3JTmF3xLzdBFJ5",
+   "name": "flowerhead",
+   "artists": [
+    "ATRIP",
+    "FLOHIO"
+   ],
+   "release_date": "2026-11-26",
+   "kind": "fresh",
+   "source": "new release; same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.843756863552648,
+   "listeners": 120143,
+   "tags": [
+    "House",
+    "electronic",
+    "breakbeat",
+    "british",
+    "deep house"
+   ],
+   "reason": "1‑day old house/electronic; fits electronic cluster"
+  },
+  {
+   "uri": "spotify:track:3lGuHxZ7G5z6UMpUuLp1Ar",
+   "name": "Zara Poocho",
+   "artists": [
+    "Abhijeet Srivastava",
+    "Aanchal Tyagi",
+    "Shayra Apoorva"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 1.6792693850930447,
+   "listeners": 27210,
+   "tags": [
+    "film music",
+    "pop",
+    "india"
+   ],
+   "reason": "new indie pop film track; aligns with indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:68HTvTgBXpKpNmQLcdMROc",
+   "name": "Ucha Lamba Kad (DJ Jam Remix)",
+   "artists": [
+    "Anand Raj Anand",
+    "DJ Jam"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.6053200622302506,
+   "listeners": 34512,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "easy listening",
+    "Soundtrack",
+    "Indian"
+   ],
+   "reason": "fresh Bollywood remix; fits indie dudududududu but mainstream limit low"
+  },
+  {
+   "uri": "spotify:track:2xTgydkBTE6yMGbxkbHDHV",
+   "name": "khabar na aayi",
+   "artists": [
+    "Keshuv Huria"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release; same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.824965849670352,
+   "listeners": 1336,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "15‑day old Indian indie; deepens indie dudududududu pool"
+  },
+  {
+   "uri": "spotify:track:075xxidFQcEQ7J4dsY1Ipe",
+   "name": "Saanware Ki Raas",
+   "artists": [
+    "Vaishali Samant"
+   ],
+   "release_date": "2026-11-09",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 10701,
+   "tags": [
+    "lesser known yet streamable artists",
+    "Hindi",
+    "marathi",
+    "All",
+    "india"
+   ],
+   "reason": "7‑day old Hindi folk; expands indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:2XfR5OLxrZmRkjQaW6hU4P",
+   "name": "Om Jai Jagdish Hare",
+   "artists": [
+    "Vaishali Samant",
+    "Ketan Patwardhan"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 10701,
+   "tags": [
+    "lesser known yet streamable artists",
+    "Hindi",
+    "marathi",
+    "All",
+    "india"
+   ],
+   "reason": "7‑day old devotional remix; adds variety to indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:0njf8C6cj6S1YfWowWhfZi",
+   "name": "Chandi Jaisa Rang - Live In India/1984",
+   "artists": [
+    "Pankaj Udhas"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 30743,
+   "tags": [
+    "Ghazal",
+    "Hindi",
+    "Indian",
+    "Pankaj Udhas",
+    "india"
+   ],
+   "reason": "live ghazal classic; deep cut for indie dudududududu fans"
+  },
+  {
+   "uri": "spotify:track:6LWmqQHn02EJqORuyY83E5",
+   "name": "Forever Now",
+   "artists": [
+    "Jayda G"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release; same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.7535571249373121,
+   "listeners": 242661,
+   "tags": [
+    "House",
+    "electronic",
+    "Canadian",
+    "techno",
+    "deep house"
+   ],
+   "reason": "7‑day old house track; strong electronic cluster fit"
+  },
+  {
+   "uri": "spotify:track:5yXmSHeAL69uKMDhBkgyga",
+   "name": "Taras Afro House",
+   "artists": [
+    "Sachin-Jigar",
+    "Jasmine Sandlas",
+    "IQQANVE"
+   ],
+   "release_date": "2026-11-26",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 5.838642788399234,
+   "listeners": 155770,
+   "tags": [
+    "bollywood",
+    "All",
+    "india",
+    "Indian",
+    "modern bollywood"
+   ],
+   "reason": "fresh Bollywood Afro‑house; mainstream limit used wisely"
+  },
+  {
+   "uri": "spotify:track:4HvBJocC5MDYL4yGnQe5jq",
+   "name": "Happier (feat. Clementine Douglas)",
+   "artists": [
+    "The Blessed Madonna",
+    "Clementine Douglas"
+   ],
+   "release_date": "2024-10-18",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.7328038065179203,
+   "listeners": 306155,
+   "tags": [
+    "House",
+    "electronic",
+    "dance",
+    "american",
+    "queer"
+   ],
+   "reason": "deep‑cut house/electronic; fits electronic cluster"
+  },
+  {
+   "uri": "spotify:track:0hJfuyUwtEYMlGgvr3nzz9",
+   "name": "Serotonin Moonbeams",
+   "artists": [
+    "The Blessed Madonna",
+    "Uffie"
+   ],
+   "release_date": "2022-11-11",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.7328038065179203,
+   "listeners": 306155,
+   "tags": [
+    "House",
+    "electronic",
+    "dance",
+    "american",
+    "queer"
+   ],
+   "reason": "deep‑cut house/electronic; broadens electronic selection"
+  },
+  {
+   "uri": "spotify:track:3QWwyOLZ5pm3CKSB8h86Ct",
+   "name": "Thodi Thodi Piya Karo",
+   "artists": [
+    "Pankaj Udhas"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 30743,
+   "tags": [
+    "Ghazal",
+    "Hindi",
+    "Indian",
+    "Pankaj Udhas",
+    "india"
+   ],
+   "reason": "live ghazal classic; enriches indie dudududududu collection"
+  },
+  {
+   "uri": "spotify:track:51CZVQWO5BtnFF1nrLEb2h",
+   "name": "Chupke Chupke - Live",
+   "artists": [
+    "Ghulam Ali"
+   ],
+   "release_date": "2026-11-06",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 35501,
+   "tags": [
+    "Ghazal",
+    "pakistani",
+    "pakistan",
+    "Hindi",
+    "World Music"
+   ],
+   "reason": "live ghazal from Pakistan; deepens indie dudududududu niche"
+  },
+  {
+   "uri": "spotify:track:7cGW8WJd0UurTXanpuAmfp",
+   "name": "Bewafa",
+   "artists": [
+    "Madhur Sharma",
+    "Moin"
+   ],
+   "release_date": "2026-11-17",
+   "kind": "fresh",
+   "source": "new release; same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 0.5438543871961209,
+   "listeners": 31159,
+   "tags": [
+    "india",
+    "Indian"
+   ],
+   "reason": "10‑day old Indian pop; fits indie dudududududu taste"
+  },
+  {
+   "uri": "spotify:track:1TtX2QDYyCkJ0567Fanbas",
+   "name": "Kehne Lagaa",
+   "artists": [
+    "Rushil Aswal"
+   ],
+   "release_date": "2024-09-07",
+   "kind": "deep cut",
+   "source": "same scene as Shunya",
+   "cluster": "indie dudududududu",
+   "sim": 0.9744504096742482,
+   "listeners": 9148,
+   "tags": [],
+   "reason": "deep‑cut indie song; adds rare content"
+  },
+  {
+   "uri": "spotify:track:5uNdCPVX2Fhqhd3Qke26Fr",
+   "name": "Shor Bhi Pyaar.",
+   "artists": [
+    "Rushil Aswal"
+   ],
+   "release_date": "2023-05-31",
+   "kind": "deep cut",
+   "source": "same scene as Shunya",
+   "cluster": "indie dudududududu",
+   "sim": 0.9744504096742482,
+   "listeners": 9148,
+   "tags": [],
+   "reason": "deep‑cut indie ballad; expands indie dudududududu depth"
+  },
+  {
+   "uri": "spotify:track:3OAFzjwWionh8OfM4kgf2R",
+   "name": "Main Yahaan Hoon",
+   "artists": [
+    "Madan Mohan",
+    "Udit Narayan",
+    "Javed Akhtar"
+   ],
+   "release_date": "2004-09-18",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.6053200622302506,
+   "listeners": 37960,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "india",
+    "Indian",
+    "filmi"
+   ],
+   "reason": "classic Bollywood deep cut; rare for indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:3i11e2jzUtO3jChiFl3v9x",
+   "name": "Tere Liye",
+   "artists": [
+    "Madan Mohan",
+    "Lata Mangeshkar",
+    "Roop Kumar Rathod",
+    "Javed Akhtar"
+   ],
+   "release_date": "2004-09-18",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.6053200622302506,
+   "listeners": 37960,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "india",
+    "Indian",
+    "filmi"
+   ],
+   "reason": "classic Bollywood deep cut; enriches indie dudududududu"
+  },
+  {
+   "uri": "spotify:track:0vDuEeBTZRkGRd3XIU1tCM",
+   "name": "Ye Teri Meri Kahani",
+   "artists": [
+    "Keshuv Huria",
+    "Sumedha Karmahe"
+   ],
+   "release_date": "2023-04-12",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.824965849670352,
+   "listeners": 1336,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "deep‑cut Indian indie duet; niche appeal"
+  },
+  {
+   "uri": "spotify:track:3mUkVsovIuscQlSoMhmAZt",
+   "name": "Kali Kali Zulfon Ke (Lo-Fi)",
+   "artists": [
+    "Madhur Sharma",
+    "Swapnil Tare",
+    "Nusrat Fateh Ali Khan"
+   ],
+   "release_date": "2023-03-31",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 0.5438543871961209,
+   "listeners": 31159,
+   "tags": [
+    "india",
+    "Indian"
+   ],
+   "reason": "deep‑cut lo‑fi Indian; fits indie dudududududu vibe"
+  }
+ ],
+ "candidates": 26
+}
