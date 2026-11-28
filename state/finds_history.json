@@ -861,7 +861,29 @@
   "spotify:track:3OAFzjwWionh8OfM4kgf2R": "2026-11-27",
   "spotify:track:3i11e2jzUtO3jChiFl3v9x": "2026-11-27",
   "spotify:track:0vDuEeBTZRkGRd3XIU1tCM": "2026-11-27",
-  "spotify:track:3mUkVsovIuscQlSoMhmAZt": "2026-11-27"
+  "spotify:track:3mUkVsovIuscQlSoMhmAZt": "2026-11-27",
+  "spotify:track:23KKf2qQPRe1Hv7NnllHmk": "2026-11-28",
+  "spotify:track:4rE0uyfy50uayWhOZoWXFv": "2026-11-28",
+  "spotify:track:7fivELe1jE3vC14vASeaur": "2026-11-28",
+  "spotify:track:1GfbQ4WDoUY7Fa1NEB3wQu": "2026-11-28",
+  "spotify:track:5LPbVLDleCLIZrgFemWkN0": "2026-11-28",
+  "spotify:track:4mSbNnv2hI2qILN7gpdLlS": "2026-11-28",
+  "spotify:track:43UDPuqBRcmrj15gmsLILB": "2026-11-28",
+  "spotify:track:5gVts2qcMoXR1vbIWS0jyf": "2026-11-28",
+  "spotify:track:6EURN8o9oeXwBfy4lV6FeD": "2026-11-28",
+  "spotify:track:1Wt0nOJBIcJ7aHzGy5zoNL": "2026-11-28",
+  "spotify:track:3XqP0HAPdDN3Lkdoufds20": "2026-11-28",
+  "spotify:track:5myhxurOhMaIi8jAbT5Wgy": "2026-11-28",
+  "spotify:track:716Q0VOzPESug3igvfwAoU": "2026-11-28",
+  "spotify:track:2obj6HfJslPQdfTUpM8ywG": "2026-11-28",
+  "spotify:track:5sKxTjr1XdLH3CoJHflVC5": "2026-11-28",
+  "spotify:track:4KT6lTrabkdacWS61d6XRl": "2026-11-28",
+  "spotify:track:4Vtp12MprB38ydZ9VNAkz4": "2026-11-28",
+  "spotify:track:1QN1CVfonjJ4oDaqS2Y8Y7": "2026-11-28",
+  "spotify:track:6Mu8VFHe7J21MxJzkD24ny": "2026-11-28",
+  "spotify:track:6jZod5dNTJPIYxaoI9RWEK": "2026-11-28",
+  "spotify:track:6SOtgBHHGMKBk0IKxz93sj": "2026-11-28",
+  "spotify:track:3ZG4yg79MNFjW1reNwvcEb": "2026-11-28"
  },
  "runs": [
   {
@@ -1875,6 +1897,35 @@
     "spotify:track:3i11e2jzUtO3jChiFl3v9x": "Madan Mohan",
     "spotify:track:0vDuEeBTZRkGRd3XIU1tCM": "Keshuv Huria",
     "spotify:track:3mUkVsovIuscQlSoMhmAZt": "Madhur Sharma"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-11-28",
+   "picks": {
+    "spotify:track:23KKf2qQPRe1Hv7NnllHmk": "Afusic",
+    "spotify:track:4rE0uyfy50uayWhOZoWXFv": "Tanay Chaturvedi",
+    "spotify:track:7fivELe1jE3vC14vASeaur": "Itz Akrit",
+    "spotify:track:1GfbQ4WDoUY7Fa1NEB3wQu": "Itz Akrit",
+    "spotify:track:5LPbVLDleCLIZrgFemWkN0": "Arpit Dayal",
+    "spotify:track:4mSbNnv2hI2qILN7gpdLlS": "Arpit Dayal",
+    "spotify:track:43UDPuqBRcmrj15gmsLILB": "SarpDansh",
+    "spotify:track:5gVts2qcMoXR1vbIWS0jyf": "SarpDansh",
+    "spotify:track:6EURN8o9oeXwBfy4lV6FeD": "THE RDX",
+    "spotify:track:1Wt0nOJBIcJ7aHzGy5zoNL": "Pritam",
+    "spotify:track:3XqP0HAPdDN3Lkdoufds20": "Sudan Archives",
+    "spotify:track:5myhxurOhMaIi8jAbT5Wgy": "Sudan Archives",
+    "spotify:track:716Q0VOzPESug3igvfwAoU": "Jae Stephens",
+    "spotify:track:2obj6HfJslPQdfTUpM8ywG": "Jae Stephens",
+    "spotify:track:5sKxTjr1XdLH3CoJHflVC5": "Sachin-Jigar",
+    "spotify:track:4KT6lTrabkdacWS61d6XRl": "THE RDX",
+    "spotify:track:4Vtp12MprB38ydZ9VNAkz4": "CALIB3R",
+    "spotify:track:1QN1CVfonjJ4oDaqS2Y8Y7": "CALIB3R",
+    "spotify:track:6Mu8VFHe7J21MxJzkD24ny": "Swapnil Choudhary",
+    "spotify:track:6jZod5dNTJPIYxaoI9RWEK": "Swapnil Choudhary",
+    "spotify:track:6SOtgBHHGMKBk0IKxz93sj": "Salim–Sulaiman",
+    "spotify:track:3ZG4yg79MNFjW1reNwvcEb": "Vishal-Shekhar"
    }
   }
  ],

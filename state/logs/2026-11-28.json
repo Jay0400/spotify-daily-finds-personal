@@ -1,0 +1,400 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:23KKf2qQPRe1Hv7NnllHmk",
+   "name": "Raabta",
+   "artists": [
+    "Afusic",
+    "AliSoomroMusic"
+   ],
+   "release_date": "2026-11-26",
+   "kind": "fresh",
+   "source": "new release; same scene as Navjot Ahuja",
+   "cluster": "indie dudududududu",
+   "sim": 2.9038302341752695,
+   "listeners": 42402,
+   "tags": [],
+   "reason": "2 days old; fresh indie vibe"
+  },
+  {
+   "uri": "spotify:track:4rE0uyfy50uayWhOZoWXFv",
+   "name": "Mai Musafir",
+   "artists": [
+    "Tanay Chaturvedi"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": 1811,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "15 days old; new indie acoustic"
+  },
+  {
+   "uri": "spotify:track:7fivELe1jE3vC14vASeaur",
+   "name": "Tera Raha",
+   "artists": [
+    "Itz Akrit"
+   ],
+   "release_date": "2026-11-14",
+   "kind": "fresh",
+   "source": "new release; same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.1594144831703674,
+   "listeners": 532,
+   "tags": [],
+   "reason": "14 days old; catchy indie beat"
+  },
+  {
+   "uri": "spotify:track:1GfbQ4WDoUY7Fa1NEB3wQu",
+   "name": "Ho Gaya Hu Tera",
+   "artists": [
+    "Itz Akrit"
+   ],
+   "release_date": "2026-11-14",
+   "kind": "fresh",
+   "source": "new release; same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.1594144831703674,
+   "listeners": 532,
+   "tags": [],
+   "reason": "14 days old; melodic indie pop"
+  },
+  {
+   "uri": "spotify:track:5LPbVLDleCLIZrgFemWkN0",
+   "name": "I Wish",
+   "artists": [
+    "Arpit Dayal"
+   ],
+   "release_date": "2024-01-06",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.462138132244858,
+   "listeners": 691,
+   "tags": [],
+   "reason": "deep cut; underrated indie singer"
+  },
+  {
+   "uri": "spotify:track:4mSbNnv2hI2qILN7gpdLlS",
+   "name": "Choose Me",
+   "artists": [
+    "Arpit Dayal"
+   ],
+   "release_date": "2024-01-27",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.462138132244858,
+   "listeners": 691,
+   "tags": [],
+   "reason": "deep cut; heartfelt indie ballad"
+  },
+  {
+   "uri": "spotify:track:43UDPuqBRcmrj15gmsLILB",
+   "name": "Pills On My Mind",
+   "artists": [
+    "SarpDansh",
+    "Big Scratch"
+   ],
+   "release_date": "2022-05-25",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.7124839569407735,
+   "listeners": 4135,
+   "tags": [],
+   "reason": "deep cut; hip‑hop‑infused indie"
+  },
+  {
+   "uri": "spotify:track:5gVts2qcMoXR1vbIWS0jyf",
+   "name": "sirhaane.",
+   "artists": [
+    "SarpDansh"
+   ],
+   "release_date": "2021-12-16",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.7124839569407735,
+   "listeners": 4135,
+   "tags": [],
+   "reason": "deep cut; moody indie vibe"
+  },
+  {
+   "uri": "spotify:track:6EURN8o9oeXwBfy4lV6FeD",
+   "name": "I'm Tired",
+   "artists": [
+    "THE RDX"
+   ],
+   "release_date": "2021-10-25",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.4810467422055456,
+   "listeners": 1342,
+   "tags": [],
+   "reason": "deep cut; raw indie energy"
+  },
+  {
+   "uri": "spotify:track:1Wt0nOJBIcJ7aHzGy5zoNL",
+   "name": "Tu Hi Disda - Arijit Singh Vocals Only",
+   "artists": [
+    "Pritam",
+    "Arijit Singh",
+    "Nikhita Gandhi",
+    "Kumaar"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 7.3202125923475325,
+   "listeners": 329122,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "All",
+    "Indian",
+    "Soundtrack"
+   ],
+   "reason": "1 day old; bollywood mainstream hit"
+  },
+  {
+   "uri": "spotify:track:3XqP0HAPdDN3Lkdoufds20",
+   "name": "Selfish Soul",
+   "artists": [
+    "Sudan Archives"
+   ],
+   "release_date": "2022-09-09",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.9908730900742677,
+   "listeners": 399829,
+   "tags": [
+    "rnb",
+    "soul",
+    "experimental",
+    "female vocalists",
+    "art pop"
+   ],
+   "reason": "deep cut; r&b‑soul fusion"
+  },
+  {
+   "uri": "spotify:track:5myhxurOhMaIi8jAbT5Wgy",
+   "name": "Confessions",
+   "artists": [
+    "Sudan Archives"
+   ],
+   "release_date": "2019-11-01",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.9908730900742677,
+   "listeners": 399829,
+   "tags": [
+    "rnb",
+    "soul",
+    "experimental",
+    "female vocalists",
+    "art pop"
+   ],
+   "reason": "deep cut; soulful experimental r&b"
+  },
+  {
+   "uri": "spotify:track:716Q0VOzPESug3igvfwAoU",
+   "name": "Afterbody",
+   "artists": [
+    "Jae Stephens"
+   ],
+   "release_date": "2025-11-14",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.7585943598999483,
+   "listeners": 211498,
+   "tags": [
+    "rnb",
+    "pop",
+    "electronic",
+    "indie",
+    "female vocalists"
+   ],
+   "reason": "deep cut; smooth rnb pop"
+  },
+  {
+   "uri": "spotify:track:2obj6HfJslPQdfTUpM8ywG",
+   "name": "Body Favors",
+   "artists": [
+    "Jae Stephens"
+   ],
+   "release_date": "2025-11-14",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.7585943598999483,
+   "listeners": 211498,
+   "tags": [
+    "rnb",
+    "pop",
+    "electronic",
+    "indie",
+    "female vocalists"
+   ],
+   "reason": "deep cut; lush rnb production"
+  },
+  {
+   "uri": "spotify:track:5sKxTjr1XdLH3CoJHflVC5",
+   "name": "Daddy Cool - KING Version (From \"KING\")",
+   "artists": [
+    "Sachin-Jigar",
+    "Boney M.",
+    "Arijit Singh",
+    "Shilpa Rao",
+    "Kumaar"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 5.335946226023427,
+   "listeners": 155770,
+   "tags": [
+    "bollywood",
+    "All",
+    "india",
+    "Indian",
+    "modern bollywood"
+   ],
+   "reason": "1 day old; bollywood mainstream remix"
+  },
+  {
+   "uri": "spotify:track:4KT6lTrabkdacWS61d6XRl",
+   "name": "Phir Kyu",
+   "artists": [
+    "THE RDX"
+   ],
+   "release_date": "2023-03-20",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.4810467422055456,
+   "listeners": 1342,
+   "tags": [],
+   "reason": "deep cut; soulful indie chorus"
+  },
+  {
+   "uri": "spotify:track:4Vtp12MprB38ydZ9VNAkz4",
+   "name": "Gun Gunaye Jaaye",
+   "artists": [
+    "CALIB3R"
+   ],
+   "release_date": "2023-03-10",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.1961072970804134,
+   "listeners": 1020,
+   "tags": [],
+   "reason": "deep cut; gritty indie rock"
+  },
+  {
+   "uri": "spotify:track:1QN1CVfonjJ4oDaqS2Y8Y7",
+   "name": "Aarzu",
+   "artists": [
+    "CALIB3R"
+   ],
+   "release_date": "2024-06-07",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.1961072970804134,
+   "listeners": 1020,
+   "tags": [],
+   "reason": "deep cut; atmospheric indie sound"
+  },
+  {
+   "uri": "spotify:track:6Mu8VFHe7J21MxJzkD24ny",
+   "name": "Woh Nigahen Adayein",
+   "artists": [
+    "Swapnil Choudhary"
+   ],
+   "release_date": "2025-02-04",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.0751339051679158,
+   "listeners": 1115,
+   "tags": [
+    "india"
+   ],
+   "reason": "deep cut; Indian indie folk"
+  },
+  {
+   "uri": "spotify:track:6jZod5dNTJPIYxaoI9RWEK",
+   "name": "Mai Woh Panchi",
+   "artists": [
+    "Swapnil Choudhary"
+   ],
+   "release_date": "2024-11-01",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.0751339051679158,
+   "listeners": 1115,
+   "tags": [
+    "india"
+   ],
+   "reason": "deep cut; soothing indie acoustic"
+  },
+  {
+   "uri": "spotify:track:6SOtgBHHGMKBk0IKxz93sj",
+   "name": "Bad Bad Girls",
+   "artists": [
+    "Salim–Sulaiman",
+    "Anushka Manchanda",
+    "Jaideep Sahni"
+   ],
+   "release_date": "2007-08-01",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 132054,
+   "tags": [
+    "india",
+    "Indian Fusion"
+   ],
+   "reason": "deep cut; Indian fusion mainstream"
+  },
+  {
+   "uri": "spotify:track:3ZG4yg79MNFjW1reNwvcEb",
+   "name": "Golmaal (Female Version)",
+   "artists": [
+    "Vishal-Shekhar",
+    "Anushka Manchanda",
+    "Vishal Dadlani"
+   ],
+   "release_date": "2008-09-24",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 260073,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Soundtrack",
+    "Indian",
+    "india"
+   ],
+   "reason": "deep cut; bollywood mainstream female version"
+  }
+ ],
+ "candidates": 27
+}
