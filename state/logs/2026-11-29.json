@@ -1,0 +1,475 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:5b9ZKvAL6exF8xuI8GabIO",
+   "name": "Kadam",
+   "artists": [
+    "Rishi Kumar",
+    "Anamika Acharya"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release; same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.856437697197216,
+   "listeners": 4247,
+   "tags": [
+    "india"
+   ],
+   "reason": "fresh; new release; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:2gwF8weF7bct9y2Zs4A4iO",
+   "name": "Mood Swings",
+   "artists": [
+    "Musaafir"
+   ],
+   "release_date": "2021-02-07",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 2.266947603487324,
+   "listeners": 2399,
+   "tags": [],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:1JHcDwBPw4GU6GDcWgOhjA",
+   "name": "Kho Jayegi",
+   "artists": [
+    "Musaafir",
+    "Sparsh"
+   ],
+   "release_date": "2021-06-18",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 2.266947603487324,
+   "listeners": 2399,
+   "tags": [],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:5PE4WAd5T6eEr3jy1qxwBK",
+   "name": "Jilawa Ke Bagh Hai Re",
+   "artists": [
+    "Naushad"
+   ],
+   "release_date": "2026-11-23",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 2397,
+   "tags": [
+    "bollywood",
+    "Soundtrack",
+    "Indian",
+    "Hindi",
+    "filmi"
+   ],
+   "reason": "fresh; new release; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:3CxWBAa35TDN53yUcqg96Y",
+   "name": "Kalam Aur Kalamkar",
+   "artists": [
+    "Naushad"
+   ],
+   "release_date": "2026-11-21",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 2397,
+   "tags": [
+    "bollywood",
+    "Soundtrack",
+    "Indian",
+    "Hindi",
+    "filmi"
+   ],
+   "reason": "fresh; new release; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:1st84kmelzA7Bg2HvPmVTs",
+   "name": "Heer",
+   "artists": [
+    "Mufasa Rex"
+   ],
+   "release_date": "2023-07-15",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.8136374259559815,
+   "listeners": 2144,
+   "tags": [
+    "lofi"
+   ],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:3yM6dMY1QqulLPgYSHGZ8b",
+   "name": "Feels",
+   "artists": [
+    "Mufasa Rex",
+    "Prachi"
+   ],
+   "release_date": "2020-06-13",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.8136374259559815,
+   "listeners": 2144,
+   "tags": [
+    "lofi"
+   ],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:6KWpcBB6UcxjQMm5fiD7vK",
+   "name": "Teri Kami (feat. Jstsid)",
+   "artists": [
+    "Mizajii",
+    "Jstsid"
+   ],
+   "release_date": "2023-03-28",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.6565402239819134,
+   "listeners": 1916,
+   "tags": [],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:3FvKA6vviTpNYCK7KUa5uI",
+   "name": "Hoor",
+   "artists": [
+    "Mizajii",
+    "Prod.AMANN"
+   ],
+   "release_date": "2025-03-18",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.6565402239819134,
+   "listeners": 1916,
+   "tags": [],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:7Kp5L6Lzxp6pSXqJ7vlWz2",
+   "name": "Surrender",
+   "artists": [
+    "Kut Klose"
+   ],
+   "release_date": "1995-02-21",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.7585943598999483,
+   "listeners": 128892,
+   "tags": [
+    "rnb",
+    "soul",
+    "90s",
+    "female vocalists",
+    "Girl Groups"
+   ],
+   "reason": "deep cut; same scene as Justin Bieber"
+  },
+  {
+   "uri": "spotify:track:0ymLvEYKBKRlJbGwAZhOqg",
+   "name": "I Like",
+   "artists": [
+    "Kut Klose"
+   ],
+   "release_date": "1995-02-21",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.7585943598999483,
+   "listeners": 128892,
+   "tags": [
+    "rnb",
+    "soul",
+    "90s",
+    "female vocalists",
+    "Girl Groups"
+   ],
+   "reason": "deep cut; same scene as Justin Bieber"
+  },
+  {
+   "uri": "spotify:track:3VBYPu6aJaCgtlHx3Avxbk",
+   "name": "Funky Thang",
+   "artists": [
+    "Shay Lia"
+   ],
+   "release_date": "2018-08-10",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.7585943598999483,
+   "listeners": 133302,
+   "tags": [
+    "rnb",
+    "Djibouti",
+    "soul",
+    "canada",
+    "female vocalists"
+   ],
+   "reason": "deep cut; same scene as Justin Bieber"
+  },
+  {
+   "uri": "spotify:track:58uTw3T5gfAMvvQuNhJPJH",
+   "name": "Voodoo",
+   "artists": [
+    "Shay Lia",
+    "Buddy"
+   ],
+   "release_date": "2019-11-19",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.7585943598999483,
+   "listeners": 133302,
+   "tags": [
+    "rnb",
+    "Djibouti",
+    "soul",
+    "canada",
+    "female vocalists"
+   ],
+   "reason": "deep cut; same scene as Justin Bieber"
+  },
+  {
+   "uri": "spotify:track:57h4OYRuqBvgE87biicEzq",
+   "name": "Wicked Game",
+   "artists": [
+    "Grace Carter"
+   ],
+   "release_date": "2019-06-21",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.7585943598999483,
+   "listeners": 182671,
+   "tags": [
+    "rnb",
+    "pop",
+    "UK",
+    "british",
+    "underrated"
+   ],
+   "reason": "deep cut; same scene as Justin Bieber"
+  },
+  {
+   "uri": "spotify:track:6xsoOjRcLB8gvjtmsQrIyq",
+   "name": "Why Her Not Me",
+   "artists": [
+    "Grace Carter"
+   ],
+   "release_date": "2018-12-10",
+   "kind": "deep cut",
+   "source": "same scene as Justin Bieber",
+   "cluster": "☾ throwbacks ⋆",
+   "sim": 0.7585943598999483,
+   "listeners": 182671,
+   "tags": [
+    "rnb",
+    "pop",
+    "UK",
+    "british",
+    "underrated"
+   ],
+   "reason": "deep cut; same scene as Justin Bieber"
+  },
+  {
+   "uri": "spotify:track:5tGJlsQVqJtJQNeKknf3cA",
+   "name": "Shikayat",
+   "artists": [
+    "Akki On The Mic",
+    "Karya ."
+   ],
+   "release_date": "2025-07-11",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.1165147667219735,
+   "listeners": 2431,
+   "tags": [],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:6WUVKC2EzAxFQYcbimeFJj",
+   "name": "Main Na Main Raha",
+   "artists": [
+    "Akki On The Mic",
+    "Kod.E",
+    "48Volt"
+   ],
+   "release_date": "2026-09-12",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.1165147667219735,
+   "listeners": 2431,
+   "tags": [],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:58AHOShrLAeG4FXnt9pSvV",
+   "name": "Confession",
+   "artists": [
+    "CENSOR"
+   ],
+   "release_date": "2023-11-04",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.1115206811514908,
+   "listeners": 3555,
+   "tags": [
+    "industrial",
+    "ebm",
+    "electro-industrial",
+    "electronic",
+    "Drum and bass"
+   ],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:7rXMqddjBtABOXz8X94Boy",
+   "name": "IDK",
+   "artists": [
+    "CENSOR"
+   ],
+   "release_date": "2023-10-22",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.1115206811514908,
+   "listeners": 3555,
+   "tags": [
+    "industrial",
+    "ebm",
+    "electro-industrial",
+    "electronic",
+    "Drum and bass"
+   ],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:4Aqd89LSf5OnqWGeKO9mP9",
+   "name": "Bolo Bolo",
+   "artists": [
+    "W.i.S.H.",
+    "Panther"
+   ],
+   "release_date": "2025-07-11",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 1.13231332014389,
+   "listeners": 8333,
+   "tags": [
+    "Indian",
+    "pop",
+    "girl group",
+    "female vocalists",
+    "Girl Groups"
+   ],
+   "reason": "deep cut; same scene as OutStation"
+  },
+  {
+   "uri": "spotify:track:2dQKkXSHTgVRkAadtnIuSV",
+   "name": "Lazeez",
+   "artists": [
+    "W.i.S.H."
+   ],
+   "release_date": "2025-08-10",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 1.13231332014389,
+   "listeners": 8333,
+   "tags": [
+    "Indian",
+    "pop",
+    "girl group",
+    "female vocalists",
+    "Girl Groups"
+   ],
+   "reason": "deep cut; same scene as OutStation"
+  },
+  {
+   "uri": "spotify:track:6tBw0YriaKSzUr5M8xXH2H",
+   "name": "Babuji Zara Dheere Chalo",
+   "artists": [
+    "Sandeep Chowta",
+    "Sukhwinder Singh",
+    "Sonu Kakkar"
+   ],
+   "release_date": "2002-03-19",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 14757,
+   "tags": [
+    "Soundtrack",
+    "lounge",
+    "jazz",
+    "pop",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:0e5GchuA5Du4tILxqruBwB",
+   "name": "Lover Also Fighter Also",
+   "artists": [
+    "Vishal Chandrashekhar",
+    "Shekhar Ravjiani"
+   ],
+   "release_date": "2018-01-26",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 20104,
+   "tags": [
+    "tamil",
+    "india",
+    "born in Chennai"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:1VZ4UzU6Zmg8ZAmcOcKNi3",
+   "name": "Dhoop Ke Makaan",
+   "artists": [
+    "Vishal-Shekhar",
+    "Shekhar Ravjiani",
+    "Sunidhi Chauhan"
+   ],
+   "release_date": "2010-10-18",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 260073,
+   "tags": [
+    "bollywood",
+    "Hindi",
+    "Soundtrack",
+    "Indian",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  }
+ ],
+ "candidates": 24
+}
