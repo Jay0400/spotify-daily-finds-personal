@@ -1,0 +1,290 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:3twAUubsPLLuX7Rrs3qIDv",
+   "name": "Hold It Close (Momentum) Remix",
+   "artists": [
+    "CALIB3R",
+    "Grafx"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release; same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.1961072970804134,
+   "listeners": 1020,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:2ZIELSkhMPglzKgkOGLVee",
+   "name": "Tere Bina",
+   "artists": [
+    "HIGH-BORN"
+   ],
+   "release_date": "2022-06-01",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.3216803256803868,
+   "listeners": 1136,
+   "tags": [],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:5tIDexMX7rsZ8gYNmVxa1b",
+   "name": "Main Bhool Gaya",
+   "artists": [
+    "HIGH-BORN"
+   ],
+   "release_date": "2024-05-10",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.3216803256803868,
+   "listeners": 1136,
+   "tags": [],
+   "reason": "deep cut; same scene as Tanay Chaturvedi"
+  },
+  {
+   "uri": "spotify:track:7dFW6giqAogT5XG0rbByrt",
+   "name": "Intezaar",
+   "artists": [
+    "talli.wtf",
+    "pratīk"
+   ],
+   "release_date": "2026-05-12",
+   "kind": "deep cut",
+   "source": "same scene as Aditya Rikhari",
+   "cluster": "indie dudududududu",
+   "sim": 0.6068676972192271,
+   "listeners": 21,
+   "tags": [
+    "singer-songwriter",
+    "Indian-Indie",
+    "Hindie",
+    "alt-folk"
+   ],
+   "reason": "deep cut; same scene as Aditya Rikhari"
+  },
+  {
+   "uri": "spotify:track:4NCWtl5MC0XUA7cG6ztTIB",
+   "name": "All About You",
+   "artists": [
+    "49th & Main"
+   ],
+   "release_date": "2026-11-19",
+   "kind": "fresh",
+   "source": "new release; same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.0630905142372968,
+   "listeners": 219614,
+   "tags": [
+    "House",
+    "electronic",
+    "dance",
+    "electropop",
+    "dance pop"
+   ],
+   "reason": "fresh; new release; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:0qyxu8XdlWYe8THuBcmUGo",
+   "name": "Through The Rain",
+   "artists": [
+    "49th & Main",
+    "Caolan Ryan",
+    "D38"
+   ],
+   "release_date": "2026-11-19",
+   "kind": "fresh",
+   "source": "new release; same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.0630905142372968,
+   "listeners": 219614,
+   "tags": [
+    "House",
+    "electronic",
+    "dance",
+    "electropop",
+    "dance pop"
+   ],
+   "reason": "fresh; new release; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:3OCrjbOTuInqermYo2abcu",
+   "name": "haadsa/ moujza",
+   "artists": [
+    "Keshuv Huria",
+    "Shruti Prakash"
+   ],
+   "release_date": "2024-02-29",
+   "kind": "deep cut",
+   "source": "same scene as Ronit Vinta",
+   "cluster": "indie dudududududu",
+   "sim": 0.8385264226058502,
+   "listeners": 1340,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Ronit Vinta"
+  },
+  {
+   "uri": "spotify:track:1COPKLvcZcxUFgYByYJ1aB",
+   "name": "Class-Sikh Maut, Vol. II",
+   "artists": [
+    "Prabh Deep",
+    "Seedhe Maut",
+    "Sez on the Beat"
+   ],
+   "release_date": "2018-04-27",
+   "kind": "deep cut",
+   "source": "same scene as Seedhe Maut",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.3759510564912318,
+   "listeners": 15631,
+   "tags": [
+    "Desi Hip-Hop",
+    "rap",
+    "Hip-Hop",
+    "hip hop",
+    "Punjabi"
+   ],
+   "reason": "deep cut; same scene as Seedhe Maut"
+  },
+  {
+   "uri": "spotify:track:2PEJKORCdmceTW2cgTkHv5",
+   "name": "Aadmi Chutiya Hai",
+   "artists": [
+    "Rahgir"
+   ],
+   "release_date": "2019-07-01",
+   "kind": "deep cut",
+   "source": "same scene as Osho Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0096259136930652,
+   "listeners": 8782,
+   "tags": [
+    "Indian",
+    "folk",
+    "Hindie"
+   ],
+   "reason": "deep cut; same scene as Osho Jain"
+  },
+  {
+   "uri": "spotify:track:56ShzRBsODyylHvxsMycO1",
+   "name": "Kachha Ghada",
+   "artists": [
+    "Rahgir"
+   ],
+   "release_date": "2022-02-12",
+   "kind": "deep cut",
+   "source": "same scene as Osho Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0096259136930652,
+   "listeners": 8782,
+   "tags": [
+    "Indian",
+    "folk",
+    "Hindie"
+   ],
+   "reason": "deep cut; same scene as Osho Jain"
+  },
+  {
+   "uri": "spotify:track:3Mvw9JGV3aVnGklxtH64NI",
+   "name": "Aika Dajiba",
+   "artists": [
+    "Vaishali Samant"
+   ],
+   "release_date": "2002-12-28",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 10761,
+   "tags": [
+    "lesser known yet streamable artists",
+    "Hindi",
+    "marathi",
+    "All",
+    "lesser known yet streamable artists LT200"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:6iaSokm0AjKGAxt6ww2X3E",
+   "name": "Tishnagi",
+   "artists": [
+    "Semwal"
+   ],
+   "release_date": "2021-12-25",
+   "kind": "deep cut",
+   "source": "same scene as Aditya Rikhari",
+   "cluster": "indie dudududududu",
+   "sim": 0.430113944310079,
+   "listeners": 3547,
+   "tags": [
+    "Hindie"
+   ],
+   "reason": "deep cut; same scene as Aditya Rikhari"
+  },
+  {
+   "uri": "spotify:track:5klIK8wIQG2JIQiSsUU6PU",
+   "name": "Mystery Girl",
+   "artists": [
+    "Housecall"
+   ],
+   "release_date": "2026-03-06",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.5543153781573086,
+   "listeners": 284310,
+   "tags": [
+    "USA",
+    "indie",
+    "bedroom pop"
+   ],
+   "reason": "deep cut; same scene as Chezile"
+  },
+  {
+   "uri": "spotify:track:1iFmML5vVN0jS7Cc9VWLv0",
+   "name": "Far Away",
+   "artists": [
+    "Semwal"
+   ],
+   "release_date": "2025-05-02",
+   "kind": "deep cut",
+   "source": "same scene as Aditya Rikhari",
+   "cluster": "indie dudududududu",
+   "sim": 0.430113944310079,
+   "listeners": 3547,
+   "tags": [
+    "Hindie"
+   ],
+   "reason": "deep cut; same scene as Aditya Rikhari"
+  },
+  {
+   "uri": "spotify:track:0qheD9ZwdmVKu5ktHXFbb0",
+   "name": "Andaaz e Karam",
+   "artists": [
+    "Madhur Sharma",
+    "Moin",
+    "ER"
+   ],
+   "release_date": "2025-10-17",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 0.6097619116797832,
+   "listeners": 31159,
+   "tags": [
+    "india",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as OutStation"
+  }
+ ],
+ "candidates": 16
+}
