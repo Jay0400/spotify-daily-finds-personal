@@ -1,0 +1,655 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:60E6ahAL4ANvC4lvbOjUFP",
+   "name": "Naina Saavan - Reprise",
+   "artists": [
+    "KhoslaRaghu",
+    "Kavita Seth"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 6.493461971571146,
+   "listeners": 8954,
+   "tags": [
+    "Indian"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:39fLfqyYugBMNblFCGV22M",
+   "name": "Kadam Kadam Pe",
+   "artists": [
+    "Karneast"
+   ],
+   "release_date": "2026-11-23",
+   "kind": "fresh",
+   "source": "new release; same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.851868700216159,
+   "listeners": 3242,
+   "tags": [],
+   "reason": "fresh; new release; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:07zeT8a3dzVqjmXa0685Ac",
+   "name": "Har Taraf Gunj Raha Bam Bam",
+   "artists": [
+    "Lakhbir Singh Lakkha"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7667,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "religious",
+    "india",
+    "bhakti"
+   ],
+   "reason": "fresh; new release; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:1vbmNjYwbdasKrI8ECiIfe",
+   "name": "Sabse Bada Sahukar Sanwre",
+   "artists": [
+    "Lakhbir Singh Lakkha",
+    "Chandra Kamal",
+    "Ravi Chopra"
+   ],
+   "release_date": "2026-11-17",
+   "kind": "fresh",
+   "source": "new release; same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7667,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "religious",
+    "india",
+    "bhakti"
+   ],
+   "reason": "fresh; new release; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:3wvvs9NDD6xFXzYmI60viU",
+   "name": "Forever Now - Mellizos Remix",
+   "artists": [
+    "Jayda G",
+    "Mellizos"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release; same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.9921803092953492,
+   "listeners": 242661,
+   "tags": [
+    "House",
+    "electronic",
+    "Canadian",
+    "techno",
+    "deep house"
+   ],
+   "reason": "fresh; new release; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:3ew6Zv4G9xruMCGLLxUhog",
+   "name": "Dua",
+   "artists": [
+    "Prabhakar Raj",
+    "LarkZ"
+   ],
+   "release_date": "2026-10-22",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 1.183862868446588,
+   "listeners": 1523,
+   "tags": [],
+   "reason": "deep cut; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:1tBJvNHN3jFGkRiXM4mSdR",
+   "name": "Taaron Ne Waha",
+   "artists": [
+    "Ismail Darbar",
+    "Anushka Banerjee"
+   ],
+   "release_date": "2026-11-12",
+   "kind": "fresh",
+   "source": "new release; same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5897344769325809,
+   "listeners": 7728,
+   "tags": [
+    "bollywood",
+    "Soundtrack",
+    "Indian",
+    "All",
+    "india"
+   ],
+   "reason": "fresh; new release; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:4o3R63GTBm9wM65YleFXKg",
+   "name": "Nach Punjaban",
+   "artists": [
+    "Abrar Ul Haq"
+   ],
+   "release_date": "2002-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.5034029486233145,
+   "listeners": 3066,
+   "tags": [
+    "Bhangra",
+    "pakistan",
+    "Punjabi",
+    "folk",
+    "pakistani"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:4eiHM1GtbnUnZyHgW4QMEv",
+   "name": "Taqdeer (Original Soundtrack)",
+   "artists": [
+    "Sehar Gul Khan"
+   ],
+   "release_date": "2022-10-07",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.4519431263645561,
+   "listeners": 2713,
+   "tags": [
+    "Punjabi",
+    "pakistani",
+    "pakistan"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:3dmLYwbfm7ZMuIxNWVWFsb",
+   "name": "Sohnian Akhian Yaar Dian",
+   "artists": [
+    "Naeem Hazarvi"
+   ],
+   "release_date": "2014-12-24",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.9782005452438833,
+   "listeners": 1108,
+   "tags": [
+    "Punjabi",
+    "folk",
+    "seraiki",
+    "pakistani"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:3uEJ088iLgtlXSLLD6I9nB",
+   "name": "Chita Chola",
+   "artists": [
+    "Naeem Hazarvi"
+   ],
+   "release_date": "2022-08-15",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.9782005452438833,
+   "listeners": 1108,
+   "tags": [
+    "Punjabi",
+    "folk",
+    "seraiki",
+    "pakistani"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:6ViLlNiheLHAKsh1MX9NxZ",
+   "name": "Sadi Pasand Mahi Tu",
+   "artists": [
+    "Shafaullah Khan Rokhri"
+   ],
+   "release_date": "2026-04-09",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.7387861476183459,
+   "listeners": 665,
+   "tags": [
+    "Punjabi",
+    "folk",
+    "Punjabi Folk",
+    "pakistani",
+    "multani"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:4blpJFA6csf7iWq95TeBxw",
+   "name": "Bairiya Re",
+   "artists": [
+    "tav",
+    "Gursheet Khanuja",
+    "Debabrata Gogoi"
+   ],
+   "release_date": "2026-07-21",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.7264262492733115,
+   "listeners": 2277,
+   "tags": [
+    "shoegaze",
+    "noise rock",
+    "atmospheric rock",
+    "post rock",
+    "Avantgarde Metal"
+   ],
+   "reason": "deep cut; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:0r09C1ag3MslD7i1LfPUro",
+   "name": "Boundless Gaol",
+   "artists": [
+    "TAV"
+   ],
+   "release_date": "2020-07-10",
+   "kind": "deep cut",
+   "source": "same scene as ANJANA",
+   "cluster": "indie dudududududu",
+   "sim": 0.7264262492733115,
+   "listeners": 2277,
+   "tags": [
+    "shoegaze",
+    "noise rock",
+    "atmospheric rock",
+    "post rock",
+    "Avantgarde Metal"
+   ],
+   "reason": "deep cut; same scene as ANJANA"
+  },
+  {
+   "uri": "spotify:track:1pe3pdvE40g0xXYwoMKIFi",
+   "name": "Ziddi Dil",
+   "artists": [
+    "Vishal Dadlani",
+    "Gioconda Vessichelli",
+    "Prashant Ingole"
+   ],
+   "release_date": "2026-11-30",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 7.165855057302067,
+   "listeners": 141641,
+   "tags": [
+    "bollywood",
+    "Indian",
+    "Hindi",
+    "bengali",
+    "Soundtrack"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:5owpwS2oS5MSUD0DuMH31b",
+   "name": "Humare Sath Shri Raghunath To Kis Baat Ki Chinta",
+   "artists": [
+    "Pujya Prembhushanji Maharaj"
+   ],
+   "release_date": "2024-03-19",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4788,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "religious",
+    "india",
+    "sanskrit"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:1YSgeL3BMYsu3USQViW56t",
+   "name": "Pata Nahi Kis Roop Main Aakar",
+   "artists": [
+    "Pujya Prembhushanji Maharaj"
+   ],
+   "release_date": "2023-02-15",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 4788,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "religious",
+    "india",
+    "sanskrit"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:2S0k4CdcWATcjettSrN8u6",
+   "name": "Main Haar Giyan",
+   "artists": [
+    "Naseebo Lal",
+    "Hassan Ali Hashmi"
+   ],
+   "release_date": "2024-06-27",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.2210063166720824,
+   "listeners": 16373,
+   "tags": [
+    "Punjabi",
+    "folk",
+    "Indian",
+    "pakistan",
+    "india"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:7sTERWdEK5DakncInXM75A",
+   "name": "Kangani",
+   "artists": [
+    "Rajvir Jawanda",
+    "Gill Raunta",
+    "MixSingh"
+   ],
+   "release_date": "2017-02-17",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6869961616593784,
+   "listeners": 6151,
+   "tags": [
+    "Punjabi",
+    "india",
+    "punjab"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:6YdB6dSZwo9Pbg8cx3IU1v",
+   "name": "Sardaari",
+   "artists": [
+    "Rajvir Jawanda",
+    "Narinder Batth",
+    "Desi Crew"
+   ],
+   "release_date": "2018-02-17",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6869961616593784,
+   "listeners": 6151,
+   "tags": [
+    "Punjabi",
+    "india",
+    "punjab"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:2I2EWEhve98Wu5SnNYQJH5",
+   "name": "Time Table",
+   "artists": [
+    "Kulwinder Billa"
+   ],
+   "release_date": "2015-01-14",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6967334510947786,
+   "listeners": 7752,
+   "tags": [
+    "Indian",
+    "Bhangra",
+    "Punjabi",
+    "bollywood",
+    "bpllywood"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:5ZgE1ndpQhFLrnq3CDnKuU",
+   "name": "Womaniya - From \"Saand Ki Aankh\"",
+   "artists": [
+    "Vishal Mishra",
+    "Raj Shekhar",
+    "Vishal Dadlani"
+   ],
+   "release_date": "2026-11-30",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 7.165855057302067,
+   "listeners": 118687,
+   "tags": [
+    "Soundtrack",
+    "Hindi",
+    "Indian",
+    "india",
+    "bollywood"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:6ro0HAb3U7O4CaQ5SxUFhd",
+   "name": "Tu Hi Re - Sarangi Version",
+   "artists": [
+    "A.R. Rahman",
+    "Hariharan",
+    "Kavita Krishnamurthy",
+    "Moin"
+   ],
+   "release_date": "2026-12-01",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": 709024,
+   "tags": [
+    "Soundtrack",
+    "Indian",
+    "bollywood",
+    "Hindi",
+    "A R Rahman"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4Ij11gTbjn4VyYRsT8nPAz",
+   "name": "Tadap Tadap (From \"Hum Dil De Chuke Sanam\")",
+   "artists": [
+    "KK",
+    "Dominique",
+    "Ismail Darbar",
+    "Mehboob"
+   ],
+   "release_date": "2026-04-23",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.5897344769325809,
+   "listeners": 173354,
+   "tags": [
+    "Hindi",
+    "Indian",
+    "bollywood",
+    "icelandic",
+    "composer"
+   ],
+   "reason": "deep cut; same scene as Pritam"
+  },
+  {
+   "uri": "spotify:track:4K0TR5DK2XKXuHdNmSFp2e",
+   "name": "Naina",
+   "artists": [
+    "Bombay the Artist"
+   ],
+   "release_date": "2025-02-10",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 5778,
+   "tags": [
+    "Hindi",
+    "indie",
+    "punjab",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:1kcgh8BXTRWyKG7YHmhkIW",
+   "name": "Tum Agar Saath Dene Ka Vada Karo",
+   "artists": [
+    "Mahendra Kapoor"
+   ],
+   "release_date": "1967-10-16",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 16895,
+   "tags": [
+    "india",
+    "folk",
+    "world",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:3OPM2VeGfMiiPt7eE8Npor",
+   "name": "Chalo Ek Baar Phir Se",
+   "artists": [
+    "Mahendra Kapoor"
+   ],
+   "release_date": "1963-01-01",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 16895,
+   "tags": [
+    "india",
+    "folk",
+    "world",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:2wl5TR6jkmnU0gE16p6fzH",
+   "name": "Dholna",
+   "artists": [
+    "Shubha Mudgal",
+    "Sukhwinder Singh"
+   ],
+   "release_date": "1999",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 23346,
+   "tags": [
+    "Indian",
+    "female vocalists",
+    "Hindi",
+    "Classical",
+    "indian classical"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:4MJ2M6nSAgX6Gza2ZYTtwm",
+   "name": "Tich Button",
+   "artists": [
+    "Kulwinder Billa"
+   ],
+   "release_date": "2018-09-27",
+   "kind": "deep cut",
+   "source": "same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6967334510947786,
+   "listeners": 7752,
+   "tags": [
+    "Indian",
+    "Bhangra",
+    "Punjabi",
+    "bollywood",
+    "bpllywood"
+   ],
+   "reason": "deep cut; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:6yrho8dfgwYIf6JZDf75pN",
+   "name": "Laila Main Laila",
+   "artists": [
+    "Pawni Pandey"
+   ],
+   "release_date": "2026-10-29",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 29327,
+   "tags": [
+    "world",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  },
+  {
+   "uri": "spotify:track:7zWd5WiDuFPQgDtLEqLmts",
+   "name": "Sweety Tera Drama",
+   "artists": [
+    "Pawni Pandey",
+    "Shraddha Pandit",
+    "Pravesh Mallick",
+    "Dev Negi"
+   ],
+   "release_date": "2017-08-17",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 29327,
+   "tags": [
+    "world",
+    "Hindi",
+    "Indian"
+   ],
+   "reason": "deep cut; same scene as Anuv Jain"
+  }
+ ],
+ "candidates": 33
+}
