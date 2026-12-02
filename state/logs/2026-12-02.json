@@ -1,0 +1,199 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:0vuGu3Lhmm3zfEjI5MhCWs",
+   "name": "Dhaakad",
+   "artists": [
+    "Raftaar",
+    "Pritam"
+   ],
+   "release_date": "2026-11-30",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 5.913082438537761,
+   "listeners": null,
+   "tags": [],
+   "reason": "2 days old; fresh hindi pop release"
+  },
+  {
+   "uri": "spotify:track:4hM7ut9n0ZRgY3YE7HlGXy",
+   "name": "Aaro Viral Neetti (From ''Pranayavarnangal'') - Male Version",
+   "artists": [
+    "Vidyasagar",
+    "K. J. Yesudas"
+   ],
+   "release_date": "2026-11-28",
+   "kind": "fresh",
+   "source": "new release; same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9920140968500047,
+   "listeners": 19436,
+   "tags": [
+    "kollywood",
+    "tamil",
+    "Soundtrack",
+    "Indian",
+    "Malayalam"
+   ],
+   "reason": "4 days old; new kollywood track"
+  },
+  {
+   "uri": "spotify:track:3oUGOmQgLtTmhquQmxip2e",
+   "name": "Teri Yaadon Mein",
+   "artists": [
+    "Itz Akrit"
+   ],
+   "release_date": "2023-08-03",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.0559818534596184,
+   "listeners": 532,
+   "tags": [],
+   "reason": "deep cut; indie vibe from Itz Akrit"
+  },
+  {
+   "uri": "spotify:track:695tSSTvJXMF6besVPUX96",
+   "name": "Chahat",
+   "artists": [
+    "Itz Akrit"
+   ],
+   "release_date": "2024-06-26",
+   "kind": "deep cut",
+   "source": "same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.0559818534596184,
+   "listeners": 532,
+   "tags": [],
+   "reason": "deep cut; mellow indie from Itz Akrit"
+  },
+  {
+   "uri": "spotify:track:2nCqmx5Kc7MNi800mh3O7Y",
+   "name": "Oru Nokku Kaanuvaan (From ''Sunday Holiday'')",
+   "artists": [
+    "Deepak Dev",
+    "Karthik",
+    "Jis Joy"
+   ],
+   "release_date": "2026-11-28",
+   "kind": "fresh",
+   "source": "new release; same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9920140968500047,
+   "listeners": null,
+   "tags": [],
+   "reason": "4 days old; fresh south indian song"
+  },
+  {
+   "uri": "spotify:track:0ydpWNYkHsOYDlKLY4ZqVt",
+   "name": "Thirayum (From ''Memories'')",
+   "artists": [
+    "Sejo John",
+    "Vijay Yesudas"
+   ],
+   "release_date": "2026-11-28",
+   "kind": "fresh",
+   "source": "new release; same scene as A.R. Rahman",
+   "cluster": "⋆˚ hindi",
+   "sim": 0.9920140968500047,
+   "listeners": null,
+   "tags": [],
+   "reason": "4 days old; new tamil soundtrack"
+  },
+  {
+   "uri": "spotify:track:2ohit025dTrrLGGMTkdjr2",
+   "name": "Since you left",
+   "artists": [
+    "Pity Party (Girls Club)",
+    "Ninocchio"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release; same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.7994569369248765,
+   "listeners": null,
+   "tags": [],
+   "reason": "5 days old; bedroom pop duet"
+  },
+  {
+   "uri": "spotify:track:65m7niEXFiqqUB7spmOPGX",
+   "name": "The Vacation Song",
+   "artists": [
+    "Kacey Musgraves"
+   ],
+   "release_date": "2026-11-17",
+   "kind": "fresh",
+   "source": "new release; same scene as Taylor Swift",
+   "cluster": "✧˖° new pop",
+   "sim": 0.697580596858783,
+   "listeners": null,
+   "tags": [],
+   "reason": "15 days old; kacey musgraves new pop"
+  },
+  {
+   "uri": "spotify:track:0xWEAlPvE7YJj1o36xei8m",
+   "name": "(Hey Baby) Qué Pasó?",
+   "artists": [
+    "Kacey Musgraves"
+   ],
+   "release_date": "2026-11-16",
+   "kind": "fresh",
+   "source": "new release; same scene as Taylor Swift",
+   "cluster": "✧˖° new pop",
+   "sim": 0.697580596858783,
+   "listeners": null,
+   "tags": [],
+   "reason": "16 days old; kacey musgraves upbeat pop"
+  },
+  {
+   "uri": "spotify:track:0JuKswETuIUeSa1fAlrtEu",
+   "name": "Jee Ley (From \"Moonwalk\")",
+   "artists": [
+    "A.R. Rahman",
+    "Double J The Rapper",
+    "Rakendu Mouli"
+   ],
+   "release_date": "2026-12-02",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": 709024,
+   "tags": [
+    "Soundtrack",
+    "Indian",
+    "bollywood",
+    "Hindi",
+    "A R Rahman"
+   ],
+   "reason": "today release; mainstream rahman film track"
+  },
+  {
+   "uri": "spotify:track:5Hyk3wbBSy8NymJ3jxzUDD",
+   "name": "Baliye (From \"Moonwalk\")",
+   "artists": [
+    "A.R. Rahman",
+    "Double J The Rapper",
+    "Raqueeb Alam"
+   ],
+   "release_date": "2026-12-02",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": 709024,
+   "tags": [
+    "Soundtrack",
+    "Indian",
+    "bollywood",
+    "Hindi",
+    "A R Rahman"
+   ],
+   "reason": "today release; mainstream rahman film track"
+  }
+ ],
+ "candidates": 11
+}

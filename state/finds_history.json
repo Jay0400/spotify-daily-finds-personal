@@ -953,7 +953,18 @@
   "spotify:track:2wl5TR6jkmnU0gE16p6fzH": "2026-12-01",
   "spotify:track:4MJ2M6nSAgX6Gza2ZYTtwm": "2026-12-01",
   "spotify:track:6yrho8dfgwYIf6JZDf75pN": "2026-12-01",
-  "spotify:track:7zWd5WiDuFPQgDtLEqLmts": "2026-12-01"
+  "spotify:track:7zWd5WiDuFPQgDtLEqLmts": "2026-12-01",
+  "spotify:track:0vuGu3Lhmm3zfEjI5MhCWs": "2026-12-02",
+  "spotify:track:4hM7ut9n0ZRgY3YE7HlGXy": "2026-12-02",
+  "spotify:track:3oUGOmQgLtTmhquQmxip2e": "2026-12-02",
+  "spotify:track:695tSSTvJXMF6besVPUX96": "2026-12-02",
+  "spotify:track:2nCqmx5Kc7MNi800mh3O7Y": "2026-12-02",
+  "spotify:track:0ydpWNYkHsOYDlKLY4ZqVt": "2026-12-02",
+  "spotify:track:2ohit025dTrrLGGMTkdjr2": "2026-12-02",
+  "spotify:track:65m7niEXFiqqUB7spmOPGX": "2026-12-02",
+  "spotify:track:0xWEAlPvE7YJj1o36xei8m": "2026-12-02",
+  "spotify:track:0JuKswETuIUeSa1fAlrtEu": "2026-12-02",
+  "spotify:track:5Hyk3wbBSy8NymJ3jxzUDD": "2026-12-02"
  },
  "runs": [
   {
@@ -2087,6 +2098,24 @@
     "spotify:track:4MJ2M6nSAgX6Gza2ZYTtwm": "Kulwinder Billa",
     "spotify:track:6yrho8dfgwYIf6JZDf75pN": "Pawni Pandey",
     "spotify:track:7zWd5WiDuFPQgDtLEqLmts": "Pawni Pandey"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-02",
+   "picks": {
+    "spotify:track:0vuGu3Lhmm3zfEjI5MhCWs": "Raftaar",
+    "spotify:track:4hM7ut9n0ZRgY3YE7HlGXy": "Vidyasagar",
+    "spotify:track:3oUGOmQgLtTmhquQmxip2e": "Itz Akrit",
+    "spotify:track:695tSSTvJXMF6besVPUX96": "Itz Akrit",
+    "spotify:track:2nCqmx5Kc7MNi800mh3O7Y": "Deepak Dev",
+    "spotify:track:0ydpWNYkHsOYDlKLY4ZqVt": "Sejo John",
+    "spotify:track:2ohit025dTrrLGGMTkdjr2": "Pity Party (Girls Club)",
+    "spotify:track:65m7niEXFiqqUB7spmOPGX": "Kacey Musgraves",
+    "spotify:track:0xWEAlPvE7YJj1o36xei8m": "Kacey Musgraves",
+    "spotify:track:0JuKswETuIUeSa1fAlrtEu": "A.R. Rahman",
+    "spotify:track:5Hyk3wbBSy8NymJ3jxzUDD": "A.R. Rahman"
    }
   }
  ],
