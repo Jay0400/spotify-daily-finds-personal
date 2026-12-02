@@ -1,0 +1,21 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:6y1eg6PjKE78W0UaT6cUmS",
+   "name": "Kaise Jiye Hain",
+   "artists": [
+    "Itz Akrit"
+   ],
+   "release_date": "2026-11-14",
+   "kind": "fresh",
+   "source": "new release; same scene as Tanay Chaturvedi",
+   "cluster": "indie dudududududu",
+   "sim": 1.0559818534596184,
+   "listeners": 532,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Tanay Chaturvedi"
+  }
+ ],
+ "candidates": 1
+}
