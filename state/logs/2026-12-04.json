@@ -1,0 +1,207 @@
+{
+ "now": {
+  "track": "Adarsh Rao, Shayan Rashid - Qareeb",
+  "playlist": "⋆｡˚ indie",
+  "artist": "Adarsh Rao"
+ },
+ "picks": [
+  {
+   "uri": "spotify:track:71AoV7Ps0VE2Zd7InU5n3v",
+   "name": "Baag Sunehra - Bridal Version",
+   "artists": [
+    "Lost Stories",
+    "Jonita Gandhi"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆｡˚ indie",
+   "sim": 1.4709282653418394,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:5VgM8Q2v3ZrnEw3bIva2ce",
+   "name": "KYA LEFT KYA RIGHT?",
+   "artists": [
+    "Janisht Joshi",
+    "Unkill ji"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:2m3CEkcrp1yai5RYTD9I3F",
+   "name": "LAACHAARI",
+   "artists": [
+    "Janisht Joshi",
+    "Unkill ji"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:65guiRunfyItWrZs1mgzTH",
+   "name": "Jennifer Lost The War - Live At The Stone Pony",
+   "artists": [
+    "The Offspring"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release; same scene as Green Day",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 1.279495755169414,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Green Day"
+  },
+  {
+   "uri": "spotify:track:3wYhUpDPXxxyPM6AmnDqBP",
+   "name": "Zariya",
+   "artists": [
+    "Rumii",
+    "Ruhav"
+   ],
+   "release_date": "2026-12-02",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 1.215695896371542,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:5t0V1AWNJVfqFrfonooIm8",
+   "name": "Saawariya",
+   "artists": [
+    "Rumii",
+    "Ruhav"
+   ],
+   "release_date": "2026-11-17",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 1.215695896371542,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:5feU61mOdHUNvI51mkVlhD",
+   "name": "In That Mode",
+   "artists": [
+    "Lil Skies"
+   ],
+   "release_date": "2026-11-26",
+   "kind": "fresh",
+   "source": "new release; same scene as Post Malone",
+   "cluster": "✦ hip hop",
+   "sim": 0.7848223072344737,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Post Malone"
+  },
+  {
+   "uri": "spotify:track:3inmuuICtmtC0eGb9WzEQM",
+   "name": "3rd Eye",
+   "artists": [
+    "Lil Skies"
+   ],
+   "release_date": "2026-11-26",
+   "kind": "fresh",
+   "source": "new release; same scene as Post Malone",
+   "cluster": "✦ hip hop",
+   "sim": 0.7848223072344737,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Post Malone"
+  },
+  {
+   "uri": "spotify:track:2VOaEUAQqdOOc7fUCHNpjE",
+   "name": "Faces",
+   "artists": [
+    "Livingston"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release; same scene as Linkin Park",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 0.7499732428703108,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Linkin Park"
+  },
+  {
+   "uri": "spotify:track:4KdLlYnMiB2pM8Bvby0wLz",
+   "name": "Shapeshifter",
+   "artists": [
+    "Livingston"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "fresh",
+   "source": "new release; same scene as Linkin Park",
+   "cluster": "⋆˚✧ rock & metal",
+   "sim": 0.7499732428703108,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Linkin Park"
+  },
+  {
+   "uri": "spotify:track:1L8KNSiw7DR2Mc5lckCxsy",
+   "name": "Aarti Kunj Bihari Ki",
+   "artists": [
+    "Lakhbir Singh Lakkha"
+   ],
+   "release_date": "1999-07-29",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7667,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "religious",
+    "india",
+    "bhakti"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  },
+  {
+   "uri": "spotify:track:60H80Qnz47NLJhDouWJF6u",
+   "name": "Keejo Kesari Ke Laal",
+   "artists": [
+    "Lakhbir Singh Lakkha"
+   ],
+   "release_date": "2001-04-06",
+   "kind": "deep cut",
+   "source": "same scene as Abhijay Sharma",
+   "cluster": "indie dudududududu",
+   "sim": 1.0,
+   "listeners": 7667,
+   "tags": [
+    "Indian",
+    "Hindi",
+    "religious",
+    "india",
+    "bhakti"
+   ],
+   "reason": "deep cut; same scene as Abhijay Sharma"
+  }
+ ],
+ "candidates": 15
+}

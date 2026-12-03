@@ -965,7 +965,19 @@
   "spotify:track:0xWEAlPvE7YJj1o36xei8m": "2026-12-02",
   "spotify:track:0JuKswETuIUeSa1fAlrtEu": "2026-12-02",
   "spotify:track:5Hyk3wbBSy8NymJ3jxzUDD": "2026-12-02",
-  "spotify:track:6y1eg6PjKE78W0UaT6cUmS": "2026-12-03"
+  "spotify:track:6y1eg6PjKE78W0UaT6cUmS": "2026-12-03",
+  "spotify:track:71AoV7Ps0VE2Zd7InU5n3v": "2026-12-04",
+  "spotify:track:5VgM8Q2v3ZrnEw3bIva2ce": "2026-12-04",
+  "spotify:track:2m3CEkcrp1yai5RYTD9I3F": "2026-12-04",
+  "spotify:track:65guiRunfyItWrZs1mgzTH": "2026-12-04",
+  "spotify:track:3wYhUpDPXxxyPM6AmnDqBP": "2026-12-04",
+  "spotify:track:5t0V1AWNJVfqFrfonooIm8": "2026-12-04",
+  "spotify:track:5feU61mOdHUNvI51mkVlhD": "2026-12-04",
+  "spotify:track:3inmuuICtmtC0eGb9WzEQM": "2026-12-04",
+  "spotify:track:2VOaEUAQqdOOc7fUCHNpjE": "2026-12-04",
+  "spotify:track:4KdLlYnMiB2pM8Bvby0wLz": "2026-12-04",
+  "spotify:track:1L8KNSiw7DR2Mc5lckCxsy": "2026-12-04",
+  "spotify:track:60H80Qnz47NLJhDouWJF6u": "2026-12-04"
  },
  "runs": [
   {
@@ -2125,6 +2137,25 @@
    "date": "2026-12-03",
    "picks": {
     "spotify:track:6y1eg6PjKE78W0UaT6cUmS": "Itz Akrit"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-04",
+   "picks": {
+    "spotify:track:71AoV7Ps0VE2Zd7InU5n3v": "Lost Stories",
+    "spotify:track:5VgM8Q2v3ZrnEw3bIva2ce": "Janisht Joshi",
+    "spotify:track:2m3CEkcrp1yai5RYTD9I3F": "Janisht Joshi",
+    "spotify:track:65guiRunfyItWrZs1mgzTH": "The Offspring",
+    "spotify:track:3wYhUpDPXxxyPM6AmnDqBP": "Rumii",
+    "spotify:track:5t0V1AWNJVfqFrfonooIm8": "Rumii",
+    "spotify:track:5feU61mOdHUNvI51mkVlhD": "Lil Skies",
+    "spotify:track:3inmuuICtmtC0eGb9WzEQM": "Lil Skies",
+    "spotify:track:2VOaEUAQqdOOc7fUCHNpjE": "Livingston",
+    "spotify:track:4KdLlYnMiB2pM8Bvby0wLz": "Livingston",
+    "spotify:track:1L8KNSiw7DR2Mc5lckCxsy": "Lakhbir Singh Lakkha",
+    "spotify:track:60H80Qnz47NLJhDouWJF6u": "Lakhbir Singh Lakkha"
    }
   }
  ],
