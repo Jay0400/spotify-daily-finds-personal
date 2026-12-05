@@ -977,7 +977,11 @@
   "spotify:track:2VOaEUAQqdOOc7fUCHNpjE": "2026-12-04",
   "spotify:track:4KdLlYnMiB2pM8Bvby0wLz": "2026-12-04",
   "spotify:track:1L8KNSiw7DR2Mc5lckCxsy": "2026-12-04",
-  "spotify:track:60H80Qnz47NLJhDouWJF6u": "2026-12-04"
+  "spotify:track:60H80Qnz47NLJhDouWJF6u": "2026-12-04",
+  "spotify:track:4o435Y4WPf0Nk6ZMJfRaMo": "2026-12-05",
+  "spotify:track:6F2KuCcl7xyDPhkxVqCrhC": "2026-12-05",
+  "spotify:track:1ncrQ2NgtHZGJOZQn8Pn5Q": "2026-12-05",
+  "spotify:track:1ylayol0d2m0UWdZXb2u6d": "2026-12-05"
  },
  "runs": [
   {
@@ -2156,6 +2160,17 @@
     "spotify:track:4KdLlYnMiB2pM8Bvby0wLz": "Livingston",
     "spotify:track:1L8KNSiw7DR2Mc5lckCxsy": "Lakhbir Singh Lakkha",
     "spotify:track:60H80Qnz47NLJhDouWJF6u": "Lakhbir Singh Lakkha"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-05",
+   "picks": {
+    "spotify:track:4o435Y4WPf0Nk6ZMJfRaMo": "Sahir Ali Bagga",
+    "spotify:track:6F2KuCcl7xyDPhkxVqCrhC": "Rajvir Jawanda",
+    "spotify:track:1ncrQ2NgtHZGJOZQn8Pn5Q": "Lost Stories",
+    "spotify:track:1ylayol0d2m0UWdZXb2u6d": "Declan McKenna"
    }
   }
  ],

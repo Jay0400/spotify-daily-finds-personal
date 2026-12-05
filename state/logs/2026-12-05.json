@@ -1,0 +1,78 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:4o435Y4WPf0Nk6ZMJfRaMo",
+   "name": "Ja Ishqa",
+   "artists": [
+    "Sahir Ali Bagga"
+   ],
+   "release_date": "2026-11-17",
+   "kind": "fresh",
+   "source": "new release; same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.6931471805599454,
+   "listeners": 5971,
+   "tags": [
+    "Punjabi",
+    "pakistani",
+    "pakistan"
+   ],
+   "reason": "fresh; new release; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:6F2KuCcl7xyDPhkxVqCrhC",
+   "name": "Fasal",
+   "artists": [
+    "Rajvir Jawanda",
+    "Sudesh Kumari",
+    "Happy Raikoti"
+   ],
+   "release_date": "2026-11-28",
+   "kind": "fresh",
+   "source": "new release; same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6869961616593784,
+   "listeners": 6151,
+   "tags": [
+    "Punjabi",
+    "india",
+    "punjab"
+   ],
+   "reason": "fresh; new release; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:1ncrQ2NgtHZGJOZQn8Pn5Q",
+   "name": "Baag Sunehra",
+   "artists": [
+    "Lost Stories",
+    "JAI DHIR",
+    "Jonita Gandhi"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆｡˚ indie",
+   "sim": 1.2603154535120036,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:1ylayol0d2m0UWdZXb2u6d",
+   "name": "No Time (For Christmas)",
+   "artists": [
+    "Declan McKenna"
+   ],
+   "release_date": "2026-12-04",
+   "kind": "fresh",
+   "source": "new release; same scene as The 1975",
+   "cluster": "✧˖° new pop",
+   "sim": 1.0419170599427152,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release; same scene as The 1975"
+  }
+ ],
+ "candidates": 4
+}
