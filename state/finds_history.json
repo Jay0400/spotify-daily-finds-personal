@@ -981,66 +981,14 @@
   "spotify:track:4o435Y4WPf0Nk6ZMJfRaMo": "2026-12-05",
   "spotify:track:6F2KuCcl7xyDPhkxVqCrhC": "2026-12-05",
   "spotify:track:1ncrQ2NgtHZGJOZQn8Pn5Q": "2026-12-05",
-  "spotify:track:1ylayol0d2m0UWdZXb2u6d": "2026-12-05"
+  "spotify:track:1ylayol0d2m0UWdZXb2u6d": "2026-12-05",
+  "spotify:track:4jXyHhgkbGtlfQv7T9vJ16": "2026-12-06",
+  "spotify:track:1YVgyt4EgGvnuMBh1XAcKm": "2026-12-06",
+  "spotify:track:4FFIW5UZQoGXk2TUxnMJkC": "2026-12-06",
+  "spotify:track:621F6qRj0F8HQqxiIqli5J": "2026-12-06",
+  "spotify:track:2PSuQFWIPhUGkOHtjkLQKn": "2026-12-06"
  },
  "runs": [
-  {
-   "date": "2026-11-06",
-   "picks": {
-    "spotify:track:79X1QmTTthlfJmuszo5Blz": "Tanay Patre",
-    "spotify:track:0FOhQ2Lv8Ks7h0aQx0ngpr": "Ajey Kr",
-    "spotify:track:3ivszVRWijUelsudtq4a01": "AtharvaMusic",
-    "spotify:track:6XmZaZiWmDUEXnmhT9SA5h": "Khwaab",
-    "spotify:track:1YV8Y1VtwO9aZn8mAcMJ5F": "KhoslaRaghu",
-    "spotify:track:4LC8SC3Cl7NZgn5PwpK8LP": "KhoslaRaghu",
-    "spotify:track:0nlOXoe0HwQeuEL06tEopo": "Zohaan",
-    "spotify:track:6H2sYpUgmd7Gf58phGYfeX": "Bharat Chauhan",
-    "spotify:track:5hmdS30jII2MRa5Zwz8QMR": "Deepak Rathore",
-    "spotify:track:0ohMHpcILg4L9Af3jYskMs": "ATRIP",
-    "spotify:track:7cbC665oJcBtBK01zo7BV0": "ATRIP",
-    "spotify:track:760n01fPMR7sqrn3msFBcT": "Donn Bhat",
-    "spotify:track:6n7mAUbMp5HxZJ7c5jyvGL": "Donn Bhat",
-    "spotify:track:2nowgCLPE57xNFEG7820Go": "Oisin Mod",
-    "spotify:track:1NNeTgXD1VaOyGfh9WDIr1": "When Chai Met Toast",
-    "spotify:track:21GnahdCIuTImpiiEG6V96": "When Chai Met Toast",
-    "spotify:track:71rHH3QeNAq0AfH98aj7SS": "Joy Anonymous",
-    "spotify:track:6LaPQWySsvuXfpFb2vt1CN": "Joy Anonymous",
-    "spotify:track:5Kuh6MUrEQBvMStRIx9sIZ": "harmeeet",
-    "spotify:track:0j6q0csSGMTlh9MXtnjkMc": "Tyla Yaweh",
-    "spotify:track:5AJknvfVOfhjJhTbpSuvrL": "Tyla Yaweh",
-    "spotify:track:1TWxiU8jL0blI5oxWfMgBq": "Sour Worm",
-    "spotify:track:7u0fz3V6cYeYTX91DMmIvQ": "it's murph",
-    "spotify:track:0FBdJP7yzvq88bG1keGgt4": "it's murph",
-    "spotify:track:3o9eTbeS8UB8fbHpc1gx7X": "Darzi",
-    "spotify:track:1wAfrQx3io0UXXRKJp1gYZ": "Darzi",
-    "spotify:track:3urPTioo6okpzmUviW3muu": "Arijit Singh",
-    "spotify:track:6zc1g4ahfrmuY7dHbmshH5": "Arijit Singh",
-    "spotify:track:4v8oG0C2jKZr6zuGKv953b": "Pritam",
-    "spotify:track:1Zkmk5bt3ZDPXZRTkXau8D": "The Neighbourhood",
-    "spotify:track:2SPm51DYFRNiwoMft2qDZ1": "Sachin-Jigar",
-    "spotify:track:20Af8uVq7590WffZqcVaia": "Arijit Anand",
-    "spotify:track:3afNMElBBtkRPyR79DMyMJ": "Curtain Blue",
-    "spotify:track:73kf0HcC9p7zUQgePkUmgV": "Curtain Blue",
-    "spotify:track:0NmHDJAweoszFHCCylOBea": "Tanay Patre",
-    "spotify:track:0IUeRID8XNK5eq5cb4mi45": "Rishabh Vyas",
-    "spotify:track:7KBnTNajjMjekdqKBUMsX2": "Rishabh Vyas",
-    "spotify:track:6Z9ykvyE2UP0vPtCfS8T9I": "Akash Kaushal",
-    "spotify:track:2F7Lm9XPwmt0KMrTAmjjfw": "Akash Kaushal",
-    "spotify:track:3f0NatCZ3vVFHEBAO7tntr": "Ajey Kr",
-    "spotify:track:7CLYyEz0QhDevkWyJ33MhW": "AtharvaMusic",
-    "spotify:track:368fBmUeaCGhVyyODvhfKL": "Abeer Chopra",
-    "spotify:track:5ObHoYQ32HHBs17Wi0OHk2": "Ishpreet Singh",
-    "spotify:track:2S3erlZaNr7EGakVORv619": "Ishpreet Singh",
-    "spotify:track:0P4AQdNDgEdi7J8mpgY8Jx": "Zariya",
-    "spotify:track:0bAJ4rb31jsO5jpXPgpNTv": "Zariya",
-    "spotify:track:067DbzLwQzTCkhz7Aw4GN8": "Khwaab",
-    "spotify:track:1NJphTVqJl1BTfQmpnjfzF": "Vilen",
-    "spotify:track:6smPjrA4Hf7J3kFe9afb1E": "Anurag Vashisht",
-    "spotify:track:5LRnKVQjcqslU5QV3RB7TG": "Anurag Vashisht"
-   },
-   "feedback_done": true,
-   "kept": 1
-  },
   {
    "date": "2026-11-07",
    "picks": {
@@ -2171,6 +2119,18 @@
     "spotify:track:6F2KuCcl7xyDPhkxVqCrhC": "Rajvir Jawanda",
     "spotify:track:1ncrQ2NgtHZGJOZQn8Pn5Q": "Lost Stories",
     "spotify:track:1ylayol0d2m0UWdZXb2u6d": "Declan McKenna"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-06",
+   "picks": {
+    "spotify:track:4jXyHhgkbGtlfQv7T9vJ16": "Pritam",
+    "spotify:track:1YVgyt4EgGvnuMBh1XAcKm": "Kulwinder Billa",
+    "spotify:track:4FFIW5UZQoGXk2TUxnMJkC": "DJ Sanj",
+    "spotify:track:621F6qRj0F8HQqxiIqli5J": "DJ Sanj",
+    "spotify:track:2PSuQFWIPhUGkOHtjkLQKn": "Amit Trivedi"
    }
   }
  ],

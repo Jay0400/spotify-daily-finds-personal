@@ -1,0 +1,110 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:4jXyHhgkbGtlfQv7T9vJ16",
+   "name": "First Class (Kalank)",
+   "artists": [
+    "Pritam",
+    "Arijit Singh",
+    "Neeti Mohan"
+   ],
+   "release_date": "2026-12-05",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:1YVgyt4EgGvnuMBh1XAcKm",
+   "name": "Pressed",
+   "artists": [
+    "Kulwinder Billa",
+    "Shah Rehan",
+    "Boby Alam"
+   ],
+   "release_date": "2026-11-26",
+   "kind": "fresh",
+   "source": "new release; same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6967334510947786,
+   "listeners": 7752,
+   "tags": [
+    "Indian",
+    "Bhangra",
+    "Punjabi",
+    "bollywood",
+    "bpllywood"
+   ],
+   "reason": "fresh; new release; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:4FFIW5UZQoGXk2TUxnMJkC",
+   "name": "Reshmi Raat",
+   "artists": [
+    "DJ Sanj"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release; same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6634529501136924,
+   "listeners": 14970,
+   "tags": [
+    "Indian",
+    "Bhangra",
+    "electronic",
+    "dance",
+    "world"
+   ],
+   "reason": "fresh; new release; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:621F6qRj0F8HQqxiIqli5J",
+   "name": "Chann Kithe Raat Guzaar Aaya",
+   "artists": [
+    "DJ Sanj"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release; same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6634529501136924,
+   "listeners": 14970,
+   "tags": [
+    "Indian",
+    "Bhangra",
+    "electronic",
+    "dance",
+    "world"
+   ],
+   "reason": "fresh; new release; same scene as Sarmad Qadeer"
+  },
+  {
+   "uri": "spotify:track:2PSuQFWIPhUGkOHtjkLQKn",
+   "name": "Ud-daa Punjab",
+   "artists": [
+    "Amit Trivedi",
+    "Vishal Dadlani"
+   ],
+   "release_date": "2026-12-05",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": 144909,
+   "tags": [
+    "All",
+    "bollywood",
+    "Hindi",
+    "Soundtrack",
+    "Indian"
+   ],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 6
+}
