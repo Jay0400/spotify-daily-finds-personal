@@ -1,0 +1,27 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:0fRpDPDn8U1CfYkurRMi4u",
+   "name": "Lai Chall Naal",
+   "artists": [
+    "DJ Sanj"
+   ],
+   "release_date": "2026-11-20",
+   "kind": "fresh",
+   "source": "new release; same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6634529501136924,
+   "listeners": 14970,
+   "tags": [
+    "Indian",
+    "Bhangra",
+    "electronic",
+    "dance",
+    "world"
+   ],
+   "reason": "fresh; new release; same scene as Sarmad Qadeer"
+  }
+ ],
+ "candidates": 1
+}

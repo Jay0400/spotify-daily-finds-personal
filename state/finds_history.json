@@ -986,66 +986,10 @@
   "spotify:track:1YVgyt4EgGvnuMBh1XAcKm": "2026-12-06",
   "spotify:track:4FFIW5UZQoGXk2TUxnMJkC": "2026-12-06",
   "spotify:track:621F6qRj0F8HQqxiIqli5J": "2026-12-06",
-  "spotify:track:2PSuQFWIPhUGkOHtjkLQKn": "2026-12-06"
+  "spotify:track:2PSuQFWIPhUGkOHtjkLQKn": "2026-12-06",
+  "spotify:track:0fRpDPDn8U1CfYkurRMi4u": "2026-12-07"
  },
  "runs": [
-  {
-   "date": "2026-11-07",
-   "picks": {
-    "spotify:track:1bcfGgCTDiIH2RYB2wL622": "Seedhe Maut",
-    "spotify:track:5ZI7w74O2IvPrfiQKyVMrN": "Abhijeet Srivastava",
-    "spotify:track:77OoUrVDWveVgWNEqXS72C": "Aditya Rikhari",
-    "spotify:track:2g20aO38HBLIpg6NbCrjE3": "Sachin-Jigar",
-    "spotify:track:78T9zF3UVlN8t8FAcGvbIL": "Arijit Singh",
-    "spotify:track:1rL4P9Rv4HyO9mLCWbAfHZ": "Samad - Bharath",
-    "spotify:track:790djaPwpd5ovk4SG3JNwo": "Samad - Bharath",
-    "spotify:track:5iwjgcMnLYJktYFQAwkKJC": "AtharvaMusic",
-    "spotify:track:3IxTnL73ezGgtFL71WX3vD": "Purusharth Jain",
-    "spotify:track:5jDrPjeehn1duItAVaKd1u": "Purusharth Jain",
-    "spotify:track:1v6g0O3B9MmLPW8jNKPSQg": "Divyam Sodhi",
-    "spotify:track:3Uwok7aLLQyXhfqNlekSim": "Divyam Sodhi",
-    "spotify:track:1E55UjXyalOxRWRlYzTHCi": "JESSE",
-    "spotify:track:3PtfrwCH2xd8qfILj3D8gM": "JESSE",
-    "spotify:track:3esJir7gENGYRq4TP9z4ZO": "Troy Javelona",
-    "spotify:track:6EK3aQONb1VBRaVCoxwuKo": "Troy Javelona",
-    "spotify:track:47rCs1JJXC6AG20WKbyOUR": "Not For Radio",
-    "spotify:track:17AnW24hC6ZU6P8VQwElH9": "Not For Radio",
-    "spotify:track:7o2YhfaZZE3eEV7GV5kFpc": "Dhanji",
-    "spotify:track:5ReoNXyq1ebjsIpCiWTIz0": "Dhanji",
-    "spotify:track:1x2AdMCvugMQyHUIo5Rs2o": "Ikka",
-    "spotify:track:0Wt2nTFdp8maSu2cNRMxDx": "Ikka",
-    "spotify:track:3ujJHi1euHO2BM0cr2cJVm": "aridni orca",
-    "spotify:track:6SKpMfjxBND3yw3qO7lNLV": "Trash Man",
-    "spotify:track:0VKPCcFFVx4SAoHlTcq7Cf": "Spitty",
-    "spotify:track:2lizYHXwmQW4ynzblW4Qd7": "6ixbuzz",
-    "spotify:track:7yvcjL6LsOSCLK3q9Ir5t9": "Jade Street",
-    "spotify:track:7pyE5JgP8HfaqmeIpYLlzx": "Dawuna",
-    "spotify:track:1xCYzKj5GyVOvCM5wBXSS0": "Visages",
-    "spotify:track:2GnqjS5d3TPMfZzZyHYjyN": "Sainte Vie",
-    "spotify:track:6rNkIySdVgNXb5TwkMjoC6": "The Toxhards",
-    "spotify:track:3T0rRrdQxeJD40Dmoj72hb": "Arijit Singh",
-    "spotify:track:2iVj11OdEBNIGUv9f7jGPK": "Farak",
-    "spotify:track:1zzSKPqScY8UUlrlHXo9rr": "Farak",
-    "spotify:track:67fXxubbZUO2hSoHb7JqEC": "Stray",
-    "spotify:track:1W3ccAbkj7tyiOm7v2wO0z": "Shades",
-    "spotify:track:5VDOsMol8dt2XS4b51ZmJz": "MC SQUARE",
-    "spotify:track:2zVsKRGQOvvtq0Iv8vLxog": "DJ Sabrina The Teenage DJ",
-    "spotify:track:0LX0grMDio3QRnEu57ev7J": "Pixel Grip",
-    "spotify:track:6hPKUQEkGCm4Wr09rFC6VK": "G Jones",
-    "spotify:track:5sdMjA4FRRt0GOJJdhIDxj": "Andy Stott",
-    "spotify:track:39d5TnQ4x9PbB85ogX5TRw": "Punch Brothers",
-    "spotify:track:1kbWPXpeiWNrpTvoHzZrn3": "Savneet Singh",
-    "spotify:track:01BPBihZYsD4RBAQhKTqIY": "Savneet Singh",
-    "spotify:track:2e8AjblbDpgW9FhrGI3k9v": "Khwaab",
-    "spotify:track:3loLNJnzlEW47eQdaAANfs": "Anand Bhaskar Collective",
-    "spotify:track:6k2TVibnZaORINU61wKCtQ": "Anand Bhaskar Collective",
-    "spotify:track:33N8uKOBrLUHdLZhZUwIjY": "Ramil Ganjoo",
-    "spotify:track:5Qerb5XM4G7OQj8P5j5aeO": "Ramil Ganjoo",
-    "spotify:track:5YXEVfrMM9rZLhnsX3d1Aq": "Vasu Raina"
-   },
-   "feedback_done": true,
-   "kept": 0
-  },
   {
    "date": "2026-11-08",
    "picks": {
@@ -2131,6 +2075,14 @@
     "spotify:track:4FFIW5UZQoGXk2TUxnMJkC": "DJ Sanj",
     "spotify:track:621F6qRj0F8HQqxiIqli5J": "DJ Sanj",
     "spotify:track:2PSuQFWIPhUGkOHtjkLQKn": "Amit Trivedi"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-07",
+   "picks": {
+    "spotify:track:0fRpDPDn8U1CfYkurRMi4u": "DJ Sanj"
    }
   }
  ],
