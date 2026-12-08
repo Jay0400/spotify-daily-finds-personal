@@ -1,0 +1,28 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:0u1XFAyIY1WusDYehGZfJX",
+   "name": "Dil Ka Kya Karen - Remix",
+   "artists": [
+    "Naseebo Lal",
+    "Sachin Gupta"
+   ],
+   "release_date": "2026-12-07",
+   "kind": "fresh",
+   "source": "new release; same scene as Sarmad Qadeer",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.2210063166720824,
+   "listeners": 16373,
+   "tags": [
+    "Punjabi",
+    "folk",
+    "Indian",
+    "pakistan",
+    "india"
+   ],
+   "reason": "fresh; new release; same scene as Sarmad Qadeer"
+  }
+ ],
+ "candidates": 1
+}
