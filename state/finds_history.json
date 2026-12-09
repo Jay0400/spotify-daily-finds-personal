@@ -988,23 +988,15 @@
   "spotify:track:621F6qRj0F8HQqxiIqli5J": "2026-12-06",
   "spotify:track:2PSuQFWIPhUGkOHtjkLQKn": "2026-12-06",
   "spotify:track:0fRpDPDn8U1CfYkurRMi4u": "2026-12-07",
-  "spotify:track:0u1XFAyIY1WusDYehGZfJX": "2026-12-08"
+  "spotify:track:0u1XFAyIY1WusDYehGZfJX": "2026-12-08",
+  "spotify:track:5V7K6wh35elWSKEga2p4CE": "2026-12-09",
+  "spotify:track:3lZ4rAKEIO8EymmyXgdyb9": "2026-12-09",
+  "spotify:track:0rPiZptU0ySm0b0LdrvLyJ": "2026-12-09",
+  "spotify:track:2p9WvIfgYUVgLr3TS2YMeH": "2026-12-09",
+  "spotify:track:3JmoK5m8HzgX896Q8rZ9KP": "2026-12-09",
+  "spotify:track:2U1lY3cwM2GrnmlBJsRA0G": "2026-12-09"
  },
  "runs": [
-  {
-   "date": "2026-11-09",
-   "picks": {
-    "spotify:track:7GXYtrkG2ut4VkWWoXjJ7p": "PAR.SEK",
-    "spotify:track:4c8XvOCEfmjUXPrVcNvWHP": "Black Belt Eagle Scout",
-    "spotify:track:7DVgAClud6TSY6Yl2bZSjY": "Knifeplay",
-    "spotify:track:7gl1TEeJaXnR9MWNRTvAgm": "Moss",
-    "spotify:track:0nn9prhzNlPiVbTFVb74Qs": "Amtrac",
-    "spotify:track:3TCnvIZa91A0btdK83bZoq": "The Bamboos",
-    "spotify:track:2XyCErsPyf8qGFjG7I6kFz": "Scott Reef"
-   },
-   "feedback_done": true,
-   "kept": 0
-  },
   {
    "date": "2026-11-10",
    "picks": {
@@ -2066,6 +2058,19 @@
    "date": "2026-12-08",
    "picks": {
     "spotify:track:0u1XFAyIY1WusDYehGZfJX": "Naseebo Lal"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-09",
+   "picks": {
+    "spotify:track:5V7K6wh35elWSKEga2p4CE": "Drake",
+    "spotify:track:3lZ4rAKEIO8EymmyXgdyb9": "Drake",
+    "spotify:track:0rPiZptU0ySm0b0LdrvLyJ": "Ajay-Atul",
+    "spotify:track:2p9WvIfgYUVgLr3TS2YMeH": "Pritam",
+    "spotify:track:3JmoK5m8HzgX896Q8rZ9KP": "Pritam",
+    "spotify:track:2U1lY3cwM2GrnmlBJsRA0G": "Abhijay Sharma"
    }
   }
  ],

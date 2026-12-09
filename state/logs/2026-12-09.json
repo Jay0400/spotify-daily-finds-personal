@@ -1,0 +1,107 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:5V7K6wh35elWSKEga2p4CE",
+   "name": "Welcome to the Party",
+   "artists": [
+    "Drake",
+    "Zarek",
+    "Vennox"
+   ],
+   "release_date": "2026-12-07",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:3lZ4rAKEIO8EymmyXgdyb9",
+   "name": "Ballin",
+   "artists": [
+    "Drake",
+    "Zarek",
+    "Vennox"
+   ],
+   "release_date": "2026-12-07",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:0rPiZptU0ySm0b0LdrvLyJ",
+   "name": "Zingaat",
+   "artists": [
+    "Ajay-Atul"
+   ],
+   "release_date": "2026-12-05",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:2p9WvIfgYUVgLr3TS2YMeH",
+   "name": "Heart Throb Eclipsa Audio",
+   "artists": [
+    "Pritam",
+    "Dev Negi",
+    "Amitabh Bhattacharya"
+   ],
+   "release_date": "2026-12-08",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:3JmoK5m8HzgX896Q8rZ9KP",
+   "name": "Tum Kya Mile Eclipsa Audio",
+   "artists": [
+    "Pritam",
+    "Arijit Singh",
+    "Shreya Ghoshal",
+    "Amitabh Bhattacharya"
+   ],
+   "release_date": "2026-12-08",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:2U1lY3cwM2GrnmlBJsRA0G",
+   "name": "Mileya (From \"Call Me Bae - Season 2\")",
+   "artists": [
+    "Abhijay Sharma",
+    "AKASA",
+    "Gurpreet Saini"
+   ],
+   "release_date": "2026-12-08",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 11
+}
