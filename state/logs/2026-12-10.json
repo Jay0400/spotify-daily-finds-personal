@@ -1,0 +1,58 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:62PnRMvyNfOSX6eoow7VBh",
+   "name": "Khayalon mein tum",
+   "artists": [
+    "Hamza Malik"
+   ],
+   "release_date": "2026-12-04",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:1L5fPMbqI88t9U2X7GrIAy",
+   "name": "Ve Kamleya Eclipsa Audio",
+   "artists": [
+    "Pritam",
+    "Arijit Singh",
+    "Shreya Ghoshal",
+    "Shadab Faridi",
+    "Altamash Faridi",
+    "Amitabh Bhattacharya"
+   ],
+   "release_date": "2026-12-08",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:0Wvo2FIXsK518OXr6YDQkd",
+   "name": "Kudmayi (Film Version) Eclipsa Audio",
+   "artists": [
+    "Pritam",
+    "Sachet Tandon",
+    "Amitabh Bhattacharya"
+   ],
+   "release_date": "2026-12-08",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 5
+}
