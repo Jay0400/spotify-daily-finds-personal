@@ -1,0 +1,118 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:2nRr84tbRCJuEIVgG0EHvx",
+   "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+   "artists": [
+    "The Kid LAROI"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "✧˖° new pop",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4cNSZtlhwssipLZeYRIaUP",
+   "name": "O'Meri Laila - Radio Version",
+   "artists": [
+    "Joi Barua"
+   ],
+   "release_date": "2026-12-10",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:1nYsNBQeFNAAy7wrct56dO",
+   "name": "Dil Na Jaaneya - Unplugged",
+   "artists": [
+    "Arijit Singh",
+    "Rochak Kohli"
+   ],
+   "release_date": "2026-12-10",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:3wSVMKx0RawFiFt02kUkEY",
+   "name": "Ro Lain De Eclipsa Audio",
+   "artists": [
+    "Pritam",
+    "Sonu Nigam",
+    "Shilpa Rao",
+    "Amitabh Bhattacharya"
+   ],
+   "release_date": "2026-12-08",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:58T6bdfjU3Nj8YDZ5Fk5Fc",
+   "name": "Broken Whiskey Glass",
+   "artists": [
+    "Post Malone"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "✦ hip hop",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:0lKv588XYtYBOUrBtuNUfV",
+   "name": "Big Lie",
+   "artists": [
+    "Post Malone"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "✦ hip hop",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4DPPekKrphKxBhqIZsZb1J",
+   "name": "Dil Hi Toh Hai - From \"The Sky Is Pink\"",
+   "artists": [
+    "Pritam",
+    "Arijit Singh",
+    "Antara Mitra",
+    "Nikhil D'Souza"
+   ],
+   "release_date": "2026-12-10",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 8
+}
