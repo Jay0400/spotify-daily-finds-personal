@@ -1004,66 +1004,14 @@
   "spotify:track:3wSVMKx0RawFiFt02kUkEY": "2026-12-11",
   "spotify:track:58T6bdfjU3Nj8YDZ5Fk5Fc": "2026-12-11",
   "spotify:track:0lKv588XYtYBOUrBtuNUfV": "2026-12-11",
-  "spotify:track:4DPPekKrphKxBhqIZsZb1J": "2026-12-11"
+  "spotify:track:4DPPekKrphKxBhqIZsZb1J": "2026-12-11",
+  "spotify:track:7avl2wt9fjCxgm9JlDnmfY": "2026-12-12",
+  "spotify:track:4clVA6SaDPJv4OXXUZSHGP": "2026-12-12",
+  "spotify:track:3wAzDU8sodf2a2aOGwPLEc": "2026-12-12",
+  "spotify:track:27K3RQfydGmoM4EVIDob5e": "2026-12-12",
+  "spotify:track:7qbepE5YVX5oUTlWloMwwB": "2026-12-12"
  },
  "runs": [
-  {
-   "date": "2026-11-12",
-   "picks": {
-    "spotify:track:7BqXXWvBBfQHuWah8wwY73": "Anjana",
-    "spotify:track:1jyMEVPKbk4m9JVILgCFZz": "Akull",
-    "spotify:track:2aW2POD3c0e4kjI2t8Kt1a": "Anand Raj Anand",
-    "spotify:track:2rpTgVM2HEvjBZx5sgNDTc": "Anand Raj Anand",
-    "spotify:track:1mBn67LVdwiuBDBAfAuJ9d": "Agnee",
-    "spotify:track:7riDPPn8QAtgk2pMfY58Cn": "Shivam-Anuj",
-    "spotify:track:2rGZSISyI3vW1hXBJNCCrK": "Shivam-Anuj",
-    "spotify:track:01JcMZVoGUIWpCacWTiJzb": "maahi",
-    "spotify:track:7pnMiXbLmHR23DlXmC9o1L": "Joy Anonymous",
-    "spotify:track:0RmhXzlu2OUQcjXeLI86Sk": "Angrybaby",
-    "spotify:track:6Z3cE0ZK0tmj7131PFIOeZ": "KETTAMA",
-    "spotify:track:5fEg39wxUxNG9Ig5cFpWlc": "KETTAMA",
-    "spotify:track:2kqKsdnfgTraa9v4adnadN": "Angrybaby",
-    "spotify:track:6s0XiiD5NE5MetCoOVY0yM": "KH",
-    "spotify:track:0y6CoVW1ZSBqRmPbyfhFQs": "KH",
-    "spotify:track:0UOSRkaaoRFgKJCvi0QQan": "MC STAN",
-    "spotify:track:3k9PtGmPNnQtt32TKWm6f3": "MC STAN",
-    "spotify:track:4nKc9yiwXWlEByq1oMfHU6": "Dino James",
-    "spotify:track:39m83gjG1lNr7Un0dJndFw": "Dino James",
-    "spotify:track:5Lv5L45PQmp5CTjs5PlQ6e": "EI8HT",
-    "spotify:track:4XAwQIjD9acsw9VWPcd7dt": "Amit Kumar",
-    "spotify:track:6ulrkngFSiLWaq3QKDKkWC": "Amit Kumar",
-    "spotify:track:20dLgt3WQuNIVvHvUmnar8": "Govind Vasantha",
-    "spotify:track:4bO0v3NUpBj2Qqy0wUjdZ6": "Neha Kakkar",
-    "spotify:track:0W5WhPWFpDWo90cP8PlXgy": "A.R. Rahman",
-    "spotify:track:620X69RT0OGkxl90e6OSI0": "A.R. Rahman",
-    "spotify:track:62qBRh2Ua8nT63tCdFxUFv": "Jeanne River",
-    "spotify:track:6JJCf4oOhzuaZ8MPe5nsgT": "Pegg",
-    "spotify:track:4vYGvc05fwmHFM9OrQC99w": "Charlie Osborne",
-    "spotify:track:7pzhojXeLNfLAEHhDs50iX": "Discus",
-    "spotify:track:2slVIry8nEjYtzGretJwrG": "dudeontheguitar",
-    "spotify:track:1W2U8xQUlHmQlzG3GvcPdP": "ladylike",
-    "spotify:track:4enhiMk65c2Ea7GFUSCvwv": "The Sophs",
-    "spotify:track:64XKAom5VQJXiFyab14Htw": "Emma Ogier",
-    "spotify:track:3dVJzKritJbZArbz4uOLEa": "Dean Johnson",
-    "spotify:track:6DU4Q04DOUkX5vd2ybFALy": "Pritam",
-    "spotify:track:6EcAtbP1KA8HYlg0wK1dNy": "Reble",
-    "spotify:track:5ik5k2MhmocJZef5oXpKO1": "Naima Bock",
-    "spotify:track:2K5smrOxO4WyZI1c8t5Edp": "JFDR",
-    "spotify:track:1mwvLCZWhXfpgmBDuKJ2CQ": "Bernard Butler",
-    "spotify:track:3Gc9pv0qFEZ7HSFPzfsxJe": "Junior Mesa",
-    "spotify:track:37GUzBOW6gbF68KIAFnjh6": "Quiet Light",
-    "spotify:track:37VSm7OkJYKnGszEqUQm6d": "Racing Mount Pleasant",
-    "spotify:track:0bSFRKbr6mzWv35E6SXZMy": "Middle Kids",
-    "spotify:track:7lCfGRfWs41QrLpEBDimCc": "Runnner",
-    "spotify:track:75OSVIdR2KPpEmViMt8MX2": "Afusic",
-    "spotify:track:3gOlVEwSmsrqKt590wbWt3": "Akull",
-    "spotify:track:3vLFA2nTU6usnRbYrmVo6f": "Talat Mahmood",
-    "spotify:track:4iq4GlEBuV2dQ6gh5tKUg4": "Talat Mahmood",
-    "spotify:track:0h0gWburhWxIhV9h7kyX3l": "Swastik The Band"
-   },
-   "feedback_done": true,
-   "kept": 0
-  },
   {
    "date": "2026-11-13",
    "picks": {
@@ -1991,6 +1939,18 @@
     "spotify:track:58T6bdfjU3Nj8YDZ5Fk5Fc": "Post Malone",
     "spotify:track:0lKv588XYtYBOUrBtuNUfV": "Post Malone",
     "spotify:track:4DPPekKrphKxBhqIZsZb1J": "Pritam"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-12",
+   "picks": {
+    "spotify:track:7avl2wt9fjCxgm9JlDnmfY": "Benny Dayal",
+    "spotify:track:4clVA6SaDPJv4OXXUZSHGP": "Anu Malik",
+    "spotify:track:3wAzDU8sodf2a2aOGwPLEc": "Pritam",
+    "spotify:track:27K3RQfydGmoM4EVIDob5e": "Post Malone",
+    "spotify:track:7qbepE5YVX5oUTlWloMwwB": "Post Malone"
    }
   }
  ],

@@ -1,0 +1,91 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:7avl2wt9fjCxgm9JlDnmfY",
+   "name": "Lat Lag Gayee",
+   "artists": [
+    "Benny Dayal",
+    "Shalmali Kholgade",
+    "Pritam Chakraborty"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4clVA6SaDPJv4OXXUZSHGP",
+   "name": "Chunnari Chunnari",
+   "artists": [
+    "Anu Malik",
+    "Anuradha Sriram",
+    "Abhijeet",
+    "Sameer Anjaan"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:3wAzDU8sodf2a2aOGwPLEc",
+   "name": "Party On My Mind",
+   "artists": [
+    "Pritam",
+    "KK",
+    "Shefali Alvares",
+    "Yo Yo Honey Singh",
+    "Prashant Ingole"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:27K3RQfydGmoM4EVIDob5e",
+   "name": "Deja Vu",
+   "artists": [
+    "Post Malone",
+    "Justin Bieber"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "✦ hip hop",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:7qbepE5YVX5oUTlWloMwwB",
+   "name": "Broken Whiskey Glass",
+   "artists": [
+    "Post Malone"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "✦ hip hop",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 6
+}
