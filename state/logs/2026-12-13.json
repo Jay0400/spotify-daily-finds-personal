@@ -1,0 +1,53 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:4r6hkJzInCeoPuxPhAtV3b",
+   "name": "Big Lie",
+   "artists": [
+    "Post Malone"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "✦ hip hop",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4rLF9vKSqe6WglDA2hx8dG",
+   "name": "Deja Vu",
+   "artists": [
+    "Post Malone",
+    "Justin Bieber"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "✦ hip hop",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:1SM3lnjVVLm9CRR4TNe3os",
+   "name": "Tainu Khabar Nahi - From \"Munjya\"",
+   "artists": [
+    "Sachin-Jigar",
+    "Arijit Singh"
+   ],
+   "release_date": "2026-12-13",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 3
+}

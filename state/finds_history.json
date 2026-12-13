@@ -1009,66 +1009,12 @@
   "spotify:track:4clVA6SaDPJv4OXXUZSHGP": "2026-12-12",
   "spotify:track:3wAzDU8sodf2a2aOGwPLEc": "2026-12-12",
   "spotify:track:27K3RQfydGmoM4EVIDob5e": "2026-12-12",
-  "spotify:track:7qbepE5YVX5oUTlWloMwwB": "2026-12-12"
+  "spotify:track:7qbepE5YVX5oUTlWloMwwB": "2026-12-12",
+  "spotify:track:4r6hkJzInCeoPuxPhAtV3b": "2026-12-13",
+  "spotify:track:4rLF9vKSqe6WglDA2hx8dG": "2026-12-13",
+  "spotify:track:1SM3lnjVVLm9CRR4TNe3os": "2026-12-13"
  },
  "runs": [
-  {
-   "date": "2026-11-13",
-   "picks": {
-    "spotify:track:0ao1tCvAsTnqriqA2So9Xd": "Khwaab",
-    "spotify:track:3V1hMVmim0TgFJUwfuV44v": "ANJANA",
-    "spotify:track:7zhB8PQAoeB2uWI3F1QXF3": "JESSE",
-    "spotify:track:3XA92hysnrS6y2nPbcNq43": "JESSE",
-    "spotify:track:04sAXlM1Lxu1k6Yqr1hTHf": "Shikhar",
-    "spotify:track:3A8cLBzIsB5iIr8Byu5eqE": "Shikhar",
-    "spotify:track:16upbnIMF8DwInFbOTJlkd": "Upindapeel",
-    "spotify:track:0Wk9XK3vtqKHkyEKGwDTAV": "Zohaan",
-    "spotify:track:3ZwG7qFG4t6YPNB5Ct4rM2": "Zohaan",
-    "spotify:track:0xm1wgBPTMGXLUZklPLnXH": "nimino",
-    "spotify:track:07IeEDkNuuG2zuXh14Br8g": "nimino",
-    "spotify:track:1sB38JTg89Uwf1sWgjHTRH": "Fool Keal",
-    "spotify:track:63pWyP8pyJphmvnHOFEXYl": "SickLot",
-    "spotify:track:3YZcsVcQrOO2OhYYYwwXTd": "JoeJas",
-    "spotify:track:3cE0iE6S5oOxtaqmTO6tQe": "Dark Lo",
-    "spotify:track:5FTDjvIGEkugdKPrhGaHTu": "Talha Anjum",
-    "spotify:track:6tmh34Leirp1XwwxaMRGZY": "Python P",
-    "spotify:track:0aoN9BQostK81IFddJn8Ej": "Vilen",
-    "spotify:track:5trLYW0GIV2xESg4lbJrhY": "Vilen",
-    "spotify:track:1nlvNXb1PcbQzizD34cz1e": "OT The Real",
-    "spotify:track:3gm9psvcWJs3MHhzYqCKwH": "Jatra Collective",
-    "spotify:track:3Ja3X2RJotGI0RB3q35AZb": "Real Bad Man",
-    "spotify:track:3hx5rxhEbaSIoHY1erGnby": "ATRIP",
-    "spotify:track:23fZaeHn6gxiJGYY2nXOjn": "Naam Sujal",
-    "spotify:track:5bBdCTvhR3EBZJrs5AAPky": "Rocketship",
-    "spotify:track:5CaUUACiQFEf4zR5WoeIrp": "Sammy Virji",
-    "spotify:track:5pa2ZyJ3dIEmxRDW74msQi": "Sammy Virji",
-    "spotify:track:75rGONmoi48LLYBFaGiYsv": "Jayda G",
-    "spotify:track:1a6jJSAUgRwpUB7IrwxYOS": "The Longshot",
-    "spotify:track:1AjBrPjcQYvqjnFswwToga": "The Longshot",
-    "spotify:track:2wGRIasMJFkp2NLAISSZov": "High Beam",
-    "spotify:track:4i7dFjapZCTIwCC2ZqWZVv": "High Beam",
-    "spotify:track:0tJSbA5bySTVF1Efyp4JpR": "Ryan Leslie",
-    "spotify:track:5ulmd4AGorFsAjDMvn1Rxw": "Ryan Leslie",
-    "spotify:track:1OSzB7QkZHJZnmQnu61vE8": "Nsqk",
-    "spotify:track:0QYSECtjVCysOVy77g31eS": "Nsqk",
-    "spotify:track:4ttU890L3mVVLzM9u7gMvr": "Luke Chiang",
-    "spotify:track:2pnEhr6QsJ3gSvnql8sDtj": "Luke Chiang",
-    "spotify:track:0r1veUx7ezhSwTZESVYEIt": "Livin' Joy",
-    "spotify:track:4oqEdOFheFvWfqg4MTu9nM": "Jatra Collective",
-    "spotify:track:6aAErRI3dI6OXGb9RF2r2F": "Suresh Wadkar",
-    "spotify:track:0wj0UQuHJ8K3hxoTsAavnk": "maahi",
-    "spotify:track:0JIq88WXRDODWrBf3594Rj": "Priyank",
-    "spotify:track:0Pa0xSCRVO8ZIxs29XgBvv": "Arijit Anand",
-    "spotify:track:7fY8qVujvm5lZBrt5Y1sIJ": "Arijit Anand",
-    "spotify:track:4f2GYHSilWEaPkbLz1JrQH": "Rocketship",
-    "spotify:track:09v6LIcgaPm6GHWQS6KuWJ": "Babul Supriyo",
-    "spotify:track:5UivuAWteghGcxElCwX7Pk": "Babul Supriyo",
-    "spotify:track:5IIoQg5A7agXCksmdRLX7i": "Shalmali Kholgade",
-    "spotify:track:2BVBNGHaqPgMWH26BOgXvO": "Swastik The Band"
-   },
-   "feedback_done": true,
-   "kept": 0
-  },
   {
    "date": "2026-11-14",
    "picks": {
@@ -1951,6 +1897,16 @@
     "spotify:track:3wAzDU8sodf2a2aOGwPLEc": "Pritam",
     "spotify:track:27K3RQfydGmoM4EVIDob5e": "Post Malone",
     "spotify:track:7qbepE5YVX5oUTlWloMwwB": "Post Malone"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-13",
+   "picks": {
+    "spotify:track:4r6hkJzInCeoPuxPhAtV3b": "Post Malone",
+    "spotify:track:4rLF9vKSqe6WglDA2hx8dG": "Post Malone",
+    "spotify:track:1SM3lnjVVLm9CRR4TNe3os": "Sachin-Jigar"
    }
   }
  ],
