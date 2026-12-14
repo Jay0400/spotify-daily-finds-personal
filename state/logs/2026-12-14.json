@@ -1,0 +1,73 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:7huwPEdfwJOe9T3FSBXCia",
+   "name": "Tu Meri Hai",
+   "artists": [
+    "Abhijeet Srivastava",
+    "Abhay Jodhpurkar",
+    "Shayra Apoorva"
+   ],
+   "release_date": "2026-12-14",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4e9Gl1zYYmU3Z3le4lNMRM",
+   "name": "2 AM En Tu Chat",
+   "artists": [
+    "Drake",
+    "Trap Capoo",
+    "Vennox"
+   ],
+   "release_date": "2026-12-12",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:0CHxQCnrXUTWM7O67wxji8",
+   "name": "Antes Que Amanezca",
+   "artists": [
+    "Drake",
+    "Trap Capoo",
+    "Vennox"
+   ],
+   "release_date": "2026-12-12",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:7lBX2zisfPty5O9RHq8Q1T",
+   "name": "Tainu Khabar Nahi - From \"Munjya\"",
+   "artists": [
+    "Sachin-Jigar",
+    "Arijit Singh"
+   ],
+   "release_date": "2026-12-14",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 8
+}
