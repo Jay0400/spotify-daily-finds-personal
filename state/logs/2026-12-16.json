@@ -1,0 +1,21 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:3VedqN4bD6l0QdqSm2qYU0",
+   "name": "Human Tide",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release; same scene as ?",
+   "cluster": null,
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release; same scene as ?"
+  }
+ ],
+ "candidates": 1
+}
