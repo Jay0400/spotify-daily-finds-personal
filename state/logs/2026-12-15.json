@@ -1,0 +1,138 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:2wiqk6v8eR8P0bTNTprgvY",
+   "name": "Where There's A Will",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release; same scene as ?",
+   "cluster": null,
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release; same scene as ?"
+  },
+  {
+   "uri": "spotify:track:6RoAAej2b94deRZ23FehHW",
+   "name": "Who You Callin' Crazy",
+   "artists": [
+    "The Rolling Stones"
+   ],
+   "release_date": "2026-11-27",
+   "kind": "fresh",
+   "source": "new release; same scene as ?",
+   "cluster": null,
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release; same scene as ?"
+  },
+  {
+   "uri": "spotify:track:2B3ZZKXIt1sr1JG35HOyGz",
+   "name": "Tu Mil Jaaye",
+   "artists": [
+    "Sachin-Jigar",
+    "Ed Sheeran",
+    "Arijit Singh",
+    "Kumaar",
+    "Madhubanti Bagchi"
+   ],
+   "release_date": "2026-12-14",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:43kEJjAy0gCTeYCbGUk4oe",
+   "name": "Daddy Cool - KING Version",
+   "artists": [
+    "Sachin-Jigar",
+    "Boney M.",
+    "Arijit Singh",
+    "Shilpa Rao",
+    "Kumaar"
+   ],
+   "release_date": "2026-12-14",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:2ebjzWU1coBaPswe6SY1RT",
+   "name": "They Call Him KING - King Theme",
+   "artists": [
+    "Anirudh Ravichander",
+    "Heisenberg"
+   ],
+   "release_date": "2026-12-14",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4nvHL6eK1A58YqN2c7kCxz",
+   "name": "Tu Keh De Toh (From \"Call Me Bae - Season 2\")",
+   "artists": [
+    "Anuv Jain"
+   ],
+   "release_date": "2026-12-15",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4sjzQjYKkjymwtn9KXrL6p",
+   "name": "Aankhein (From \"Call Me Bae - Season 2\")",
+   "artists": [
+    "Vishal Mishra"
+   ],
+   "release_date": "2026-12-15",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:7mwADADP7DJV8TnZ4GHrFl",
+   "name": "Mashooka (From \"Call Me Bae - Season 2\")",
+   "artists": [
+    "Abhijeet Srivastava",
+    "Aditya Rikhari",
+    "Prakriti Kakar",
+    "Gurpreet Saini"
+   ],
+   "release_date": "2026-12-15",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 9
+}
