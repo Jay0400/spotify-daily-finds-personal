@@ -1,0 +1,26 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:0JddZ0nToSdpcGBQrzxFHm",
+   "name": "Tu Mil Jaaye (Arabic Version) (From \"KING\")",
+   "artists": [
+    "Sachin-Jigar",
+    "Abd El Fattah Grini",
+    "Jamila El Badaoui",
+    "Jalal Hamdaoui",
+    "Ed Sheeran",
+    "Kumaar"
+   ],
+   "release_date": "2026-12-16",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 1
+}

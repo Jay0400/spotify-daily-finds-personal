@@ -1025,66 +1025,10 @@
   "spotify:track:4nvHL6eK1A58YqN2c7kCxz": "2026-12-15",
   "spotify:track:4sjzQjYKkjymwtn9KXrL6p": "2026-12-15",
   "spotify:track:7mwADADP7DJV8TnZ4GHrFl": "2026-12-15",
-  "spotify:track:3VedqN4bD6l0QdqSm2qYU0": "2026-12-16"
+  "spotify:track:3VedqN4bD6l0QdqSm2qYU0": "2026-12-16",
+  "spotify:track:0JddZ0nToSdpcGBQrzxFHm": "2026-12-17"
  },
  "runs": [
-  {
-   "date": "2026-11-17",
-   "picks": {
-    "spotify:track:0uZxcBcrkBY5ESD2T9upKr": "Vishalrc",
-    "spotify:track:2TccyC4TiNmH8Q0rL8UHYG": "Muaz Sattar",
-    "spotify:track:4ojpoZ8zANNxgTCefbHhMz": "Muaz Sattar",
-    "spotify:track:1rDtJFzpEbp5NPvysQRoQH": "Rahul Ram",
-    "spotify:track:6Vo2ghd0ml2DXPOlJpfJ4X": "Sapna Awasthi",
-    "spotify:track:0ZTph7eTBhbAzYw8IIMBzx": "V Don",
-    "spotify:track:15vcBRyEkUZkH8xpGs35xe": "Alistair Alvin",
-    "spotify:track:6OpTqCaqlmQXhq2CA81YYG": "The Skinny guy",
-    "spotify:track:59UCZtizbjxYbDZwgYNh0l": "The Skinny guy",
-    "spotify:track:7IFCcd828FilJ1S7wY2dpX": "Samr8",
-    "spotify:track:38Zmt01MBLIBFyazLPTdSx": "Nazz",
-    "spotify:track:4wD4dVTWqlgnCnw0OpjsBZ": "GODHANDUSA",
-    "spotify:track:2x7DosbmnUWnYyeXlh73OP": "YFN Lucci",
-    "spotify:track:2suZbeOjoyIh2xf5ry1AmV": "Housecall",
-    "spotify:track:0gTEvnqaTPmrDvzbKZtQuw": "L.A. Guns",
-    "spotify:track:4AWJ4Zwe5kHiQfUtrnFsA6": "L.A. Guns",
-    "spotify:track:4oZnV1W54b1TIn96i0KIwV": "Duskus",
-    "spotify:track:2y8USOrYuvaz4BqN9guAt4": "Duskus",
-    "spotify:track:7q584VOAZLMPaIQ9pedKFl": "Jayda G",
-    "spotify:track:03vkICPhl5N7CFmasxCERG": "Airiel",
-    "spotify:track:28afz1iY04Elvc7YhHDYTt": "Airiel",
-    "spotify:track:1InISRMCybNYPyYDRDF5X3": "Javi Vera",
-    "spotify:track:3Mb4hGGHYwwi6whuyq87tc": "Javi Vera",
-    "spotify:track:1XrLgICxJEqkgDmiuANWC7": "phendste",
-    "spotify:track:13HOZMEkx4y23rnN7OgqyB": "phendste",
-    "spotify:track:4VGkU4t4sQEtuI1N3fyfYS": "Samr8",
-    "spotify:track:1te4HW2IoJbVIQFQYaPJjQ": "Dhruvan Moorthy",
-    "spotify:track:2Ap6imUd7E0IzwS8WQjDVB": "Dhruvan Moorthy",
-    "spotify:track:5C5YYszCNSqvMeXOEqonaC": "Hamsalekha",
-    "spotify:track:1wbUMMWBRQAxrSrFUhMnVR": "Anand-Milind",
-    "spotify:track:6wG9C6anlVmObXsjF74pk3": "Rajkumar",
-    "spotify:track:4RlzrSPoT64ZlezASTLMie": "Sudhir Phadke",
-    "spotify:track:4D6IM9HPYRnsohLFgWeD8w": "Sudhir Phadke",
-    "spotify:track:7FyFFwn1fGQ36cIgN5EAis": "raaj",
-    "spotify:track:2Hc1bqpMiQy16jbSzyflFd": "raaj",
-    "spotify:track:5rQLRMzIHjhjD0vtsEA5Ge": "Poornima",
-    "spotify:track:6cZ7j1QO57EqLPJbVKVXrm": "Sanam Puri",
-    "spotify:track:5xJD9iDQV4yDbagNGmJOKN": "Sapna Awasthi",
-    "spotify:track:4FqjLKPwOcp22gKB4Ux5UD": "Rishabh",
-    "spotify:track:2vP8Frr7MNTLYCK37cit1K": "Rishabh",
-    "spotify:track:07NlpHUFQN9W1ZFJ1ITawl": "Karthik Rao",
-    "spotify:track:3efEocziYjASsr8RojWERn": "Yashraj Mukhate",
-    "spotify:track:5JPWH4s8MuHymY00XBBVLH": "Yashraj Mukhate",
-    "spotify:track:7gAyu0od48mkaCw1laPKVC": "Vayu",
-    "spotify:track:0defKES0cQIsig27CpfPWx": "Vayu",
-    "spotify:track:0zlsXumKe7ymS1ANu5TDZP": "Shraddha Kapoor",
-    "spotify:track:5kTOAXrd7nPiNtbTeiCXXb": "Lakshmi Shankar",
-    "spotify:track:7uON2AkjAXld9bf7xYgBNc": "Lakshmi Shankar",
-    "spotify:track:1w6XiTEJCIILDTV2wyP6fT": "Suraj Jagan",
-    "spotify:track:2QDTZUphD5Gc3cuIpVFcDy": "Suraj Jagan"
-   },
-   "feedback_done": true,
-   "kept": 0
-  },
   {
    "date": "2026-11-18",
    "picks": {
@@ -1783,6 +1727,14 @@
    "date": "2026-12-16",
    "picks": {
     "spotify:track:3VedqN4bD6l0QdqSm2qYU0": "The Rolling Stones"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-17",
+   "picks": {
+    "spotify:track:0JddZ0nToSdpcGBQrzxFHm": "Sachin-Jigar"
    }
   }
  ],
