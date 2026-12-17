@@ -13,9 +13,10 @@
   "opeth": "⋆˚✧ rock & metal",
   "pierce the veil": "⋆˚✧ rock & metal",
   "slowdive": "˚ʚ bedroom pop ɞ˚",
-  "sarmad qadeer": "⋆｡˚ indie"
+  "sarmad qadeer": "⋆｡˚ indie",
+  "badal": "☾⋆ desi hip hop"
  },
- "last_liked_at": "2026-11-30T12:58:45Z",
+ "last_liked_at": "2026-12-17T05:18:26Z",
  "runs": [
   {
    "at": "2026-11-06T22:27:18+00:00",
@@ -277,6 +278,13 @@
   {
    "at": "2026-12-16T23:36:40+00:00",
    "sorted": {},
+   "unsure": []
+  },
+  {
+   "at": "2026-12-17T21:33:02+00:00",
+   "sorted": {
+    "Badal, Tech Panda, Kenzani - Sunflower": "☾⋆ desi hip hop"
+   },
    "unsure": []
   }
  ]
