@@ -1,0 +1,140 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:2C3HCPAXbuPo7j6c1GgKBu",
+   "name": "Lights Burn (Sidhu tour version)",
+   "artists": [
+    "Fred again..",
+    "Sidhu Moose Wala",
+    "Steel Banglez"
+   ],
+   "release_date": "2026-12-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "‧₊˚ electronic",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:5VCK64ULUktX0P4Jeq6Anl",
+   "name": "Sahiba Remix",
+   "artists": [
+    "Aditya Rikhari",
+    "nineveh."
+   ],
+   "release_date": "2026-12-17",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:2YgwqKKbuGd9NcQWFPF9Q6",
+   "name": "Lat Lag Gayee",
+   "artists": [
+    "Benny Dayal",
+    "Shalmali Kholgade",
+    "Pritam Chakraborty"
+   ],
+   "release_date": "2026-12-15",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:6NFS8bexmUqzb1BRUTVw6O",
+   "name": "Chunnari Chunnari",
+   "artists": [
+    "Anu Malik",
+    "Anuradha Sriram",
+    "Abhijeet",
+    "Sameer Anjaan"
+   ],
+   "release_date": "2026-12-15",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:20RFHPRF7oc1vVZ76YKggy",
+   "name": "Party On My Mind",
+   "artists": [
+    "Pritam",
+    "KK",
+    "Shefali Alvares",
+    "Yo Yo Honey Singh",
+    "Prashant Ingole"
+   ],
+   "release_date": "2026-12-15",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:7GDLAL1l2SUw1YUe0WAwVC",
+   "name": "Kho Gaye - Intro",
+   "artists": [
+    "Rumii",
+    "Ruhav"
+   ],
+   "release_date": "2026-12-10",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:3lo7t7Lsnv0KRyvXFnJCrc",
+   "name": "Saawariya",
+   "artists": [
+    "Rumii",
+    "Ruhav"
+   ],
+   "release_date": "2026-12-10",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:1KicccyW3OzsBu8vG9C3mN",
+   "name": "Mile Jo Sukoon - Raw",
+   "artists": [
+    "KhoslaRaghu"
+   ],
+   "release_date": "2026-12-17",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": null,
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 9
+}
