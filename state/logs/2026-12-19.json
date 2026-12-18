@@ -1,0 +1,121 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:68FYpJdc3wb3BYnMOA761y",
+   "name": "Mera Yaara",
+   "artists": [
+    "Garvit - Priyansh",
+    "Garvit Soni",
+    "Priyansh Srivastava",
+    "Aniket Shukla"
+   ],
+   "release_date": "2026-12-17",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:25WoQLWMOagciGzqBfysZq",
+   "name": "Tujhko Paane Ke Liye Unplugged",
+   "artists": [
+    "Abhijeet Srivastava",
+    "Shayra Apoorva"
+   ],
+   "release_date": "2026-12-19",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:50oZetg67CtdZSToTCD2kB",
+   "name": "Zariya",
+   "artists": [
+    "Rumii",
+    "Ruhav"
+   ],
+   "release_date": "2026-12-10",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:5CkOSKMfTZoMl9KhxyXnRN",
+   "name": "Bewajah",
+   "artists": [
+    "KhoslaRaghu"
+   ],
+   "release_date": "2026-12-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": null,
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:0D5TIwJjYm0wpucHlRWpfM",
+   "name": "Mile Jo Sukoon",
+   "artists": [
+    "KhoslaRaghu"
+   ],
+   "release_date": "2026-12-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": null,
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:08XzVZQQS4Hx6ktyQsR2do",
+   "name": "Jhoota Paani (From \"Between Distances\")",
+   "artists": [
+    "Aditya Rikhari",
+    "Shahid SaeB",
+    "SXR",
+    "Shikhar Saxena"
+   ],
+   "release_date": "2026-12-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:7gZFunTjsmVvZ3KVHJbzVO",
+   "name": "Saath Chale (From \"Between Distances\")",
+   "artists": [
+    "Aditya Rikhari",
+    "Bismil",
+    "Shikhar Saxena"
+   ],
+   "release_date": "2026-12-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 8
+}
