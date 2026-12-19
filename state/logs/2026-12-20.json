@@ -1,0 +1,39 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:2UszV0lf48Xf5MRM8Vhrc1",
+   "name": "Ishq Samajh Paaye",
+   "artists": [
+    "Aditya Rikhari",
+    "Shikhar Saxena"
+   ],
+   "release_date": "2026-12-19",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:3q7Grg7v8yUFM9Sv2JmDB8",
+   "name": "Jaan-E-Jaan",
+   "artists": [
+    "Aditya Rikhari",
+    "Farhan Khan",
+    "Ravator"
+   ],
+   "release_date": "2026-12-19",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 3
+}
