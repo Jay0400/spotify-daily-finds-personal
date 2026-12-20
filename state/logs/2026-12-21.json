@@ -1,0 +1,23 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:6oXUUmJgbPG8w2kMSvBWEi",
+   "name": "Nazr-E-Karam",
+   "artists": [
+    "Aditya Rikhari",
+    "Shreya Ghoshal",
+    "Ravator"
+   ],
+   "release_date": "2026-12-19",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "indie dudududududu",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 1
+}
