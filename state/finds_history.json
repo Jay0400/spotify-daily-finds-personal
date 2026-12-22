@@ -1044,47 +1044,11 @@
   "spotify:track:7gZFunTjsmVvZ3KVHJbzVO": "2026-12-19",
   "spotify:track:2UszV0lf48Xf5MRM8Vhrc1": "2026-12-20",
   "spotify:track:3q7Grg7v8yUFM9Sv2JmDB8": "2026-12-20",
-  "spotify:track:6oXUUmJgbPG8w2kMSvBWEi": "2026-12-21"
+  "spotify:track:6oXUUmJgbPG8w2kMSvBWEi": "2026-12-21",
+  "spotify:track:6XqysQMUkJTj5s6f9ilTwt": "2026-12-22",
+  "spotify:track:6uqa13m2nO24Y9IuDDR2Ii": "2026-12-22"
  },
  "runs": [
-  {
-   "date": "2026-11-22",
-   "picks": {
-    "spotify:track:07pmWp10yqaphv5YTm1dpN": "Samad - Bharath",
-    "spotify:track:21FgEU0cc5HEs2nEdyIpqH": "Babul Supriyo",
-    "spotify:track:5RjTtwR41QvKGrsjdzhvot": "Babul Supriyo",
-    "spotify:track:2Cv4dJS7llHmyahS0RivVj": "Prabhakar Raj",
-    "spotify:track:1j1ktTrkcHLVY7iTnYlZXH": "Prabhakar Raj",
-    "spotify:track:2gTF3yPxvDpW2EAYbOVeIt": "Joy Anonymous",
-    "spotify:track:54iObwQSnD55TMgmbIeMPp": "Parthiv Gohil",
-    "spotify:track:2XwxYnx9hyCVKjuFb4PO7X": "colle$ttye",
-    "spotify:track:68hWwtyJJYNB7XbFMuSPez": "colle$ttye",
-    "spotify:track:5ajye9OHRuibHsdaEzyRij": "jaiyash",
-    "spotify:track:3acsNhkPp9gHSsamIsw0xO": "iilliaa",
-    "spotify:track:5CFiKvfU476EZrcLMvixnU": "iilliaa",
-    "spotify:track:0SO0MHZO8FbjmcpL120TnI": "Rock City",
-    "spotify:track:7aov6aTaB1H33y2O8CKOR2": "Rock City",
-    "spotify:track:6kmXHLDDK7RQXTjHooTCzH": "Joyce Wrice",
-    "spotify:track:5Sf02v5Q9Z9Ewfxmn69JOt": "Joyce Wrice",
-    "spotify:track:366F63FabuH9DCDGxaMnAC": "jaiyash",
-    "spotify:track:2d3hA3u1tT60HrlICs3K0H": "Nitin Mukesh",
-    "spotify:track:7pWAX5kJBULFTDNiH8oB42": "AMAN",
-    "spotify:track:2XR2zint0bHYy6lzF524Xa": "AMAN",
-    "spotify:track:6IQgfOa99V132k3A6tuSpo": "Raman Mahadevan",
-    "spotify:track:5UHvVfewZKxwoB6gdhSFtr": "Swanand Kirkire",
-    "spotify:track:4sZDyON3hp3bB9Y8uayqvT": "Swanand Kirkire",
-    "spotify:track:5J5Oam2frcy5zQnOCb3Cdr": "Bhoomi Trivedi",
-    "spotify:track:3G8o2zm7LaF6eeVuvLlrkJ": "Sharry Mann",
-    "spotify:track:0dHivy5XyTyVUVblagKrDQ": "Sharry Mann",
-    "spotify:track:6khIvDBic1d3weeALlkLIc": "Hardbone boy",
-    "spotify:track:2QWFMlyKOlW3LTjv2GFXnG": "Hardbone boy",
-    "spotify:track:6MZCYPT3hZPzwJGLnXn1RF": "Amit Kumar",
-    "spotify:track:1v11XE8h74BlgoyHa6lCHg": "Amit Kumar",
-    "spotify:track:4GrzhbZQQc9SrU4Vo6J3WY": "Monty Sharma"
-   },
-   "feedback_done": true,
-   "kept": 0
-  },
   {
    "date": "2026-11-23",
    "picks": {
@@ -1591,6 +1555,15 @@
    "date": "2026-12-21",
    "picks": {
     "spotify:track:6oXUUmJgbPG8w2kMSvBWEi": "Aditya Rikhari"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-22",
+   "picks": {
+    "spotify:track:6XqysQMUkJTj5s6f9ilTwt": "Sachin-Jigar",
+    "spotify:track:6uqa13m2nO24Y9IuDDR2Ii": "Sachin-Jigar"
    }
   }
  ],

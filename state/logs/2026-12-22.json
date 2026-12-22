@@ -1,0 +1,44 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:6XqysQMUkJTj5s6f9ilTwt",
+   "name": "Tu Mil Jaaye",
+   "artists": [
+    "Sachin-Jigar",
+    "Arijit Singh",
+    "Ed Sheeran",
+    "Madhubanti Bagchi",
+    "Kumaar"
+   ],
+   "release_date": "2026-12-21",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "1 day old; fresh hindi film track"
+  },
+  {
+   "uri": "spotify:track:6uqa13m2nO24Y9IuDDR2Ii",
+   "name": "Daddy Cool - KING Version",
+   "artists": [
+    "Sachin-Jigar",
+    "Boney M.",
+    "Arijit Singh",
+    "Shilpa Rao",
+    "Kumaar"
+   ],
+   "release_date": "2026-12-21",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "1 day old; quirky remix of classic"
+  }
+ ],
+ "candidates": 3
+}
