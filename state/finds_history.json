@@ -1052,48 +1052,14 @@
   "spotify:track:5EKuG9mCDOetoJMeARUI4u": "2026-12-23",
   "spotify:track:4Vhz26oGeo9kutg9XPNk97": "2026-12-23",
   "spotify:track:5uqcDtk8jX86C1KPWuyMxx": "2026-12-23",
-  "spotify:track:1nD2CFQz04QIcrqYaltcao": "2026-12-23"
+  "spotify:track:1nD2CFQz04QIcrqYaltcao": "2026-12-23",
+  "spotify:track:33zYPTFR4IPykWGk6LT2WG": "2026-12-24",
+  "spotify:track:0jxMsaLNnjON5zfeIFqh0V": "2026-12-24",
+  "spotify:track:4Dp3HW2FimZMwj9wy7uRgo": "2026-12-24",
+  "spotify:track:0K6R9xMykCtzChxXaxF3fZ": "2026-12-24",
+  "spotify:track:3ogAWb4DXWP823HqPcqCQH": "2026-12-24"
  },
  "runs": [
-  {
-   "date": "2026-11-24",
-   "picks": {
-    "spotify:track:7b3vbqhuJjGanjKbm9P9Gs": "Emiway Bantai",
-    "spotify:track:5u4Dp0PzE3sxpBFHb20J8A": "Navv Inder",
-    "spotify:track:5OYKMhiZX5jUYMrwZGRMyz": "Eden's Echo",
-    "spotify:track:3tXJ7efw0MgjH7ij95sbqD": "Eden's Echo",
-    "spotify:track:1SCW95qMmWGcLZQFpv63F3": "Vilen",
-    "spotify:track:4YWaFRjQVKGLsYqeXiLA5H": "Zeeshan Ali",
-    "spotify:track:5j3ScyVTehy1whN3xHPgFc": "Gabbar",
-    "spotify:track:1wtLnqB9t3sm3DpPPRqiAK": "Vishal Mishra",
-    "spotify:track:0YT1SVUhTE6HFFU4OHRalz": "Anand Raj Anand",
-    "spotify:track:0YCPCY9WhQFMFtoSpj6dhL": "Anand Raj Anand",
-    "spotify:track:4lhWIsKyduPcocDcphM05j": "RAAHIE",
-    "spotify:track:14GyonQNNNBHyzeXeYTJCX": "RAAHIE",
-    "spotify:track:1euD2cXVxhugJWRNjNa8fL": "Pritam",
-    "spotify:track:32GOfiLnbER2VOOxJkg29P": "ZULAN",
-    "spotify:track:5TpWybXTsLTUAj4WcUYkP0": "ZULAN",
-    "spotify:track:5TQq3QfG2tXGZum3GvBmkm": "Say Now",
-    "spotify:track:3LN7i6dp0VlW9rD5H5uDOJ": "Say Now",
-    "spotify:track:7lR0wEfMyfL2t5glnspr6K": "The Bombay Royale",
-    "spotify:track:6EX7uLgbFIA07JTPka3IB8": "The Bombay Royale",
-    "spotify:track:1CODAIfeSTMzIgBK0S3H5S": "Luke Hemmings",
-    "spotify:track:4FSIfpGQEdJsLXIbufqvOo": "Luke Hemmings",
-    "spotify:track:3Q73pRMxIsbms1G9GLQ3zI": "Pritam",
-    "spotify:track:3Q8WCb10T1EWrjQyb3DCTr": "Manhar Udhas",
-    "spotify:track:3hiBVLrHQ3GMfTrnc39dC0": "Manhar Udhas",
-    "spotify:track:5dzFvjSepxmM7seLC8TxDG": "Chitra Singh",
-    "spotify:track:0QOJABRwcIx5WfzILs47eJ": "Hari & Sukhmani",
-    "spotify:track:5ArU5yhZCH55cjGmo1102r": "Desert Rock",
-    "spotify:track:6t6bhHNvoeB5sofybu47Pf": "Desert Rock",
-    "spotify:track:4x6hxkEuw1XLIwUkUJcDbf": "Srinivas",
-    "spotify:track:3mrFhHALZLJ4ZIEiS5IPy1": "Srinivas",
-    "spotify:track:0mIN35QnVz5nl0DfpHBhmy": "Abdul Hannan",
-    "spotify:track:2lp1Tsn8H6mq0bzXgOeLHY": "Abdul Hannan"
-   },
-   "feedback_done": true,
-   "kept": 0
-  },
   {
    "date": "2026-11-25",
    "picks": {
@@ -1555,6 +1521,18 @@
     "spotify:track:4Vhz26oGeo9kutg9XPNk97": "Breaking Benjamin",
     "spotify:track:5uqcDtk8jX86C1KPWuyMxx": "Sachin-Jigar",
     "spotify:track:1nD2CFQz04QIcrqYaltcao": "Sachin-Jigar"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-24",
+   "picks": {
+    "spotify:track:33zYPTFR4IPykWGk6LT2WG": "Pritam",
+    "spotify:track:0jxMsaLNnjON5zfeIFqh0V": "Pritam",
+    "spotify:track:4Dp3HW2FimZMwj9wy7uRgo": "Drake",
+    "spotify:track:0K6R9xMykCtzChxXaxF3fZ": "Sachin-Jigar",
+    "spotify:track:3ogAWb4DXWP823HqPcqCQH": "Sachin-Jigar"
    }
   }
  ],
