@@ -1058,47 +1058,11 @@
   "spotify:track:4Dp3HW2FimZMwj9wy7uRgo": "2026-12-24",
   "spotify:track:0K6R9xMykCtzChxXaxF3fZ": "2026-12-24",
   "spotify:track:3ogAWb4DXWP823HqPcqCQH": "2026-12-24",
-  "spotify:track:1hGVo1ZVOoPqMp0ttR2Iwb": "2026-12-25"
+  "spotify:track:1hGVo1ZVOoPqMp0ttR2Iwb": "2026-12-25",
+  "spotify:track:6SdddSFixdocygPJyEPWb6": "2026-12-26",
+  "spotify:track:4sClXICCNOFzGwTzpx7e70": "2026-12-26"
  },
  "runs": [
-  {
-   "date": "2026-11-26",
-   "picks": {
-    "spotify:track:7bgg5x6lcnKeKhThFtV4Y3": "Shunya",
-    "spotify:track:4sLIHXUaJ4JSjSCRo7BC6j": "Samad Khan",
-    "spotify:track:60fAmjqRCH1HnSzKbiO9uL": "DJ MHD IND",
-    "spotify:track:61SkRhKUIDaUG3CiP0XQU3": "Joy Anonymous",
-    "spotify:track:4YCZg47v0UVOfrzSbB0PBh": "Rikki Jai",
-    "spotify:track:4luG5N7yt5gV41Z2pzgtsu": "Rikki Jai",
-    "spotify:track:2uGLo0jNB0LNDX5yHkZhFR": "Bombay Vikings",
-    "spotify:track:19yNnq9qhYRMePmPTgUOL8": "Bombay Vikings",
-    "spotify:track:5YG3JN18pDZGnbSVyWrYqe": "Shailendra Singh",
-    "spotify:track:2zdWSvk7ymOqlTA5j0fpJf": "Shailendra Singh",
-    "spotify:track:1sRQzflFI4OooCN1dQK9NG": "Lous and The Yakuza",
-    "spotify:track:7jp82fnXbM6nq6HL4LPwuR": "Lous and The Yakuza",
-    "spotify:track:0IaiJbZebXLqfetAkMEZzU": "Syd",
-    "spotify:track:0P11qKeHWhUy0rDPeY8dyB": "Syd",
-    "spotify:track:2EHK5MMuWDVOu6WEpjuP8I": "TWENTY88",
-    "spotify:track:0IOFmTA1d0QZAOp2DV60cP": "TWENTY88",
-    "spotify:track:6Vas6h9lB5mmeVDXdFqlQA": "Adina Howard",
-    "spotify:track:1NTTEPMrcMFhD1YUoGrta6": "Adina Howard",
-    "spotify:track:0s4Vh4sMkSlHeQKBf8uDNg": "Kirko Bangz",
-    "spotify:track:1ddq1BdHfzGjGRgMQcCz4n": "A.R. Rahman",
-    "spotify:track:51EUKH2M1QGN50iGUlnxmU": "Falguni Pathak",
-    "spotify:track:1ldpB37T15rnZpkq5rK2mF": "Falguni Pathak",
-    "spotify:track:0gRNu9dVzi5aC87AI1empZ": "Monty Sharma",
-    "spotify:track:5T6yrJuKWnkCH2OlQsoO7z": "Monty Sharma",
-    "spotify:track:5WLq9t3pQZbC4kjayRJ0C0": "Kirko Bangz",
-    "spotify:track:3XRosKfSgFSDIb6YVpApIl": "LION BABE",
-    "spotify:track:5LWKsMeXaYBoKzCHk8syQy": "LION BABE",
-    "spotify:track:7InHgiDyJ0GtvnIVslWNPK": "Kelsey Lu",
-    "spotify:track:22D4uegQFpUhdN2gOrlYtb": "Kelsey Lu",
-    "spotify:track:1ak0S3NhwWrUgNlQhJ1412": "Mýa",
-    "spotify:track:59D1ABymMZNQLxBHYsfaq0": "Mýa"
-   },
-   "feedback_done": true,
-   "kept": 0
-  },
   {
    "date": "2026-11-27",
    "picks": {
@@ -1518,6 +1482,15 @@
    "date": "2026-12-25",
    "picks": {
     "spotify:track:1hGVo1ZVOoPqMp0ttR2Iwb": "Daniel James OConnor"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-26",
+   "picks": {
+    "spotify:track:6SdddSFixdocygPJyEPWb6": "Lost Stories",
+    "spotify:track:4sClXICCNOFzGwTzpx7e70": "Lost Stories"
    }
   }
  ],

@@ -1,0 +1,38 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:6SdddSFixdocygPJyEPWb6",
+   "name": "Khayaal",
+   "artists": [
+    "Lost Stories",
+    "JAI DHIR"
+   ],
+   "release_date": "2026-12-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆｡˚ indie",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  },
+  {
+   "uri": "spotify:track:4sClXICCNOFzGwTzpx7e70",
+   "name": "Hoor",
+   "artists": [
+    "Lost Stories",
+    "JAI DHIR"
+   ],
+   "release_date": "2026-12-18",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆｡˚ indie",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 2
+}
