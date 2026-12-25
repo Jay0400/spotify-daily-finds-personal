@@ -1057,33 +1057,10 @@
   "spotify:track:0jxMsaLNnjON5zfeIFqh0V": "2026-12-24",
   "spotify:track:4Dp3HW2FimZMwj9wy7uRgo": "2026-12-24",
   "spotify:track:0K6R9xMykCtzChxXaxF3fZ": "2026-12-24",
-  "spotify:track:3ogAWb4DXWP823HqPcqCQH": "2026-12-24"
+  "spotify:track:3ogAWb4DXWP823HqPcqCQH": "2026-12-24",
+  "spotify:track:1hGVo1ZVOoPqMp0ttR2Iwb": "2026-12-25"
  },
  "runs": [
-  {
-   "date": "2026-11-25",
-   "picks": {
-    "spotify:track:6vETy10nW9wXcFCb8JnBC6": "G. V. Prakash",
-    "spotify:track:4znOjvj4f8yuAPsma3ejmM": "G. V. Prakash",
-    "spotify:track:6JCJjssWX7kzHXhy41Ar1s": "Anıl Emre Daldal",
-    "spotify:track:7png1GrpDhNEET4icINKR7": "Abhishek Bachchan",
-    "spotify:track:3l7vUdzFY1zr2ilOVtukO8": "Suresh Wadkar",
-    "spotify:track:3CoMCZaNOWWgCDeVCGD29q": "Vijay Benedict",
-    "spotify:track:2PYB7uRpA1k6X2Q1tnbUAM": "Vijay Benedict",
-    "spotify:track:4Jwes4qshAzDjBiUwGPZeR": "Tjade",
-    "spotify:track:5OKA4LawR8qw0XIlZ96brd": "Tjade",
-    "spotify:track:1I9hvYlkNHmrUyIsRMdF8Y": "Jaspinder Narula",
-    "spotify:track:37ZYg5Q5MqlfOqfLQ2y0yU": "Jaspinder Narula",
-    "spotify:track:3X9HnW304spA1n5zU1j5Tk": "Bela Shende",
-    "spotify:track:5se64jXNVjK96bNOBxBkX7": "Bela Shende",
-    "spotify:track:7foXDAvMmPXL9C3NN7LVvZ": "Harish Raghavendra",
-    "spotify:track:5Gd3pzjK9F7caWRS1fMD68": "Harish Raghavendra",
-    "spotify:track:3f26GAn3yOXfoclLyN8AdD": "Aditi Singh Sharma",
-    "spotify:track:0ABrjH7zNYA4KFtyLRLLf8": "Pritam"
-   },
-   "feedback_done": true,
-   "kept": 0
-  },
   {
    "date": "2026-11-26",
    "picks": {
@@ -1533,6 +1510,14 @@
     "spotify:track:4Dp3HW2FimZMwj9wy7uRgo": "Drake",
     "spotify:track:0K6R9xMykCtzChxXaxF3fZ": "Sachin-Jigar",
     "spotify:track:3ogAWb4DXWP823HqPcqCQH": "Sachin-Jigar"
+   },
+   "feedback_done": true,
+   "kept": 0
+  },
+  {
+   "date": "2026-12-25",
+   "picks": {
+    "spotify:track:1hGVo1ZVOoPqMp0ttR2Iwb": "Daniel James OConnor"
    }
   }
  ],

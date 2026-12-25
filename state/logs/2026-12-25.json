@@ -1,0 +1,26 @@
+{
+ "now": {
+  "track": "John Lennon - Woman - Remastered 2010",
+  "playlist": null,
+  "artist": "John Lennon"
+ },
+ "picks": [
+  {
+   "uri": "spotify:track:1hGVo1ZVOoPqMp0ttR2Iwb",
+   "name": "Oh die Weihnacht",
+   "artists": [
+    "Daniel James OConnor",
+    "Jonny Glut"
+   ],
+   "release_date": "2026-12-04",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": null,
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 1
+}
