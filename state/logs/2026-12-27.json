@@ -1,0 +1,24 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:57FEZSKeRItmjOmoSpQRYa",
+   "name": "Wo Ladki - KING Version (From \"KING\")",
+   "artists": [
+    "Sachin-Jigar",
+    "Anu Malik",
+    "Javed Akhtar",
+    "Abhijeet"
+   ],
+   "release_date": "2026-12-27",
+   "kind": "fresh",
+   "source": "new release from an artist you play",
+   "cluster": "⋆˚ hindi",
+   "sim": 2.0,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh; new release from an artist you play"
+  }
+ ],
+ "candidates": 1
+}
