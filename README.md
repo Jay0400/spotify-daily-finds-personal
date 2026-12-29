@@ -17,9 +17,9 @@ A daily Spotify playlist of fresh, under-the-radar songs you don't have yet, plu
 
 How songs are found:
 
-- Spotify apps in development mode cannot use Spotify's recommendations or artist popularity data. So candidates come from outside Spotify: Last.fm similar artists and genre tags, Spotify search for new releases, Last.fm top tracks of niche artists, and new posts on music subreddits.
-- "Mainstream" is decided by Last.fm listener counts, not Spotify popularity.
-- Last.fm similar-artist data often comes back empty. Tag-based discovery fills in.
+- Spotify apps in development mode cannot use Spotify's recommendations or artist popularity data. So candidates come from outside Spotify: Deezer related artists (free, no key), Spotify search for new releases, Deezer top tracks of niche artists, and new posts on music subreddits.
+- "Mainstream" is decided by Deezer fan counts, not Spotify popularity.
+- Last.fm's similar-artist and artist-info calls now need a paid Pro account, so daily finds uses Deezer instead. Reddit often blocks GitHub's servers; those misses are logged as warnings and do not fail the run.
 - Ranking uses an LLM if you set one up (Groq or Gemini free tiers, local Ollama, or Claude). Without one, a built-in score is used. The run never fails because of the ranker.
 
 ## Architecture
@@ -79,7 +79,7 @@ This is the short version. Full walkthrough: [docs/SETUP.md](docs/SETUP.md).
 | Python | 3.11 or later. CI tests 3.11 and 3.12; the scheduled jobs run on 3.12. |
 | git | Any recent version. On Windows, Git for Windows also gives you Git Bash for the `scripts/*.sh` files. |
 | Spotify developer app | Your own, from <https://developer.spotify.com/dashboard>. Redirect URI: `http://127.0.0.1:8888/callback`. |
-| Last.fm API key | Free: <https://www.last.fm/api/account/create>. Strongly recommended. |
+| Last.fm API key | Optional. Only the nightly sort uses it, for genre tags. Daily finds uses Deezer (no key). |
 | Ranker key | Optional. Groq (free): <https://console.groq.com/keys>. |
 | ntfy app | Optional, for phone notifications. |
 | GitHub CLI `gh` | Optional, for the cloud setup. |
@@ -180,7 +180,7 @@ Most-used settings:
 | `NTFY_TOPIC` | `.env` / secret | none | ntfy topic for phone notifications. Treat it like a password. |
 | `finds.size` | `configs/settings.yaml` | `25` | Songs per day (max 100). |
 | `finds.fresh_days` | `configs/settings.yaml` | `21` | A release is "fresh" within this many days. |
-| `finds.max_artist_listeners` | `configs/settings.yaml` | `400000` | Last.fm listener cap for artists new to you. Above it counts as mainstream. |
+| `finds.max_artist_listeners` | `configs/settings.yaml` | `25000` | Deezer fan cap for artists new to you. Above it counts as mainstream. |
 | `finds.ranker` | `configs/settings.yaml` | `auto` | `auto`, `groq`, `gemini`, `ollama`, `claude`, `none`. |
 | `finds.subreddits` | `configs/settings.yaml` | 3 subs | Where to look for new song posts. |
 | `finds.public` | `configs/settings.yaml` | `true` | Visibility of the daily playlist when it is created. |
@@ -239,7 +239,7 @@ What lives where and how to add code: [docs/REPO_STRUCTURE.md](docs/REPO_STRUCTU
 | `Missing SPOTIPY_CLIENT_ID, ...: put them in .../.env` | `.env` is missing or incomplete. | Fill in the three `SPOTIPY_*` lines. |
 | Workflow run shows as skipped | The repository variable is not set to `true`. | Set `DAILY_FINDS_ENABLED` or `NIGHTLY_SORT_ENABLED` to `true` under Settings > Secrets and variables > Actions > Variables. |
 | `!! ERROR groq ranking (falling back to heuristic): RuntimeError: groq HTTP 413` | The prompt is larger than Groq's free tier allows. | Set `finds.free_ranker_pool` lower in `configs/settings.yaml` (for example `60`). |
-| `Last.fm similar: 0 artists near your top N` | Last.fm similar-artist data is often empty. | Expected. Check the next line, `Last.fm tags ...: N candidate artists`. If that is also 0, check `LASTFM_API_KEY`. |
+| `Deezer related: 0 artists near your top N` | Deezer could not be reached, or your top artists' names did not match on Deezer. | Look for `warning Deezer related for ...` lines above it. The run still uses new releases from your own artists. |
 | `Genre config not found: .../configs/genres.yaml` | No genre config. | Copy `configs/genres.example.yaml` to `configs/genres.yaml` and edit it. |
 
 More: [docs/OPERATIONS.md](docs/OPERATIONS.md#runbooks).

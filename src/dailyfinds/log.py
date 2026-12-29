@@ -27,6 +27,11 @@ def record_error(context: str, exc: BaseException, indent: int = 1) -> None:
     ERRORS.append(f"{context}: {detail}")
 
 
+def record_warning(context: str, exc: BaseException, indent: int = 1) -> None:
+    """Log a problem with an optional source; it does not fail the run."""
+    log(f"warning {context}: {type(exc).__name__}: {exc}", indent)
+
+
 def finish(step: str) -> int:
     header(f"{step} finished")
     if ERRORS:

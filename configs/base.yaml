@@ -9,14 +9,14 @@ finds:
   public: true
   size: 25                         # songs per day
   fresh_days: 21                   # "fresh" = released within this many days
-  max_artist_listeners: 400000     # Last.fm listeners above this = mainstream (new artists)
-  max_listeners_south_asian: 40000 # Last.fm undercounts Indian/Pakistani listeners
+  max_artist_listeners: 25000      # Deezer fans above this = mainstream (new artists)
+  max_listeners_south_asian: 5000  # lower cap when an artist has South Asian tags
   max_mainstream_picks: 3          # mainstream songs allowed per day
   skip_film_songs: true            # drop film soundtracks from artists you don't play
   per_genre_cap: 5                 # picks per taste cluster (your genre playlists)
   history_days: 45                 # don't repeat a song within this window
   seed_artists: 30                 # your top artists used as discovery seeds
-  similar_per_seed: 20             # Last.fm similar artists per seed
+  similar_per_seed: 20             # Deezer related artists per seed
   discovery_tags: 14               # your Last.fm genre tags explored per run
   fresh_check_artists: 70          # artists checked for new releases per run
   deep_cut_artists: 30             # new-to-you artists to pull top tracks from (per round)
@@ -69,6 +69,7 @@ discovery:
 # --- external services -------------------------------------------------------------------
 endpoints:
   lastfm: "https://ws.audioscrobbler.com/2.0/"
+  deezer: "https://api.deezer.com/"
   reddit_feed: "https://www.reddit.com/r/{sub}/new/.rss?limit=100"
   ntfy: "https://ntfy.sh/"
   spotify_playlist: "https://open.spotify.com/playlist/{id}"
@@ -84,12 +85,14 @@ http:
 rate_limits:
   spotify_max_wait_s: 60           # longer Retry-After: stop searching, use what was found
   lastfm_gap_s: 0.22               # Last.fm allows ~5 requests/second
+  deezer_gap_s: 0.12               # Deezer allows 50 requests / 5 seconds
   reddit_retry_waits_s: [0, 8, 20]
   reddit_gap_s: 5
   image_search_gap_s: 1.5
 
 cache_days:                        # state/cache.json entry lifetimes
   lastfm_artist: 7
+  deezer_artist: 7
   lastfm_tag: 3
   spotify_track_search: 14
   spotify_album_search: 0.5

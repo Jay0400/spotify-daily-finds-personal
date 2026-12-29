@@ -5,7 +5,7 @@ Each run:
   1. taste       your top/recent artists, what's playing now (and from which playlist),
                  and your genre playlists as taste clusters
   2. candidates  found OUTSIDE Spotify's recommender:
-                   - Last.fm similar artists (+ listener counts = how niche they are)
+                   - Deezer related artists (+ fan counts = how niche they are)
                    - brand-new releases from your artists and their neighbours
                    - fresh drops posted to scene subreddits
   3. filter      drops what you already have, what was recommended recently, mainstream
@@ -20,7 +20,7 @@ Usage:
   daily-finds --dry-run    # show picks, change nothing
   daily-finds --no-llm     # heuristic ranking only
 Settings: the `finds` section of configs/base.yaml, overridden in configs/settings.yaml.
-Env (.env): LASTFM_API_KEY (strongly recommended) plus ONE ranker key:
+Env (.env): ONE ranker key (similar artists come from Deezer, no key needed):
   GROQ_API_KEY or GEMINI_API_KEY (free tiers), ANTHROPIC_API_KEY (Claude, paid);
   or set ranker: ollama for a local model (free, no key).
 """
@@ -30,7 +30,6 @@ from __future__ import annotations
 import argparse
 import base64
 import math
-import os
 import random
 import re
 import sys
@@ -44,9 +43,9 @@ import requests
 
 from .cache import Cache
 from .config import ROOT, load_env, load_json, path, save_json, settings
-from .lastfm import LastFM
+from .deezer import Deezer
 from .llm import PROVIDERS, chat, extract_json, pick_ranker
-from .log import finish, header, log, record_error
+from .log import finish, header, log, record_error, record_warning
 from .notify import notify
 from .spotify import (
     SPOTIFY,
@@ -78,7 +77,7 @@ def load_config() -> dict:
 
 
 def listener_cap(cfg: dict, tags: list[str]) -> int:
-    """Last.fm barely sees South Asian listeners, so their 'mainstream' line is much lower."""
+    """South Asian artists show low counts, so their 'mainstream' line is much lower."""
     t = " ".join(tags).casefold()
     if any(k in t for k in SOUTH_ASIAN_TAGS):
         return cfg["max_listeners_south_asian"]
@@ -298,7 +297,7 @@ class Discovery:
     """Candidate songs found outside Spotify's recommender, plus today's unused artists
     (`spare`) for top-up rounds when the filters leave too few."""
 
-    def __init__(self, sp, lfm: LastFM | None, taste: dict, cfg: dict):
+    def __init__(self, sp, lfm: Deezer | None, taste: dict, cfg: dict):
         self.sp, self.lfm, self.taste, self.cfg = sp, lfm, taste, cfg
         self.day = today()
         self.cutoff = self.day - timedelta(days=cfg["fresh_days"])
@@ -315,7 +314,7 @@ class Discovery:
             try:
                 self.info_cache[name] = self.lfm.info(name)
             except Exception as exc:
-                record_error(f"Last.fm info for {name!r}", exc)
+                record_warning(f"Deezer info for {name!r}", exc)
                 self.info_cache[name] = {"listeners": None, "tags": []}
         return self.info_cache[name]
 
@@ -359,11 +358,11 @@ class Discovery:
             except RateLimited:
                 break
             except Exception as exc:
-                record_error(f"deep cuts for {a!r}", exc)
+                record_warning(f"deep cuts for {a!r}", exc)
         return n
 
     def candidates(self) -> list[dict]:
-        """All candidates, with Last.fm listeners/tags attached."""
+        """All candidates, with fan counts (as listeners) and tags attached."""
         for c in self.cands.values():
             if "listeners" not in c:
                 inf = self.artist_info(c["artists"][0])
@@ -371,7 +370,7 @@ class Discovery:
         return list(self.cands.values())
 
 
-def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> Discovery:
+def gather_candidates(sp, lfm: Deezer | None, taste: dict, cfg: dict) -> Discovery:
     header("2/5 finding candidates")
     d = Discovery(sp, lfm, taste, cfg)
     weights, artist_cluster = taste["weights"], taste["artist_cluster"]
@@ -384,7 +383,7 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> Discove
                 seeds.append(a)
 
     if lfm:
-        # Last.fm neighbours of your seeds
+        # Deezer neighbours of your seeds
         for s in seeds:
             try:
                 for name, match in lfm.similar(s, cfg["similar_per_seed"]):
@@ -393,8 +392,8 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> Discove
                         d.via[name] = s
                     d.similar[name] += score
             except Exception as exc:
-                record_error(f"Last.fm similar for {s!r}", exc)
-        log(f"Last.fm similar: {len(d.similar)} artists near your top {len(seeds)}", 1)
+                record_warning(f"Deezer related for {s!r}", exc)
+        log(f"Deezer related: {len(d.similar)} artists near your top {len(seeds)}", 1)
 
         # Last.fm's similar-artist data often comes back empty, so also go through genre tags:
         # your artists' tags -> other artists under the same tags. Deeper pages hold smaller
@@ -423,9 +422,9 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> Discove
                                 d.via[name] = tag_seed[tag][1]
                             d.similar[name] += score
                 except Exception as exc:
-                    record_error(f"Last.fm tag {tag!r}", exc)
+                    record_warning(f"tag {tag!r}", exc)
             log(
-                f"Last.fm tags {', '.join(t for t, _ in top_tags[:8])}… (pages {first}-{first + 1}): "
+                f"tags {', '.join(t for t, _ in top_tags[:8])}… (pages {first}-{first + 1}): "
                 f"{len(d.similar)} candidate artists",
                 1,
             )
@@ -484,7 +483,7 @@ def gather_candidates(sp, lfm: LastFM | None, taste: dict, cfg: dict) -> Discove
         try:
             pairs = subreddit_posts(sub)
         except Exception as exc:
-            record_error(f"r/{sub} feed", exc)
+            record_warning(f"r/{sub} feed (Reddit often blocks GitHub's servers)", exc)
             continue
         found = 0
         for artist, song in pairs[: S["discovery"]["subreddit_posts_checked"]]:
@@ -628,7 +627,7 @@ Rules:
   they are playing right now (if any), but cover several of their clusters.
 - Prefer fresh releases and scene drops; mix in some deep cuts from new-to-them artists.
 - Prefer smaller artists (fewer listeners) when fit is otherwise equal. Listener counts come
-  from Last.fm, which badly undercounts Indian/Pakistani audiences; the MAINSTREAM flag already
+  from Deezer fan counts, which badly undercount Indian/Pakistani audiences; the MAINSTREAM flag already
   accounts for that, so trust it over the raw number.
 - MAINSTREAM = a big artist they already play; they will hear it anyway. Respect the MAINSTREAM
   limit given below.
@@ -872,8 +871,7 @@ def main() -> int:
             return 0
     cache = Cache(path("cache"))
     SPOTIFY["cache"] = cache
-    lfm_key = os.environ.get("LASTFM_API_KEY")
-    lfm = LastFM(lfm_key, cache) if lfm_key else None
+    lfm = Deezer(cache)  # Last.fm similar/info now need a paid Pro account
     written = False
     ranker = "none" if args.no_llm else pick_ranker(cfg)
     log(f"ranker: {ranker if ranker != 'none' else 'heuristic (no AI key set)'}")
