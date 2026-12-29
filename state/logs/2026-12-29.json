@@ -1,9 +1,5 @@
 {
- "now": {
-  "track": "Aditya Rikhari, Ravator, Kutle Khan - Ae Ajnabee | Coke Studio Bharat",
-  "playlist": null,
-  "artist": "Aditya Rikhari"
- },
+ "now": null,
  "picks": [
   {
    "uri": "spotify:track:4ZK67h9EEfWgLoq550DJ7R",
@@ -19,10 +15,26 @@
    "kind": "fresh",
    "source": "new release; same scene as Pritam",
    "cluster": "⋆˚ hindi",
-   "sim": 3.2139363806331707,
+   "sim": 3.1482968471207533,
    "listeners": 14715,
    "tags": [],
-   "reason": "fresh hindi duet; recent release"
+   "reason": "fresh 18d; arijit singh vocals"
+  },
+  {
+   "uri": "spotify:track:1sV9AKT9zB4twKBhf6D5E1",
+   "name": "Somebody Told Me",
+   "artists": [
+    "Thundatraxx",
+    "Nick Peters"
+   ],
+   "release_date": "2025-02-21",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.532364538352147,
+   "listeners": 22,
+   "tags": [],
+   "reason": "deep cut; desi hip hop vibe"
   },
   {
    "uri": "spotify:track:29cMYeU1pmbDxUzgggQGMQ",
@@ -39,7 +51,7 @@
    "sim": 2.527075322632574,
    "listeners": 11915,
    "tags": [],
-   "reason": "electronic fresh; catchy synths"
+   "reason": "fresh 11d; electronic groove"
   },
   {
    "uri": "spotify:track:7pyMhepZK6hBVNRDrcTzpi",
@@ -56,293 +68,7 @@
    "sim": 2.527075322632574,
    "listeners": 11915,
    "tags": [],
-   "reason": "electronic fresh; upbeat vibe"
-  },
-  {
-   "uri": "spotify:track:2L3wHVFWsOTOIEF7mwTiHr",
-   "name": "Not Fair",
-   "artists": [
-    "Verzache"
-   ],
-   "release_date": "2026-12-18",
-   "kind": "fresh",
-   "source": "new release; same scene as Joji",
-   "cluster": "˚ʚ bedroom pop ɞ˚",
-   "sim": 1.845477638181952,
-   "listeners": 12910,
-   "tags": [],
-   "reason": "bedroom pop fresh; mellow vibe"
-  },
-  {
-   "uri": "spotify:track:4g2v4uv5zK2NjbKxeLHWyz",
-   "name": "Know Some - systrom Remix",
-   "artists": [
-    "Vandelux",
-    "systrom"
-   ],
-   "release_date": "2026-12-11",
-   "kind": "fresh",
-   "source": "new release; same scene as nimino",
-   "cluster": "‧₊˚ electronic",
-   "sim": 0.670780312401812,
-   "listeners": 2014,
-   "tags": [],
-   "reason": "electronic fresh; smooth production"
-  },
-  {
-   "uri": "spotify:track:3SGrRuriJGGFYVSsUvwuAz",
-   "name": "Let Me Get My One",
-   "artists": [
-    "Teezo Touchdown"
-   ],
-   "release_date": "2026-12-18",
-   "kind": "fresh",
-   "source": "new release; same scene as Frank Ocean",
-   "cluster": "♡ r&b / acoustic",
-   "sim": 0.7183779491803758,
-   "listeners": 10291,
-   "tags": [],
-   "reason": "r&b acoustic fresh; soulful vocals"
-  },
-  {
-   "uri": "spotify:track:5s0m4G505KM7oaMcRiLiED",
-   "name": "NUMB",
-   "artists": [
-    "Hardrock"
-   ],
-   "release_date": "2026-12-11",
-   "kind": "fresh",
-   "source": "new release; same scene as Devstacks",
-   "cluster": "⋆ inbox ✉",
-   "sim": 1.4391751034759535,
-   "listeners": null,
-   "tags": [],
-   "reason": "inbox fresh; indie vibe"
-  },
-  {
-   "uri": "spotify:track:4bJxnox6b9Dm9uQMfFnGUD",
-   "name": "Tik Tik Tye",
-   "artists": [
-    "Payal Dev",
-    "Paradox",
-    "Aditya Dev",
-    "Kunaal Vermaa"
-   ],
-   "release_date": "2026-12-10",
-   "kind": "fresh",
-   "source": "new release; same scene as Aditya Rikhari",
-   "cluster": "indie dudududududu",
-   "sim": 0.31381034543284214,
-   "listeners": 2741,
-   "tags": [],
-   "reason": "indie dudududududu fresh; catchy hook"
-  },
-  {
-   "uri": "spotify:track:4ZGu0VJN67L9iCsYy7GsZR",
-   "name": "Welcome to Leonida (from GTAVI: The Album)",
-   "artists": [
-    "Overmono",
-    "Grand Theft Auto VI"
-   ],
-   "release_date": "2026-11-19",
-   "kind": "deep cut",
-   "source": "same scene as Fred again..",
-   "cluster": "‧₊˚ electronic",
-   "sim": 1.3930942120893,
-   "listeners": 8698,
-   "tags": [],
-   "reason": "electronic fresh; game soundtrack tie-in"
-  },
-  {
-   "uri": "spotify:track:27oNDjvT0d9wYsHq1eG5Ym",
-   "name": "Naughty Gyal",
-   "artists": [
-    "Arjun Kanungo",
-    "Banx & Ranx"
-   ],
-   "release_date": "2026-12-02",
-   "kind": "deep cut",
-   "source": "same scene as Anuv Jain",
-   "cluster": "indie dudududududu",
-   "sim": 0.3728077895646183,
-   "listeners": 4421,
-   "tags": [],
-   "reason": "indie dudududududu fresh; pop crossover"
-  },
-  {
-   "uri": "spotify:track:1sV9AKT9zB4twKBhf6D5E1",
-   "name": "Somebody Told Me",
-   "artists": [
-    "Thundatraxx",
-    "Nick Peters"
-   ],
-   "release_date": "2025-02-21",
-   "kind": "deep cut",
-   "source": "same scene as Raga",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 2.532364538352147,
-   "listeners": 22,
-   "tags": [],
-   "reason": "desi hip hop deep cut; raw energy"
-  },
-  {
-   "uri": "spotify:track:1C6auFaK08OhOTJ8bfrAiG",
-   "name": "Dilawara",
-   "artists": [
-    "The PropheC",
-    "Ezu"
-   ],
-   "release_date": "2023-03-08",
-   "kind": "deep cut",
-   "source": "same scene as Yashraj",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 3.7491109083825416,
-   "listeners": 6205,
-   "tags": [],
-   "reason": "desi hip hop deep cut; melodic flow"
-  },
-  {
-   "uri": "spotify:track:5qZZiU7CqeLFUPL8afsiSd",
-   "name": "Dil | Coke Studio Nu.WAV",
-   "artists": [
-    "Afusic",
-    "Zoha Waseem",
-    "AliSoomroMusic"
-   ],
-   "release_date": "2026-09-04",
-   "kind": "deep cut",
-   "source": "same scene as Talha Anjum",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 1.8189236165443403,
-   "listeners": 1282,
-   "tags": [],
-   "reason": "desi hip hop deep cut; Coke Studio vibe"
-  },
-  {
-   "uri": "spotify:track:75OSVIdR2KPpEmViMt8MX2",
-   "name": "Pal Pal (with Talwiinder)",
-   "artists": [
-    "Afusic",
-    "Talwiinder",
-    "AliSoomroMusic"
-   ],
-   "release_date": "2025-04-10",
-   "kind": "deep cut",
-   "source": "same scene as Talha Anjum",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 1.8189236165443403,
-   "listeners": 1282,
-   "tags": [],
-   "reason": "desi hip hop deep cut; smooth verses"
-  },
-  {
-   "uri": "spotify:track:0UIVFgDEenxbfq2g9GqCXu",
-   "name": "Hold Me",
-   "artists": [
-    "Mickey Singh",
-    "UpsideDown"
-   ],
-   "release_date": "2016-12-06",
-   "kind": "deep cut",
-   "source": "same scene as Yashraj",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 1.9156745311476684,
-   "listeners": 10746,
-   "tags": [],
-   "reason": "desi hip hop deep cut; club ready"
-  },
-  {
-   "uri": "spotify:track:2XTL6STsuLeKj6E8GVesEL",
-   "name": "QOMA",
-   "artists": [
-    "Willyod"
-   ],
-   "release_date": "2022-05-27",
-   "kind": "deep cut",
-   "source": "same scene as Karma",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 1.4351908518387555,
-   "listeners": 3271,
-   "tags": [],
-   "reason": "desi hip hop deep cut; gritty lyrics"
-  },
-  {
-   "uri": "spotify:track:3WDSmcvnZ1v1QDmGAzF5w7",
-   "name": "Báilame",
-   "artists": [
-    "Aida Redru",
-    "Zeper"
-   ],
-   "release_date": "2024-02-01",
-   "kind": "deep cut",
-   "source": "same scene as Raga",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 0.9848084315813904,
-   "listeners": 6112,
-   "tags": [],
-   "reason": "desi hip hop deep cut; fresh female vocals"
-  },
-  {
-   "uri": "spotify:track:1h5KH6R2GTw1vYn1uubLt2",
-   "name": "Du bitume à la scène",
-   "artists": [
-    "LauCarré"
-   ],
-   "release_date": "2026-12-11",
-   "kind": "fresh",
-   "source": "new release; same scene as Karma",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 1.6961346430821653,
-   "listeners": 21903,
-   "tags": [],
-   "reason": "desi hip hop fresh; energetic beat"
-  },
-  {
-   "uri": "spotify:track:3pB5rH5oBjMSjI21rOQekk",
-   "name": "Houma",
-   "artists": [
-    "LauCarré",
-    "Igothekay"
-   ],
-   "release_date": "2026-12-11",
-   "kind": "fresh",
-   "source": "new release; same scene as Karma",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 1.6961346430821653,
-   "listeners": 21903,
-   "tags": [],
-   "reason": "desi hip hop fresh; catchy chorus"
-  },
-  {
-   "uri": "spotify:track:3VJpl4jrFSqY3Y6mAzqfux",
-   "name": "Har Baar",
-   "artists": [
-    "Murtaza Qizilbash",
-    "Samar Jafri"
-   ],
-   "release_date": "2026-05-07",
-   "kind": "deep cut",
-   "source": "same scene as AUR",
-   "cluster": "⋆｡˚ indie",
-   "sim": 3.0604191057175996,
-   "listeners": 237,
-   "tags": [],
-   "reason": "indie deep cut; introspective lyrics"
-  },
-  {
-   "uri": "spotify:track:2tmlxsN78o0hR1CXuKhBpT",
-   "name": "Hoor",
-   "artists": [
-    "Samar Jafri"
-   ],
-   "release_date": "2025-05-29",
-   "kind": "deep cut",
-   "source": "same scene as AUR",
-   "cluster": "⋆｡˚ indie",
-   "sim": 3.0604191057175996,
-   "listeners": 262,
-   "tags": [],
-   "reason": "indie deep cut; atmospheric sound"
+   "reason": "fresh 11d; synth layers"
   },
   {
    "uri": "spotify:track:2HI1eYwbbiJGqi0XaeByOI",
@@ -358,7 +84,23 @@
    "sim": 2.6234960121481357,
    "listeners": 153,
    "tags": [],
-   "reason": "indie dudududududu deep cut; experimental"
+   "reason": "deep cut; indie experiment"
+  },
+  {
+   "uri": "spotify:track:4ITtnvLQ6SOA8XhiqkLa24",
+   "name": "Gulabi Sadi",
+   "artists": [
+    "Sanju Rathod",
+    "G-SPXRK"
+   ],
+   "release_date": "2024-02-06",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 2.6234960121481357,
+   "listeners": 153,
+   "tags": [],
+   "reason": "deep cut; indie vibe"
   },
   {
    "uri": "spotify:track:0jtAuKYITPsgELDhTAPs0h",
@@ -376,23 +118,199 @@
    "sim": 2.4646743353217984,
    "listeners": 94,
    "tags": [],
-   "reason": "indie dudududududu deep cut; soulful"
+   "reason": "deep cut; indie collaboration"
   },
   {
-   "uri": "spotify:track:4ITtnvLQ6SOA8XhiqkLa24",
-   "name": "Gulabi Sadi",
+   "uri": "spotify:track:6uBOGvxsHEn9rJyzwQSc1Z",
+   "name": "the one",
    "artists": [
-    "Sanju Rathod",
-    "G-SPXRK"
+    "ATRIP",
+    "DJ Seinfeld"
    ],
-   "release_date": "2024-02-06",
+   "release_date": "2025-06-19",
    "kind": "deep cut",
-   "source": "same scene as OutStation",
-   "cluster": "indie dudududududu",
-   "sim": 2.6234960121481357,
-   "listeners": 153,
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 3.0585462138254558,
+   "listeners": 1325,
    "tags": [],
-   "reason": "indie dudududududu deep cut; melodic"
+   "reason": "deep cut; electronic texture"
+  },
+  {
+   "uri": "spotify:track:1RbnUhlhRG1ZGhZ8fcMxgn",
+   "name": "No Love In Brooklyn (feat. Scott Vega)",
+   "artists": [
+    "Nick Peters",
+    "Frank Pierce",
+    "Scott Vega"
+   ],
+   "release_date": "2017-07-14",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.532364538352147,
+   "listeners": 287,
+   "tags": [],
+   "reason": "deep cut; hip hop flow"
+  },
+  {
+   "uri": "spotify:track:3VJpl4jrFSqY3Y6mAzqfux",
+   "name": "Har Baar",
+   "artists": [
+    "Murtaza Qizilbash",
+    "Samar Jafri"
+   ],
+   "release_date": "2026-05-07",
+   "kind": "deep cut",
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 2.2867526897822787,
+   "listeners": 237,
+   "tags": [],
+   "reason": "deep cut; indie mood"
+  },
+  {
+   "uri": "spotify:track:1C6auFaK08OhOTJ8bfrAiG",
+   "name": "Dilawara",
+   "artists": [
+    "The PropheC",
+    "Ezu"
+   ],
+   "release_date": "2023-03-08",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 3.7491109083825416,
+   "listeners": 6205,
+   "tags": [],
+   "reason": "deep cut; desi hip hop"
+  },
+  {
+   "uri": "spotify:track:2jrKt7TeBeDtmLBZ3grQQj",
+   "name": "Kina Chir",
+   "artists": [
+    "The PropheC"
+   ],
+   "release_date": "2016",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 3.7491109083825416,
+   "listeners": 6205,
+   "tags": [],
+   "reason": "deep cut; desi rap"
+  },
+  {
+   "uri": "spotify:track:2CtDozf7Cidcv41OZkIkIE",
+   "name": "Somebody Loves You - Boston Bun & Boreal Remix",
+   "artists": [
+    "Poté",
+    "Boston Bun",
+    "Boreal"
+   ],
+   "release_date": "2025-07-23",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 2.527075322632574,
+   "listeners": 954,
+   "tags": [],
+   "reason": "deep cut; electronic remix"
+  },
+  {
+   "uri": "spotify:track:2L3wHVFWsOTOIEF7mwTiHr",
+   "name": "Not Fair",
+   "artists": [
+    "Verzache"
+   ],
+   "release_date": "2026-12-18",
+   "kind": "fresh",
+   "source": "new release; same scene as Joji",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 1.845477638181952,
+   "listeners": 12910,
+   "tags": [],
+   "reason": "fresh 11d; bedroom pop charm"
+  },
+  {
+   "uri": "spotify:track:35Rrbt58ADLxyo1lu7xhZu",
+   "name": "Aap Ki Kashish",
+   "artists": [
+    "Himesh Reshammiya",
+    "Krishna Beuraa",
+    "Ahir",
+    "Sameer Anjaan"
+   ],
+   "release_date": "2005-07-29",
+   "kind": "deep cut",
+   "source": "same scene as Pritam",
+   "cluster": "⋆˚ hindi",
+   "sim": 3.1482968471207533,
+   "listeners": 14715,
+   "tags": [],
+   "reason": "deep cut; hindi film style"
+  },
+  {
+   "uri": "spotify:track:6O23Yf2GSRMunBn3j1eQCJ",
+   "name": "Dance Dance Dance!",
+   "artists": [
+    "Barry Can't Swim"
+   ],
+   "release_date": "2026-07-24",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 2.6468790029696696,
+   "listeners": 5426,
+   "tags": [],
+   "reason": "deep cut; electronic energy"
+  },
+  {
+   "uri": "spotify:track:6mBYIvlhEaNaullLg2wm4q",
+   "name": "Deadbeat Gospel",
+   "artists": [
+    "Barry Can't Swim",
+    "somedeadbeat"
+   ],
+   "release_date": "2023-10-20",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 2.6468790029696696,
+   "listeners": 5426,
+   "tags": [],
+   "reason": "deep cut; experimental beat"
+  },
+  {
+   "uri": "spotify:track:1h5KH6R2GTw1vYn1uubLt2",
+   "name": "Du bitume à la scène",
+   "artists": [
+    "LauCarré"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release; same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.6961346430821653,
+   "listeners": 21903,
+   "tags": [],
+   "reason": "fresh 18d; desi hip hop"
+  },
+  {
+   "uri": "spotify:track:3pB5rH5oBjMSjI21rOQekk",
+   "name": "Houma",
+   "artists": [
+    "LauCarré",
+    "Igothekay"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release; same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.6961346430821653,
+   "listeners": 21903,
+   "tags": [],
+   "reason": "fresh 18d; desi hip hop"
   },
   {
    "uri": "spotify:track:3kKC2rGzrad7QjLJnTUPjF",
@@ -410,7 +328,7 @@
    "sim": 2.2265480093660397,
    "listeners": 2559,
    "tags": [],
-   "reason": "indie dudududududu deep cut; classic vibe"
+   "reason": "deep cut; indie rap"
   },
   {
    "uri": "spotify:track:4BDOA9pV0yLClbR3v37ekI",
@@ -426,118 +344,87 @@
    "sim": 2.2265480093660397,
    "listeners": 5968,
    "tags": [],
-   "reason": "indie dudududududu deep cut; lyrical"
+   "reason": "deep cut; indie collaboration"
   },
   {
-   "uri": "spotify:track:1ZMq0qzXfGnFo7BN03yddJ",
-   "name": "Ilzaam (From the Album 'Industry')",
+   "uri": "spotify:track:5qZZiU7CqeLFUPL8afsiSd",
+   "name": "Dil | Coke Studio Nu.WAV",
    "artists": [
-    "Arjun Kanungo",
-    "King"
+    "Afusic",
+    "Zoha Waseem",
+    "AliSoomroMusic"
    ],
-   "release_date": "2022-04-07",
+   "release_date": "2026-09-04",
    "kind": "deep cut",
-   "source": "same scene as Anuv Jain",
-   "cluster": "indie dudududududu",
-   "sim": 0.3728077895646183,
-   "listeners": 4421,
+   "source": "same scene as Talha Anjum",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.8189236165443403,
+   "listeners": 1282,
    "tags": [],
-   "reason": "indie dudududududu deep cut; modern pop"
+   "reason": "deep cut; desi hip hop"
   },
   {
-   "uri": "spotify:track:4hTZWG3mEpcVOABrQsB9wR",
-   "name": "Mareez Ni Ghazal - Vaarso Season 4",
+   "uri": "spotify:track:75OSVIdR2KPpEmViMt8MX2",
+   "name": "Pal Pal (with Talwiinder)",
    "artists": [
-    "Sonu Nigam",
-    "Priya Saraiya"
+    "Afusic",
+    "Talwiinder",
+    "AliSoomroMusic"
    ],
-   "release_date": "2026-07-17",
+   "release_date": "2025-04-10",
    "kind": "deep cut",
-   "source": "same scene as OutStation",
-   "cluster": "indie dudududududu",
-   "sim": 2.4646743353217984,
-   "listeners": 167548,
+   "source": "same scene as Talha Anjum",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.8189236165443403,
+   "listeners": 1282,
    "tags": [],
-   "reason": "mainstream hindi duet; popular artist"
+   "reason": "deep cut; desi hip hop"
   },
   {
-   "uri": "spotify:track:2CtDozf7Cidcv41OZkIkIE",
-   "name": "Somebody Loves You - Boston Bun & Boreal Remix",
-   "artists": [
-    "Poté",
-    "Boston Bun",
-    "Boreal"
-   ],
-   "release_date": "2025-07-23",
-   "kind": "deep cut",
-   "source": "same scene as Fred again..",
-   "cluster": "‧₊˚ electronic",
-   "sim": 2.527075322632574,
-   "listeners": 954,
-   "tags": [],
-   "reason": "electronic deep cut; remix vibe"
-  },
-  {
-   "uri": "spotify:track:6O23Yf2GSRMunBn3j1eQCJ",
-   "name": "Dance Dance Dance!",
-   "artists": [
-    "Barry Can't Swim"
-   ],
-   "release_date": "2026-07-24",
-   "kind": "deep cut",
-   "source": "same scene as Fred again..",
-   "cluster": "‧₊˚ electronic",
-   "sim": 2.6468790029696696,
-   "listeners": 5426,
-   "tags": [],
-   "reason": "electronic deep cut; rhythmic"
-  },
-  {
-   "uri": "spotify:track:6mBYIvlhEaNaullLg2wm4q",
-   "name": "Deadbeat Gospel",
-   "artists": [
-    "Barry Can't Swim",
-    "somedeadbeat"
-   ],
-   "release_date": "2023-10-20",
-   "kind": "deep cut",
-   "source": "same scene as Fred again..",
-   "cluster": "‧₊˚ electronic",
-   "sim": 2.6468790029696696,
-   "listeners": 5426,
-   "tags": [],
-   "reason": "electronic deep cut; ambient"
-  },
-  {
-   "uri": "spotify:track:1ZnghCVtXCrtmKJH32z4UK",
-   "name": "Good Lies",
-   "artists": [
-    "Overmono"
-   ],
-   "release_date": "2023-05-12",
-   "kind": "deep cut",
-   "source": "same scene as Fred again..",
-   "cluster": "‧₊˚ electronic",
-   "sim": 1.3930942120893,
-   "listeners": 8698,
-   "tags": [],
-   "reason": "electronic deep cut; melodic"
-  },
-  {
-   "uri": "spotify:track:5z49EsoURUXq88RSLBmYPG",
-   "name": "Matter of Time",
+   "uri": "spotify:track:4g2v4uv5zK2NjbKxeLHWyz",
+   "name": "Know Some - systrom Remix",
    "artists": [
     "Vandelux",
-    "Alex Maher"
+    "systrom"
    ],
-   "release_date": "2023-09-15",
-   "kind": "deep cut",
-   "source": "same scene as nimino",
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release; same scene as nimino",
    "cluster": "‧₊˚ electronic",
    "sim": 0.670780312401812,
    "listeners": 2014,
    "tags": [],
-   "reason": "electronic deep cut; textured"
+   "reason": "fresh 18d; electronic remix"
+  },
+  {
+   "uri": "spotify:track:3SGrRuriJGGFYVSsUvwuAz",
+   "name": "Let Me Get My One",
+   "artists": [
+    "Teezo Touchdown"
+   ],
+   "release_date": "2026-12-18",
+   "kind": "fresh",
+   "source": "new release; same scene as Frank Ocean",
+   "cluster": "♡ r&b / acoustic",
+   "sim": 0.7183779491803758,
+   "listeners": 10291,
+   "tags": [],
+   "reason": "fresh 11d; r&b acoustic feel"
+  },
+  {
+   "uri": "spotify:track:5s0m4G505KM7oaMcRiLiED",
+   "name": "NUMB",
+   "artists": [
+    "Hardrock"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release; same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.4391751034759535,
+   "listeners": null,
+   "tags": [],
+   "reason": "fresh 18d; inbox experiment"
   },
   {
    "uri": "spotify:track:2lO7sDzhG2LMhSwpn8MwJB",
@@ -552,7 +439,39 @@
    "sim": 1.845477638181952,
    "listeners": 12910,
    "tags": [],
-   "reason": "bedroom pop deep cut; dreamy"
+   "reason": "deep cut; bedroom pop"
+  },
+  {
+   "uri": "spotify:track:2byRygY5pkF4DzTLgd1r6G",
+   "name": "Namak",
+   "artists": [
+    "Vishal Bhardwaj",
+    "Rekha Bhardwaj",
+    "Rakesh Pandit"
+   ],
+   "release_date": "2006-04-01",
+   "kind": "deep cut",
+   "source": "same scene as Osho Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0516962158921122,
+   "listeners": 705,
+   "tags": [],
+   "reason": "deep cut; indie folk"
+  },
+  {
+   "uri": "spotify:track:1ZnghCVtXCrtmKJH32z4UK",
+   "name": "Good Lies",
+   "artists": [
+    "Overmono"
+   ],
+   "release_date": "2023-05-12",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.3930942120893,
+   "listeners": 8698,
+   "tags": [],
+   "reason": "deep cut; electronic duo"
   },
   {
    "uri": "spotify:track:02R9UXQadMXCLkQJrkX43p",
@@ -567,7 +486,7 @@
    "sim": 0.9064953742595944,
    "listeners": 1378,
    "tags": [],
-   "reason": "bedroom pop deep cut; mellow"
+   "reason": "deep cut; bedroom pop"
   },
   {
    "uri": "spotify:track:0Bzb7USnRmMEq0TM3kZshU",
@@ -582,7 +501,7 @@
    "sim": 0.9064953742595944,
    "listeners": 1378,
    "tags": [],
-   "reason": "bedroom pop deep cut; soothing"
+   "reason": "deep cut; bedroom pop"
   },
   {
    "uri": "spotify:track:3h2XdwGrmlH3nkODOVm35Z",
@@ -598,7 +517,7 @@
    "sim": 0.30216512475319807,
    "listeners": 115,
    "tags": [],
-   "reason": "bedroom pop deep cut; intimate"
+   "reason": "deep cut; bedroom pop duet"
   },
   {
    "uri": "spotify:track:4CUxEX431mxfVuxDw7IpBC",
@@ -613,7 +532,7 @@
    "sim": 0.93123094930797,
    "listeners": 1819,
    "tags": [],
-   "reason": "inbox deep cut; experimental"
+   "reason": "deep cut; inbox vibe"
   },
   {
    "uri": "spotify:track:2pygd4Egw4k9ENnHn4GHXR",
@@ -628,74 +547,39 @@
    "sim": 0.93123094930797,
    "listeners": 1819,
    "tags": [],
-   "reason": "inbox deep cut; lo-fi vibe"
+   "reason": "deep cut; inbox vibe"
   },
   {
-   "uri": "spotify:track:35Rrbt58ADLxyo1lu7xhZu",
-   "name": "Aap Ki Kashish",
+   "uri": "spotify:track:27oNDjvT0d9wYsHq1eG5Ym",
+   "name": "Naughty Gyal",
    "artists": [
-    "Himesh Reshammiya",
-    "Krishna Beuraa",
-    "Ahir",
-    "Sameer Anjaan"
+    "Arjun Kanungo",
+    "Banx & Ranx"
    ],
-   "release_date": "2005-07-29",
+   "release_date": "2026-12-02",
    "kind": "deep cut",
-   "source": "same scene as Pritam",
-   "cluster": "⋆˚ hindi",
-   "sim": 3.2139363806331707,
-   "listeners": 14715,
-   "tags": [],
-   "reason": "hindi deep cut; classic feel"
-  },
-  {
-   "uri": "spotify:track:0XFZbeXmPQoMcoFZWkKxcT",
-   "name": "Aap Is Dhoop Mein - From \"Gustaakh Ishq\"",
-   "artists": [
-    "Arijit Singh",
-    "Vishal Bhardwaj",
-    "Gulzar"
-   ],
-   "release_date": "2025-10-07",
-   "kind": "deep cut",
-   "source": "same scene as Osho Jain",
+   "source": "same scene as Anuv Jain",
    "cluster": "indie dudududududu",
-   "sim": 1.0516962158921122,
-   "listeners": 234727,
+   "sim": 0.3728077895646183,
+   "listeners": 4421,
    "tags": [],
-   "reason": "mainstream hindi film; big hit"
+   "reason": "deep cut; indie pop"
   },
   {
-   "uri": "spotify:track:1RbnUhlhRG1ZGhZ8fcMxgn",
-   "name": "No Love In Brooklyn (feat. Scott Vega)",
+   "uri": "spotify:track:1ZMq0qzXfGnFo7BN03yddJ",
+   "name": "Ilzaam (From the Album 'Industry')",
    "artists": [
-    "Nick Peters",
-    "Frank Pierce",
-    "Scott Vega"
+    "Arjun Kanungo",
+    "King"
    ],
-   "release_date": "2017-07-14",
+   "release_date": "2022-04-07",
    "kind": "deep cut",
-   "source": "same scene as Raga",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 2.532364538352147,
-   "listeners": 287,
+   "source": "same scene as Anuv Jain",
+   "cluster": "indie dudududududu",
+   "sim": 0.3728077895646183,
+   "listeners": 4421,
    "tags": [],
-   "reason": "deep cut; same scene as Raga"
-  },
-  {
-   "uri": "spotify:track:2jrKt7TeBeDtmLBZ3grQQj",
-   "name": "Kina Chir",
-   "artists": [
-    "The PropheC"
-   ],
-   "release_date": "2016",
-   "kind": "deep cut",
-   "source": "same scene as Yashraj",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 3.7491109083825416,
-   "listeners": 6205,
-   "tags": [],
-   "reason": "deep cut; same scene as Yashraj"
+   "reason": "deep cut; indie pop"
   },
   {
    "uri": "spotify:track:6BBefPWcr7qahdAIfULtvf",
@@ -712,7 +596,135 @@
    "sim": 2.218022225568985,
    "listeners": 445,
    "tags": [],
-   "reason": "deep cut; same scene as Karma"
+   "reason": "deep cut; desi hip hop classic"
+  },
+  {
+   "uri": "spotify:track:4ZGu0VJN67L9iCsYy7GsZR",
+   "name": "Welcome to Leonida (from GTAVI: The Album)",
+   "artists": [
+    "Overmono",
+    "Grand Theft Auto VI"
+   ],
+   "release_date": "2026-11-19",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.3930942120893,
+   "listeners": 8698,
+   "tags": [],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:0XFZbeXmPQoMcoFZWkKxcT",
+   "name": "Aap Is Dhoop Mein - From \"Gustaakh Ishq\"",
+   "artists": [
+    "Arijit Singh",
+    "Vishal Bhardwaj",
+    "Gulzar"
+   ],
+   "release_date": "2025-10-07",
+   "kind": "deep cut",
+   "source": "same scene as Osho Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0516962158921122,
+   "listeners": 234727,
+   "tags": [],
+   "reason": "mainstream hindi film track"
+  },
+  {
+   "uri": "spotify:track:0zRsGGueSQLRkYWs4kPA4V",
+   "name": "Naah",
+   "artists": [
+    "Harrdy Sandhu",
+    "Jaani"
+   ],
+   "release_date": "2017-11-30",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.134574309062928,
+   "listeners": 14714,
+   "tags": [],
+   "reason": "deep cut; desi hip hop hit"
+  },
+  {
+   "uri": "spotify:track:37TjLqLaiOX1QmcKPgb3TC",
+   "name": "Titliaan Warga",
+   "artists": [
+    "Harrdy Sandhu",
+    "Jaani",
+    "Sargun Mehta"
+   ],
+   "release_date": "2021-01-06",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.134574309062928,
+   "listeners": 14714,
+   "tags": [],
+   "reason": "deep cut; desi hip hop anthem"
+  },
+  {
+   "uri": "spotify:track:0UIVFgDEenxbfq2g9GqCXu",
+   "name": "Hold Me",
+   "artists": [
+    "Mickey Singh",
+    "UpsideDown"
+   ],
+   "release_date": "2016-12-06",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.9156745311476684,
+   "listeners": 10746,
+   "tags": [],
+   "reason": "deep cut; desi hip hop groove"
+  },
+  {
+   "uri": "spotify:track:39XmR1w51eh81IqOKwqwNp",
+   "name": "Kand",
+   "artists": [
+    "Mickey Singh"
+   ],
+   "release_date": "2018-11-28",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.9156745311476684,
+   "listeners": 10746,
+   "tags": [],
+   "reason": "deep cut; desi hip hop energy"
+  },
+  {
+   "uri": "spotify:track:2XTL6STsuLeKj6E8GVesEL",
+   "name": "QOMA",
+   "artists": [
+    "Willyod"
+   ],
+   "release_date": "2022-05-27",
+   "kind": "deep cut",
+   "source": "same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.4351908518387555,
+   "listeners": 3271,
+   "tags": [],
+   "reason": "deep cut; desi hip hop"
+  },
+  {
+   "uri": "spotify:track:3bPt2BCm746lOx7O7cMkhn",
+   "name": "Pas ma faute",
+   "artists": [
+    "Willyod",
+    "IZAID"
+   ],
+   "release_date": "2022-05-27",
+   "kind": "deep cut",
+   "source": "same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.4351908518387555,
+   "listeners": 3271,
+   "tags": [],
+   "reason": "deep cut; desi hip hop collab"
   },
   {
    "uri": "spotify:track:74TcTabEAOFdGWsVzY20JB",
@@ -747,69 +759,52 @@
    "reason": "deep cut; same scene as Raga"
   },
   {
-   "uri": "spotify:track:0zRsGGueSQLRkYWs4kPA4V",
-   "name": "Naah",
+   "uri": "spotify:track:3WDSmcvnZ1v1QDmGAzF5w7",
+   "name": "Báilame",
    "artists": [
-    "Harrdy Sandhu",
-    "Jaani"
+    "Aida Redru",
+    "Zeper"
    ],
-   "release_date": "2017-11-30",
+   "release_date": "2024-02-01",
    "kind": "deep cut",
-   "source": "same scene as Yashraj",
+   "source": "same scene as Raga",
    "cluster": "☾⋆ desi hip hop",
-   "sim": 2.134574309062928,
-   "listeners": 14714,
+   "sim": 0.9848084315813904,
+   "listeners": 6112,
    "tags": [],
-   "reason": "deep cut; same scene as Yashraj"
+   "reason": "deep cut; same scene as Raga"
   },
   {
-   "uri": "spotify:track:37TjLqLaiOX1QmcKPgb3TC",
-   "name": "Titliaan Warga",
+   "uri": "spotify:track:5z49EsoURUXq88RSLBmYPG",
+   "name": "Matter of Time",
    "artists": [
-    "Harrdy Sandhu",
-    "Jaani",
-    "Sargun Mehta"
+    "Vandelux",
+    "Alex Maher"
    ],
-   "release_date": "2021-01-06",
+   "release_date": "2023-09-15",
    "kind": "deep cut",
-   "source": "same scene as Yashraj",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 2.134574309062928,
-   "listeners": 14714,
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.670780312401812,
+   "listeners": 2014,
    "tags": [],
-   "reason": "deep cut; same scene as Yashraj"
+   "reason": "deep cut; same scene as nimino"
   },
   {
-   "uri": "spotify:track:39XmR1w51eh81IqOKwqwNp",
-   "name": "Kand",
+   "uri": "spotify:track:6EZUNBVGOBVJlCSEdVP2So",
+   "name": "Regarde-moi",
    "artists": [
-    "Mickey Singh"
+    "Lil Purpx"
    ],
-   "release_date": "2018-11-28",
-   "kind": "deep cut",
-   "source": "same scene as Yashraj",
-   "cluster": "☾⋆ desi hip hop",
-   "sim": 1.9156745311476684,
-   "listeners": 10746,
-   "tags": [],
-   "reason": "deep cut; same scene as Yashraj"
-  },
-  {
-   "uri": "spotify:track:3bPt2BCm746lOx7O7cMkhn",
-   "name": "Pas ma faute",
-   "artists": [
-    "Willyod",
-    "IZAID"
-   ],
-   "release_date": "2022-05-27",
+   "release_date": "2023-11-10",
    "kind": "deep cut",
    "source": "same scene as Karma",
    "cluster": "☾⋆ desi hip hop",
-   "sim": 1.4351908518387555,
-   "listeners": 3271,
+   "sim": 0.26094379124341,
+   "listeners": 3025,
    "tags": [],
    "reason": "deep cut; same scene as Karma"
   }
  ],
- "candidates": 57
+ "candidates": 58
 }
