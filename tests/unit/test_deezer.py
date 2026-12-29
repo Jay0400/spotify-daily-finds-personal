@@ -14,11 +14,13 @@ class FakeCache:
 
 def test_picks_the_real_artist_and_ranks_related(monkeypatch):
     replies = {
-        "search/artist": {"data": [
-            {"id": 1, "name": "Drake", "nb_fan": 9},
-            {"id": 2, "name": "Drake", "nb_fan": 24_000_000},
-            {"id": 3, "name": "Drake Bell", "nb_fan": 50_000_000},
-        ]},
+        "search/artist": {
+            "data": [
+                {"id": 1, "name": "Drake", "nb_fan": 9},
+                {"id": 2, "name": "Drake", "nb_fan": 24_000_000},
+                {"id": 3, "name": "Drake Bell", "nb_fan": 50_000_000},
+            ]
+        },
         "artist/2/related": {"data": [{"name": "Future"}, {"name": "21 Savage"}]},
         "artist/2/top": {"data": [{"title": "One Dance"}, {"title": "Hotline Bling"}]},
     }
