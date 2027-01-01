@@ -1,0 +1,792 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:2jrKt7TeBeDtmLBZ3grQQj",
+   "name": "Kina Chir",
+   "artists": [
+    "The PropheC"
+   ],
+   "release_date": "2016",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 3.736636734157366,
+   "listeners": 6205,
+   "tags": [],
+   "reason": "fresh desi hip hop vibe, underground flow"
+  },
+  {
+   "uri": "spotify:track:6BBefPWcr7qahdAIfULtvf",
+   "name": "Only Love Can Break Your Heart",
+   "artists": [
+    "Crosby",
+    "Nash",
+    "Young"
+   ],
+   "release_date": "2022-05-11",
+   "kind": "deep cut",
+   "source": "same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.1189684817514265,
+   "listeners": 445,
+   "tags": [],
+   "reason": "classic love ballad, deep cut appeal"
+  },
+  {
+   "uri": "spotify:track:4JSQYAKvuhgGjzpqoMdoCi",
+   "name": "God Must Be a Lonely Man",
+   "artists": [
+    "Ashworth"
+   ],
+   "release_date": "2015-11-23",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.9696168631627808,
+   "listeners": 633,
+   "tags": [],
+   "reason": "moody indie hip hop, raw lyrics"
+  },
+  {
+   "uri": "spotify:track:1h5KH6R2GTw1vYn1uubLt2",
+   "name": "Du bitume à la scène",
+   "artists": [
+    "LauCarré"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release; same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.6203876625157967,
+   "listeners": 21903,
+   "tags": [],
+   "reason": "new desi rap, energetic beat"
+  },
+  {
+   "uri": "spotify:track:3pB5rH5oBjMSjI21rOQekk",
+   "name": "Houma",
+   "artists": [
+    "LauCarré",
+    "Igothekay"
+   ],
+   "release_date": "2026-12-11",
+   "kind": "fresh",
+   "source": "new release; same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.6203876625157967,
+   "listeners": 21903,
+   "tags": [],
+   "reason": "collab fresh, bilingual verses"
+  },
+  {
+   "uri": "spotify:track:2Xre5yk9hkcbUObq3uFNW3",
+   "name": "Honey",
+   "artists": [
+    "Joanna Crass",
+    "Zeper"
+   ],
+   "release_date": "2020-09-25",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.9848084315813904,
+   "listeners": 58,
+   "tags": [],
+   "reason": "underground track, gritty rap style"
+  },
+  {
+   "uri": "spotify:track:3sGy8p8mH85jw3OXDiEZUC",
+   "name": "Run Back",
+   "artists": [
+    "Maria Lynn"
+   ],
+   "release_date": "2018-07-26",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.2661822691760733,
+   "listeners": 217,
+   "tags": [],
+   "reason": "smooth flow, emotive chorus"
+  },
+  {
+   "uri": "spotify:track:4UFhtcydbuLNDImCzXNypp",
+   "name": "What You Want (feat. Nicole Gartz) - Sophill Remix",
+   "artists": [
+    "Tim Gartz",
+    "Cammora",
+    "Nicole Gartz",
+    "Sophill"
+   ],
+   "release_date": "2017-06-16",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.406869187973415,
+   "listeners": 460,
+   "tags": [],
+   "reason": "upbeat production, fresh verses"
+  },
+  {
+   "uri": "spotify:track:2CtDozf7Cidcv41OZkIkIE",
+   "name": "Somebody Loves You - Boston Bun & Boreal Remix",
+   "artists": [
+    "Poté",
+    "Boston Bun",
+    "Boreal"
+   ],
+   "release_date": "2025-07-23",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 2.527075322632574,
+   "listeners": 954,
+   "tags": [],
+   "reason": "electronic groove, crisp production"
+  },
+  {
+   "uri": "spotify:track:0ZTWHEfUWz6WPT7QyDpZvX",
+   "name": "Now U Do - Edit",
+   "artists": [
+    "DJ Seinfeld",
+    "Confidence Man"
+   ],
+   "release_date": "2026-12-15",
+   "kind": "fresh",
+   "source": "new release; same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.263537661316287,
+   "listeners": 3723,
+   "tags": [],
+   "reason": "fresh electronic release, danceable rhythm"
+  },
+  {
+   "uri": "spotify:track:0O4VpHZ2xeqwerV5lWbvif",
+   "name": "Renegade",
+   "artists": [
+    "TSHA",
+    "Ell Murphy"
+   ],
+   "release_date": "2020-11-13",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.81102247571609,
+   "listeners": 3291,
+   "tags": [],
+   "reason": "deep electronic cut, atmospheric"
+  },
+  {
+   "uri": "spotify:track:5XWwqKNVlQO07sdngDh8iL",
+   "name": "Girls",
+   "artists": [
+    "TSHA",
+    "Rose Gray"
+   ],
+   "release_date": "2024-06-17",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.81102247571609,
+   "listeners": 3291,
+   "tags": [],
+   "reason": "melodic electronic, subtle vocals"
+  },
+  {
+   "uri": "spotify:track:5fAj64vp07jXf5KsfVwEKw",
+   "name": "Hold On",
+   "artists": [
+    "49th & Main",
+    "SHEE"
+   ],
+   "release_date": "2025-06-13",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.0789557055926848,
+   "listeners": 928,
+   "tags": [],
+   "reason": "electronic duo, vibrant energy"
+  },
+  {
+   "uri": "spotify:track:4MyREnmB1D6ODsvsGiyKHV",
+   "name": "Hopecore",
+   "artists": [
+    "DJ Seinfeld"
+   ],
+   "release_date": "2024-10-24",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.263537661316287,
+   "listeners": 3723,
+   "tags": [],
+   "reason": "electronic classic, club ready"
+  },
+  {
+   "uri": "spotify:track:1g1DuUoqd04aJenqgnrkH7",
+   "name": "Running",
+   "artists": [
+    "Model Man"
+   ],
+   "release_date": "2019-04-24",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.7453114582242356,
+   "listeners": 1048,
+   "tags": [],
+   "reason": "electronic instrumental, immersive vibe"
+  },
+  {
+   "uri": "spotify:track:1QV45rMzpdjnq32bkeWj36",
+   "name": "So High",
+   "artists": [
+    "Model Man",
+    "Pollena"
+   ],
+   "release_date": "2026-10-30",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.7453114582242356,
+   "listeners": 1048,
+   "tags": [],
+   "reason": "fresh electronic track, soaring synths"
+  },
+  {
+   "uri": "spotify:track:7fYrNMgODWzlFAa18kYWtY",
+   "name": "Body Breathe",
+   "artists": [
+    "LP Giobbi",
+    "Monogem"
+   ],
+   "release_date": "2022-11-17",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.8943737498690827,
+   "listeners": 2978,
+   "tags": [],
+   "reason": "electronic collaboration, smooth vocals"
+  },
+  {
+   "uri": "spotify:track:6wVAHTXSwTlYL4BnzpWdox",
+   "name": "Give you a word",
+   "artists": [
+    "Yhapojj"
+   ],
+   "release_date": "2026-12-25",
+   "kind": "fresh",
+   "source": "new release; same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.42328679513998635,
+   "listeners": 1500,
+   "tags": [],
+   "reason": "indie pop, fresh lyrical vibe"
+  },
+  {
+   "uri": "spotify:track:41WWZmKtn2IKKPuUNUmm3q",
+   "name": "Hey i read a text",
+   "artists": [
+    "Yhapojj"
+   ],
+   "release_date": "2026-12-25",
+   "kind": "fresh",
+   "source": "new release; same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.42328679513998635,
+   "listeners": 1500,
+   "tags": [],
+   "reason": "catchy indie pop, bright melody"
+  },
+  {
+   "uri": "spotify:track:1nNLdT3eCJ6Yxc54jbpGHo",
+   "name": "B.A.L.A.B",
+   "artists": [
+    "Tezzus",
+    "Yung Fazo",
+    "Southsidesilhouette",
+    "diamond*"
+   ],
+   "release_date": "2026-11-13",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.015888308335967,
+   "listeners": 1376,
+   "tags": [],
+   "reason": "hip hop meets inbox vibe, fresh"
+  },
+  {
+   "uri": "spotify:track:2zKFwYfwXxiRoEhPWsySyT",
+   "name": "ALL IN MOTION",
+   "artists": [
+    "Yung Fazo"
+   ],
+   "release_date": "2025-02-07",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.015888308335967,
+   "listeners": 1836,
+   "tags": [],
+   "reason": "energetic inbox track, catchy hook"
+  },
+  {
+   "uri": "spotify:track:2mh2dmPfKLBuh50eyy5jry",
+   "name": "paris hilton",
+   "artists": [
+    "Nettspend"
+   ],
+   "release_date": "2026-03-06",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6772588722239782,
+   "listeners": 14079,
+   "tags": [],
+   "reason": "indie pop inbox, fresh feel"
+  },
+  {
+   "uri": "spotify:track:05NFt6hnomymkp09f4gGry",
+   "name": "Tommy",
+   "artists": [
+    "Nettspend"
+   ],
+   "release_date": "2024-12-06",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.6772588722239782,
+   "listeners": 14079,
+   "tags": [],
+   "reason": "upbeat inbox, lively chorus"
+  },
+  {
+   "uri": "spotify:track:15vg0v6tZ1y8aZfpdz2KRY",
+   "name": "CONSTANTLY",
+   "artists": [
+    "Tiffany Day",
+    "slayr"
+   ],
+   "release_date": "2026-06-17",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.338629436111989,
+   "listeners": 3915,
+   "tags": [],
+   "reason": "indie pop, fresh production"
+  },
+  {
+   "uri": "spotify:track:2julCvWIxzXfX757t5Bnsn",
+   "name": "keep me going (BIRDBRAIN)",
+   "artists": [
+    "slayr"
+   ],
+   "release_date": "2026-08-01",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.338629436111989,
+   "listeners": 4639,
+   "tags": [],
+   "reason": "electronic pop, catchy beat"
+  },
+  {
+   "uri": "spotify:track:6mA0ZktN1QMQNdkE1wPms7",
+   "name": "lucy~",
+   "artists": [
+    "Corbon Amodio"
+   ],
+   "release_date": "2024-04-12",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 1.133119217824493,
+   "listeners": 1268,
+   "tags": [],
+   "reason": "bedroom pop, intimate acoustic"
+  },
+  {
+   "uri": "spotify:track:6yrpcMPg6GQob0FkE3Vc9C",
+   "name": "sunshine~",
+   "artists": [
+    "Corbon Amodio"
+   ],
+   "release_date": "2024-08-09",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 1.133119217824493,
+   "listeners": 1268,
+   "tags": [],
+   "reason": "soft bedroom pop, soothing melody"
+  },
+  {
+   "uri": "spotify:track:02R9UXQadMXCLkQJrkX43p",
+   "name": "Joint",
+   "artists": [
+    "Passion Mango"
+   ],
+   "release_date": "2025-06-27",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.9064953742595944,
+   "listeners": 1378,
+   "tags": [],
+   "reason": "dreamy bedroom pop, mellow vibe"
+  },
+  {
+   "uri": "spotify:track:0Bzb7USnRmMEq0TM3kZshU",
+   "name": "Foil",
+   "artists": [
+    "Passion Mango"
+   ],
+   "release_date": "2024-03-29",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.9064953742595944,
+   "listeners": 1378,
+   "tags": [],
+   "reason": "ambient bedroom pop, relaxing tones"
+  },
+  {
+   "uri": "spotify:track:3h2XdwGrmlH3nkODOVm35Z",
+   "name": "Like This",
+   "artists": [
+    "Brynn Elise",
+    "Lauren Creviston"
+   ],
+   "release_date": "2025-02-28",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.30216512475319807,
+   "listeners": 115,
+   "tags": [],
+   "reason": "sweet bedroom pop, gentle vocals"
+  },
+  {
+   "uri": "spotify:track:781598Nn95TxDrkXny42A8",
+   "name": "I'd Do Anything For You",
+   "artists": [
+    "dj gummy bear",
+    "Montell Fish"
+   ],
+   "release_date": "2025-10-31",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 1.2086604990127927,
+   "listeners": 10026,
+   "tags": [],
+   "reason": "bedroom pop, heartfelt lyrics"
+  },
+  {
+   "uri": "spotify:track:4ENgK9ehJ9PxxrjY2iEH1j",
+   "name": "Chandelier",
+   "artists": [
+    "Will Paquin"
+   ],
+   "release_date": "2020-09-25",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.5287889683180967,
+   "listeners": 4379,
+   "tags": [],
+   "reason": "indie bedroom pop, reflective mood"
+  },
+  {
+   "uri": "spotify:track:32Z7Xst5YVihkwWA8cB2j7",
+   "name": "In Two",
+   "artists": [
+    "Will Paquin"
+   ],
+   "release_date": "2022-11-18",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.5287889683180967,
+   "listeners": 4379,
+   "tags": [],
+   "reason": "soft bedroom pop, soothing chorus"
+  },
+  {
+   "uri": "spotify:track:3Z6cltU0OfbUdSZtZlzKPL",
+   "name": "Dream Girl",
+   "artists": [
+    "Crisaunt"
+   ],
+   "release_date": "2019-02-14",
+   "kind": "deep cut",
+   "source": "same scene as Joji",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.8741736180861878,
+   "listeners": 1940,
+   "tags": [],
+   "reason": "bedroom pop, dreamy atmosphere"
+  },
+  {
+   "uri": "spotify:track:6I8ImLg9xfoVRNmcV83mL6",
+   "name": "Oh Sahib - Original Sountrack Of Abdullahpur Ka Devdas",
+   "artists": [
+    "Zain Zohaib",
+    "Adnan Dhool"
+   ],
+   "release_date": "2024-05-07",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 1.5566428021354808,
+   "listeners": 199,
+   "tags": [],
+   "reason": "indie folk, deep lyrical content"
+  },
+  {
+   "uri": "spotify:track:3O5CP4a25fi9idieCd0maF",
+   "name": "Bol Hu",
+   "artists": [
+    "Adnan Dhool",
+    "Rabi Ahmed"
+   ],
+   "release_date": "2019-02-01",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 1.4454540305543753,
+   "listeners": 286,
+   "tags": [],
+   "reason": "indie acoustic, heartfelt storytelling"
+  },
+  {
+   "uri": "spotify:track:3VJpl4jrFSqY3Y6mAzqfux",
+   "name": "Har Baar",
+   "artists": [
+    "Murtaza Qizilbash",
+    "Samar Jafri"
+   ],
+   "release_date": "2026-05-07",
+   "kind": "deep cut",
+   "source": "same scene as Aditya Rikhari",
+   "cluster": "indie dudududududu",
+   "sim": 0.9413182170376728,
+   "listeners": 237,
+   "tags": [],
+   "reason": "fresh indie track, melodic hooks"
+  },
+  {
+   "uri": "spotify:track:2tmlxsN78o0hR1CXuKhBpT",
+   "name": "Hoor",
+   "artists": [
+    "Samar Jafri"
+   ],
+   "release_date": "2025-05-29",
+   "kind": "deep cut",
+   "source": "same scene as Aditya Rikhari",
+   "cluster": "indie dudududududu",
+   "sim": 0.9413182170376728,
+   "listeners": 262,
+   "tags": [],
+   "reason": "indie ballad, emotive vocals"
+  },
+  {
+   "uri": "spotify:track:7q0XU83dlXOzoAor3sulOM",
+   "name": "Thoda Thoda Pyaar",
+   "artists": [
+    "Stebin Ben",
+    "Nilesh Ahuja",
+    "Kumaar"
+   ],
+   "release_date": "2021-02-12",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 1.1118877158110578,
+   "listeners": 671,
+   "tags": [],
+   "reason": "indie pop, catchy chorus"
+  },
+  {
+   "uri": "spotify:track:2n9ylYiF7urpXo36qBwr3g",
+   "name": "Mera Dil Bhi Kitna Pagal Hai - Recreated Version",
+   "artists": [
+    "Stebin Ben"
+   ],
+   "release_date": "2018-12-20",
+   "kind": "deep cut",
+   "source": "same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 1.1118877158110578,
+   "listeners": 671,
+   "tags": [],
+   "reason": "indie recreation, fresh twist"
+  },
+  {
+   "uri": "spotify:track:2byRygY5pkF4DzTLgd1r6G",
+   "name": "Namak",
+   "artists": [
+    "Vishal Bhardwaj",
+    "Rekha Bhardwaj",
+    "Rakesh Pandit"
+   ],
+   "release_date": "2006-04-01",
+   "kind": "deep cut",
+   "source": "same scene as Osho Jain",
+   "cluster": "indie dudududududu",
+   "sim": 1.0516962158921122,
+   "listeners": 705,
+   "tags": [],
+   "reason": "indie classic, rich instrumentation"
+  },
+  {
+   "uri": "spotify:track:5H4rKylLnO8KrmdXTRhj5s",
+   "name": "Chaiyya Chaiyya",
+   "artists": [
+    "Sukhwinder Singh",
+    "Sapna Awasthi"
+   ],
+   "release_date": "1998-07-08",
+   "kind": "deep cut",
+   "source": "same scene as Lost Stories",
+   "cluster": "⋆｡˚ indie",
+   "sim": 1.4774900996864622,
+   "listeners": 7830,
+   "tags": [],
+   "reason": "indie classic, iconic melody"
+  },
+  {
+   "uri": "spotify:track:1RqmsIhNAbTDliJwxqFR10",
+   "name": "Halla Re",
+   "artists": [
+    "Salim–Sulaiman",
+    "Shweta Pandit",
+    "Salim Merchant",
+    "Robert Bob Omulo",
+    "Irshad Kamil"
+   ],
+   "release_date": "2005-11-02",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 1.0636687182710916,
+   "listeners": 7766,
+   "tags": [],
+   "reason": "indie fusion, cinematic feel"
+  },
+  {
+   "uri": "spotify:track:6Tsf9DZ0fdHqpcUTlnM2LQ",
+   "name": "Can I Stay Little?",
+   "artists": [
+    "DizzY"
+   ],
+   "release_date": "2027-01-01",
+   "kind": "fresh",
+   "source": "new release; same scene as The 1975",
+   "cluster": "✧˖° new pop",
+   "sim": 0.1693147180559945,
+   "listeners": 1683,
+   "tags": [],
+   "reason": "new pop, vibrant production"
+  },
+  {
+   "uri": "spotify:track:626mpuWwUdNPEkfHYuKMFV",
+   "name": "Stars And Moons",
+   "artists": [
+    "Dizzy"
+   ],
+   "release_date": "2018-08-17",
+   "kind": "deep cut",
+   "source": "same scene as The 1975",
+   "cluster": "✧˖° new pop",
+   "sim": 0.1693147180559945,
+   "listeners": 1681,
+   "tags": [],
+   "reason": "new pop, uplifting chorus"
+  },
+  {
+   "uri": "spotify:track:7dujOm8FJcepmVBQjqdswN",
+   "name": "Saw You in a Dream",
+   "artists": [
+    "The Japanese House"
+   ],
+   "release_date": "2017-06-30",
+   "kind": "deep cut",
+   "source": "same scene as The 1975",
+   "cluster": "✧˖° new pop",
+   "sim": 1.269860385419959,
+   "listeners": 16923,
+   "tags": [],
+   "reason": "new pop, dreamy synths"
+  },
+  {
+   "uri": "spotify:track:7ihVeKd4RjiZ3y12nDhPZO",
+   "name": "Sunshine Baby",
+   "artists": [
+    "The Japanese House"
+   ],
+   "release_date": "2023-06-30",
+   "kind": "deep cut",
+   "source": "same scene as The 1975",
+   "cluster": "✧˖° new pop",
+   "sim": 1.269860385419959,
+   "listeners": 16923,
+   "tags": [],
+   "reason": "new pop, sunny vibe"
+  },
+  {
+   "uri": "spotify:track:2znIV62IxtbY9gSEPdIAho",
+   "name": "Sawan Aaya Hai",
+   "artists": [
+    "Tony Kakkar",
+    "Arijit Singh"
+   ],
+   "release_date": "2014-08-16",
+   "kind": "deep cut",
+   "source": "same scene as Lost Stories",
+   "cluster": "⋆｡˚ indie",
+   "sim": 1.3543659247125903,
+   "listeners": 7361,
+   "tags": [],
+   "reason": "mainstream pop, popular vocal duo"
+  },
+  {
+   "uri": "spotify:track:4tdnUqlqQgpBk3vA5It4dh",
+   "name": "Ladaai - Unplugged",
+   "artists": [
+    "Tony Kakkar"
+   ],
+   "release_date": "2026-12-22",
+   "kind": "fresh",
+   "source": "new release; same scene as Lost Stories",
+   "cluster": "⋆｡˚ indie",
+   "sim": 1.3543659247125903,
+   "listeners": 7361,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Lost Stories"
+  },
+  {
+   "uri": "spotify:track:4IUSHzSyobD3LaoJF5KGax",
+   "name": "Start Over - Frank Pole Remix",
+   "artists": [
+    "ellis",
+    "Frank Pole",
+    "Laura Brehm"
+   ],
+   "release_date": "2018-07-27",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.1103037819601225,
+   "listeners": 2172,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  }
+ ],
+ "candidates": 76
+}
