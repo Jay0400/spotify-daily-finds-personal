@@ -1,0 +1,783 @@
+{
+ "now": null,
+ "picks": [
+  {
+   "uri": "spotify:track:4l8t7N7NSTDqHPeiUzaXZp",
+   "name": "Salooq - Trending Version",
+   "artists": [
+    "B Praak",
+    "Jaani"
+   ],
+   "release_date": "2026-12-29",
+   "kind": "fresh",
+   "source": "new release; same scene as Hamza Malik",
+   "cluster": "indie dudududududu",
+   "sim": 2.4048199814760496,
+   "listeners": 19779,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Hamza Malik"
+  },
+  {
+   "uri": "spotify:track:5Gp0t7jUdlbSfkLCgcedfs",
+   "name": "Out of Love (feat. Whitney Phillips)",
+   "artists": [
+    "INDIIA",
+    "Whitney Phillips"
+   ],
+   "release_date": "2017-06-16",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.250990700757464,
+   "listeners": 470,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:57OVKtrQTkRWOedhvT25xQ",
+   "name": "AVATAR",
+   "artists": [
+    "Asal",
+    "YNL"
+   ],
+   "release_date": "2026-12-28",
+   "kind": "fresh",
+   "source": "new release; same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 1.284201780201092,
+   "listeners": 4742,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Chezile"
+  },
+  {
+   "uri": "spotify:track:01MZUX0ZH0KA2Dq22d9PrF",
+   "name": "SHAHEEDI PEHRA",
+   "artists": [
+    "Asal",
+    "YNL"
+   ],
+   "release_date": "2026-12-28",
+   "kind": "fresh",
+   "source": "new release; same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 1.284201780201092,
+   "listeners": 4742,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Chezile"
+  },
+  {
+   "uri": "spotify:track:3V5STn9aEEgSpBRzZmu9p8",
+   "name": "Homesick",
+   "artists": [
+    "Girl Next Door",
+    "49th & Main"
+   ],
+   "release_date": "2021-06-11",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.0789557055926848,
+   "listeners": 18,
+   "tags": [],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:2YNY0rnBTUl6pf1qCaCtGo",
+   "name": "Look Classy",
+   "artists": [
+    "Bhindder Burj",
+    "Parmish Verma"
+   ],
+   "release_date": "2022-09-18",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.47642379794188183,
+   "listeners": 3,
+   "tags": [],
+   "reason": "deep cut; same scene as Yashraj"
+  },
+  {
+   "uri": "spotify:track:4yEaGsXVUZnybftsuRZKst",
+   "name": "Better (feat. Grant Genske)",
+   "artists": [
+    "We Are Friends",
+    "Grant Genske"
+   ],
+   "release_date": "2016-05-06",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.688243025568098,
+   "listeners": 499,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:4MgNNHVyOxFAcO0MaIVirg",
+   "name": "June Girl",
+   "artists": [
+    "We Are Friends",
+    "Blahkoø",
+    "Kinxq",
+    "NYMOU"
+   ],
+   "release_date": "2017-09-15",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.688243025568098,
+   "listeners": 499,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:74TcTabEAOFdGWsVzY20JB",
+   "name": "Let's Go Home (Erlando Remix)",
+   "artists": [
+    "Eklo",
+    "Erlando"
+   ],
+   "release_date": "2016-09-21",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.8289299443654394,
+   "listeners": 1046,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:3b589i3VEOsWJRNdOdWDsK",
+   "name": "DEVOTION",
+   "artists": [
+    "Mild Minds"
+   ],
+   "release_date": "2022-07-26",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.7692417588663312,
+   "listeners": 1892,
+   "tags": [],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:1DRLIUG8HFTBfJOFYaByZn",
+   "name": "FORMATIONS",
+   "artists": [
+    "Mild Minds"
+   ],
+   "release_date": "2020-03-13",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 1.7692417588663312,
+   "listeners": 1892,
+   "tags": [],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:073de7OhkP2cHCGouQWceR",
+   "name": "Uptown Girl",
+   "artists": [
+    "Tim Gartz"
+   ],
+   "release_date": "2016-03-14",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.406869187973415,
+   "listeners": 460,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:1mH9xQfQQJiR9PeJQjWoba",
+   "name": "Windows Up",
+   "artists": [
+    "Yhapojj"
+   ],
+   "release_date": "2026-12-25",
+   "kind": "fresh",
+   "source": "new release; same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.42328679513998635,
+   "listeners": 1500,
+   "tags": [],
+   "reason": "fresh; new release; same scene as Devstacks"
+  },
+  {
+   "uri": "spotify:track:7lOgwEHmNnzWCGp3iIhXea",
+   "name": "Good Life (feat. Yvette)",
+   "artists": [
+    "Kiso",
+    "Yvette"
+   ],
+   "release_date": "2018-01-12",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.5475561067707566,
+   "listeners": 1155,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:7zprfY9KDG8g3S5BIOB7xZ",
+   "name": "Hvar (feat. MSP) - Radio Edit",
+   "artists": [
+    "Kiso",
+    "MSP"
+   ],
+   "release_date": "2015-10-09",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.5475561067707566,
+   "listeners": 1155,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:1XrLgICxJEqkgDmiuANWC7",
+   "name": "i'd find you",
+   "artists": [
+    "phendste"
+   ],
+   "release_date": "2022-08-12",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 1.435284342577691,
+   "listeners": 761,
+   "tags": [],
+   "reason": "deep cut; same scene as Chezile"
+  },
+  {
+   "uri": "spotify:track:0zRsGGueSQLRkYWs4kPA4V",
+   "name": "Naah",
+   "artists": [
+    "Harrdy Sandhu",
+    "Jaani"
+   ],
+   "release_date": "2017-11-30",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.125218678394046,
+   "listeners": 14714,
+   "tags": [],
+   "reason": "deep cut; same scene as Yashraj"
+  },
+  {
+   "uri": "spotify:track:7tpRgru0h8B4eCvdBegLTA",
+   "name": "Nakhre",
+   "artists": [
+    "Zack Knight"
+   ],
+   "release_date": "2015-05-18",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 2.127337436542183,
+   "listeners": 23238,
+   "tags": [],
+   "reason": "deep cut; same scene as OutStation"
+  },
+  {
+   "uri": "spotify:track:6qCNaRRr5xJALfNJvh0NAw",
+   "name": "Bom Diggy Diggy",
+   "artists": [
+    "Zack Knight",
+    "Jasmin Walia"
+   ],
+   "release_date": "2018-02-08",
+   "kind": "deep cut",
+   "source": "same scene as OutStation",
+   "cluster": "indie dudududududu",
+   "sim": 2.127337436542183,
+   "listeners": 23238,
+   "tags": [],
+   "reason": "deep cut; same scene as OutStation"
+  },
+  {
+   "uri": "spotify:track:2p8hC0WgMEca3PCaFAeQTN",
+   "name": "Eighteen",
+   "artists": [
+    "Dom Corleo"
+   ],
+   "release_date": "2024-08-30",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.1852030263919617,
+   "listeners": 2004,
+   "tags": [],
+   "reason": "deep cut; same scene as Devstacks"
+  },
+  {
+   "uri": "spotify:track:3SpQ2zIFzpKr9ajbzTWUkg",
+   "name": "Penthouse Shordy",
+   "artists": [
+    "Dom Corleo"
+   ],
+   "release_date": "2023-05-26",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.1852030263919617,
+   "listeners": 2004,
+   "tags": [],
+   "reason": "deep cut; same scene as Devstacks"
+  },
+  {
+   "uri": "spotify:track:44Zi7EjMacvqUzjlDmQQZ8",
+   "name": "dreamin' of you",
+   "artists": [
+    "Siggerr"
+   ],
+   "release_date": "2026-06-12",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.830954093071295,
+   "listeners": 645,
+   "tags": [],
+   "reason": "deep cut; same scene as Chezile"
+  },
+  {
+   "uri": "spotify:track:2gVLAyrIFCKaXuoalt5nYL",
+   "name": "Candy Shop",
+   "artists": [
+    "Tony Kakkar",
+    "Neha Kakkar"
+   ],
+   "release_date": "2025-12-15",
+   "kind": "deep cut",
+   "source": "same scene as Lost Stories",
+   "cluster": "⋆｡˚ indie",
+   "sim": 1.3543659247125903,
+   "listeners": 7361,
+   "tags": [],
+   "reason": "deep cut; same scene as Lost Stories"
+  },
+  {
+   "uri": "spotify:track:5pO8y5ZKuYBTrUuXOfsWPy",
+   "name": "Solitude",
+   "artists": [
+    "Jahiem Mendoza"
+   ],
+   "release_date": "2023-07-15",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.15108256237659903,
+   "listeners": 111,
+   "tags": [],
+   "reason": "deep cut; same scene as Chezile"
+  },
+  {
+   "uri": "spotify:track:6cLUjDhtvIMft5uHPUxKH6",
+   "name": "Love.",
+   "artists": [
+    "Jahiem Mendoza"
+   ],
+   "release_date": "2026-12-25",
+   "kind": "deep cut",
+   "source": "same scene as Chezile",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.15108256237659903,
+   "listeners": 111,
+   "tags": [],
+   "reason": "deep cut; same scene as Chezile"
+  },
+  {
+   "uri": "spotify:track:03jQHo0HFj5onzoexiaMPI",
+   "name": "All In A Dream",
+   "artists": [
+    "LP Giobbi",
+    "DJ Tennis",
+    "Joseph Ashworth"
+   ],
+   "release_date": "2023-05-12",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.8943737498690827,
+   "listeners": 2978,
+   "tags": [],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:30S82dxldXsPbuj4ShyVBK",
+   "name": "Marble Floors",
+   "artists": [
+    "Summrs"
+   ],
+   "release_date": "2024-07-19",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 1.1005456673639646,
+   "listeners": 10868,
+   "tags": [],
+   "reason": "deep cut; same scene as Devstacks"
+  },
+  {
+   "uri": "spotify:track:2qRWNDee5Hfi6DFjfiu58c",
+   "name": "Know Some",
+   "artists": [
+    "Vandelux"
+   ],
+   "release_date": "2019-07-25",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.670780312401812,
+   "listeners": 2014,
+   "tags": [],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:5z49EsoURUXq88RSLBmYPG",
+   "name": "Matter of Time",
+   "artists": [
+    "Vandelux",
+    "Alex Maher"
+   ],
+   "release_date": "2023-09-15",
+   "kind": "deep cut",
+   "source": "same scene as nimino",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.670780312401812,
+   "listeners": 2014,
+   "tags": [],
+   "reason": "deep cut; same scene as nimino"
+  },
+  {
+   "uri": "spotify:track:5aeaD92MF27C3ycAjcu3Ap",
+   "name": "redesign",
+   "artists": [
+    "awfultune"
+   ],
+   "release_date": "2020-09-10",
+   "kind": "deep cut",
+   "source": "same scene as Joji",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.9713040200957642,
+   "listeners": 8893,
+   "tags": [],
+   "reason": "deep cut; same scene as Joji"
+  },
+  {
+   "uri": "spotify:track:47z8JPQCgjtRcFqt1kUyoA",
+   "name": "car crash",
+   "artists": [
+    "jigitz",
+    "Charlotte Plank"
+   ],
+   "release_date": "2026-04-24",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.41792826362679003,
+   "listeners": 983,
+   "tags": [],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:1Cheunopig5ZrxuGe94MtX",
+   "name": "tell you straight",
+   "artists": [
+    "jigitz"
+   ],
+   "release_date": "2025-02-12",
+   "kind": "deep cut",
+   "source": "same scene as Fred again..",
+   "cluster": "‧₊˚ electronic",
+   "sim": 0.41792826362679003,
+   "listeners": 983,
+   "tags": [],
+   "reason": "deep cut; same scene as Fred again.."
+  },
+  {
+   "uri": "spotify:track:0AlTIOiF5u0sHdsEvBU2av",
+   "name": "24Hrs",
+   "artists": [
+    "Nine Vicious"
+   ],
+   "release_date": "2026-01-31",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.5926015131959809,
+   "listeners": 6815,
+   "tags": [],
+   "reason": "deep cut; same scene as Devstacks"
+  },
+  {
+   "uri": "spotify:track:7wkqBIb3TzcrRNJEetu8rM",
+   "name": "Trevon O'Ryan Echols",
+   "artists": [
+    "Nine Vicious"
+   ],
+   "release_date": "2026-04-03",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.5926015131959809,
+   "listeners": 6815,
+   "tags": [],
+   "reason": "deep cut; same scene as Devstacks"
+  },
+  {
+   "uri": "spotify:track:0KK6oylgSBhXglGZQL61y0",
+   "name": "MMM HMM (feat. Sexyy Red)",
+   "artists": [
+    "Lancey Foux",
+    "Sexyy Red"
+   ],
+   "release_date": "2023-07-21",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.25397207708399183,
+   "listeners": 12877,
+   "tags": [],
+   "reason": "deep cut; same scene as Devstacks"
+  },
+  {
+   "uri": "spotify:track:187zHzb6JDM4YDSFNGkQ9u",
+   "name": "LANCEY OR LANCEY",
+   "artists": [
+    "Lancey Foux"
+   ],
+   "release_date": "2022-10-28",
+   "kind": "deep cut",
+   "source": "same scene as Devstacks",
+   "cluster": "⋆ inbox ✉",
+   "sim": 0.25397207708399183,
+   "listeners": 12877,
+   "tags": [],
+   "reason": "deep cut; same scene as Devstacks"
+  },
+  {
+   "uri": "spotify:track:1sx0XsWUusUoPstbvokZjP",
+   "name": "AOK",
+   "artists": [
+    "Tai Verdes"
+   ],
+   "release_date": "2021-05-20",
+   "kind": "deep cut",
+   "source": "same scene as Joji",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.3885216080383056,
+   "listeners": 23986,
+   "tags": [],
+   "reason": "deep cut; same scene as Joji"
+  },
+  {
+   "uri": "spotify:track:4y3BUo2hp0MxylfbUaqRyJ",
+   "name": "Stuck In The Middle",
+   "artists": [
+    "Tai Verdes"
+   ],
+   "release_date": "2020-05-29",
+   "kind": "deep cut",
+   "source": "same scene as Joji",
+   "cluster": "˚ʚ bedroom pop ɞ˚",
+   "sim": 0.3885216080383056,
+   "listeners": 23986,
+   "tags": [],
+   "reason": "deep cut; same scene as Joji"
+  },
+  {
+   "uri": "spotify:track:37TjLqLaiOX1QmcKPgb3TC",
+   "name": "Titliaan Warga",
+   "artists": [
+    "Harrdy Sandhu",
+    "Jaani",
+    "Sargun Mehta"
+   ],
+   "release_date": "2021-01-06",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 2.125218678394046,
+   "listeners": 14714,
+   "tags": [],
+   "reason": "deep cut; same scene as Yashraj"
+  },
+  {
+   "uri": "spotify:track:55ZJ2GTXUCDMHHprlLW9B5",
+   "name": "Dans le froid",
+   "artists": [
+    "DJ Wall",
+    "Gabbi",
+    "Someo"
+   ],
+   "release_date": "2026-05-15",
+   "kind": "deep cut",
+   "source": "same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.49858081923562964,
+   "listeners": 44,
+   "tags": [],
+   "reason": "deep cut; same scene as Karma"
+  },
+  {
+   "uri": "spotify:track:0nOUYYBN9ALQC0ZVBG0wL5",
+   "name": "J'irai pas voir un psy",
+   "artists": [
+    "LauCarré"
+   ],
+   "release_date": "2025-05-16",
+   "kind": "deep cut",
+   "source": "same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.6203876625157967,
+   "listeners": 21903,
+   "tags": [],
+   "reason": "deep cut; same scene as Karma"
+  },
+  {
+   "uri": "spotify:track:1yPHdXouzKjq9JW8eVOxCP",
+   "name": "Carrépisode 7",
+   "artists": [
+    "LauCarré"
+   ],
+   "release_date": "2026-04-08",
+   "kind": "deep cut",
+   "source": "same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.6203876625157967,
+   "listeners": 21903,
+   "tags": [],
+   "reason": "deep cut; same scene as Karma"
+  },
+  {
+   "uri": "spotify:track:3gT7U8EBGktxBn3Hfx6uR6",
+   "name": "Paradise",
+   "artists": [
+    "TELL YOUR STORY music by Ikson™"
+   ],
+   "release_date": "2018-01-18",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7034345939867075,
+   "listeners": 657,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:0f6PdXnUIIVSBSu2dxYtoG",
+   "name": "Alive",
+   "artists": [
+    "TELL YOUR STORY music by Ikson™"
+   ],
+   "release_date": "2019-01-08",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.7034345939867075,
+   "listeners": 657,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:2zjZxHGG6sgtKWj6qmGK0E",
+   "name": "Tera Mera Viah",
+   "artists": [
+    "Jass Manak"
+   ],
+   "release_date": "2019-12-04",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.1910594948547049,
+   "listeners": 6724,
+   "tags": [],
+   "reason": "deep cut; same scene as Yashraj"
+  },
+  {
+   "uri": "spotify:track:1G2O1qi5Cat33NJCMKwEp2",
+   "name": "Girlfriend",
+   "artists": [
+    "Jass Manak"
+   ],
+   "release_date": "2019-02-19",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 1.1910594948547049,
+   "listeners": 6724,
+   "tags": [],
+   "reason": "deep cut; same scene as Yashraj"
+  },
+  {
+   "uri": "spotify:track:3WDSmcvnZ1v1QDmGAzF5w7",
+   "name": "Báilame",
+   "artists": [
+    "Aida Redru",
+    "Zeper"
+   ],
+   "release_date": "2024-02-01",
+   "kind": "deep cut",
+   "source": "same scene as Raga",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.9848084315813904,
+   "listeners": 6112,
+   "tags": [],
+   "reason": "deep cut; same scene as Raga"
+  },
+  {
+   "uri": "spotify:track:2Xl8kh4liW8tqadwgPZOdp",
+   "name": "Raison de vivre",
+   "artists": [
+    "Someo"
+   ],
+   "release_date": "2025-08-26",
+   "kind": "deep cut",
+   "source": "same scene as Karma",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.49858081923562964,
+   "listeners": 828,
+   "tags": [],
+   "reason": "deep cut; same scene as Karma"
+  },
+  {
+   "uri": "spotify:track:4cUCXdXXGUvWWev0WNlz3U",
+   "name": "Kite Kalli",
+   "artists": [
+    "Maninder Buttar",
+    "Preet Hundal"
+   ],
+   "release_date": "2024-06-22",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.5955297474273524,
+   "listeners": 3653,
+   "tags": [],
+   "reason": "deep cut; same scene as Yashraj"
+  },
+  {
+   "uri": "spotify:track:3sqRODOZ1Z6hR4F2tnFAlg",
+   "name": "Sakhiyaan",
+   "artists": [
+    "Maninder Buttar"
+   ],
+   "release_date": "2018-10-21",
+   "kind": "deep cut",
+   "source": "same scene as Yashraj",
+   "cluster": "☾⋆ desi hip hop",
+   "sim": 0.5955297474273524,
+   "listeners": 3653,
+   "tags": [],
+   "reason": "deep cut; same scene as Yashraj"
+  }
+ ],
+ "candidates": 57
+}
